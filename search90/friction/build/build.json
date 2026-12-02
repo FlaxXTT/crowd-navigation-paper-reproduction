@@ -1,0 +1,25 @@
+{
+  "files": {
+    "search90\\friction\\sim.cpp": "591fcd21a7433ff929eb477c5ede6597925b5180f7f812ac6d1c9e014c9a4df6",
+    "search90\\friction\\tangent.hpp": "25275121fb0e6669f6d85edd65454bf806ab03dc94d43ab6ad5ccb697e1a73fc",
+    "experiment\\model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7",
+    "search90\\contact_search\\history\\feb13_vector2D.h": "0bad75c7a33f1a7767a730c9e16fbbb4d9286c76bc20b8ab599ac2e7f0bd5c80",
+    "search90\\contact_search\\build\\feb13\\local.cpp": "1b860c9c31ba2dd4a50394bda694773f05bce2557591b58d09e0aad776e39afe",
+    "search90\\contact_search\\build\\planning.o": "da837520f6e12933deb50b3c58d0c93df574b301422ca461271c3af02e8e1939"
+  },
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "search90\\friction\\sim.cpp",
+    "search90\\contact_search\\build\\feb13\\local.cpp",
+    "search90\\contact_search\\build\\planning.o",
+    "-o",
+    "search90\\friction\\build\\sim.exe"
+  ],
+  "binary": "f8d7c34f9728fa5699412340f0291454ac5ad4cbefb1716768d4ea50061f3d50"
+}

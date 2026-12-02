@@ -1,0 +1,186 @@
+{
+  "build": [
+    [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-Iexperiment",
+      "-Iroute_audit\\open_local\\build\\upstream\\include",
+      "search90\\local_motion\\angle_audit\\probe.cpp",
+      "search90\\local_motion\\build\\sim.o",
+      "search90\\local_motion\\build\\planning.o",
+      "-o",
+      "search90\\local_motion\\angle_audit\\probe.exe"
+    ],
+    [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-Iexperiment",
+      "-Iroute_audit\\open_local\\build\\upstream\\include",
+      "search90\\local_motion\\angle_audit\\guard.cpp",
+      "search90\\local_motion\\build\\sim.o",
+      "search90\\local_motion\\build\\planning.o",
+      "-o",
+      "search90\\local_motion\\angle_audit\\guard.exe"
+    ]
+  ],
+  "legacy_header_sha256": "8bb32c222f19614a7f6e93284ab1b2d0934649b4d5cac210b217bd0159ffb57c",
+  "native_getcost_sha256": "79e9315bbfec3bfd0c6aa6dafb2567ac64ea707350d3da5c36b3a25c4b433dad",
+  "results": [
+    {
+      "arm": "std",
+      "mode": "probe",
+      "command": [
+        "search90\\local_motion\\angle_audit\\probe.exe",
+        "experiment\\scenes\\ut_one.scene",
+        "std",
+        "search90\\local_motion\\angle_audit\\probe\\std",
+        "3000"
+      ],
+      "binary_sha256": "8ed4b05c3159faa2945f5d0e9fbc14e3ba479b76048085defe9d551746031426",
+      "frames": 566153,
+      "central_half_invalid": 168633,
+      "central_full_invalid": 168633,
+      "both_invalid": 168633,
+      "full_pref_invalid": 168127,
+      "full_old_invalid": 600,
+      "all_candidates": 16984590,
+      "invalid_candidates": 337772,
+      "author_angle_mismatches": 0,
+      "both_invalid_with_contact": 17194,
+      "eligible": 530,
+      "time": 72.16415094339622
+    },
+    {
+      "arm": "std20",
+      "mode": "probe",
+      "command": [
+        "search90\\local_motion\\angle_audit\\probe.exe",
+        "experiment\\scenes\\ut_one.scene",
+        "std20",
+        "search90\\local_motion\\angle_audit\\probe\\std20",
+        "3000"
+      ],
+      "binary_sha256": "8ed4b05c3159faa2945f5d0e9fbc14e3ba479b76048085defe9d551746031426",
+      "frames": 524726,
+      "central_half_invalid": 156211,
+      "central_full_invalid": 156211,
+      "both_invalid": 156211,
+      "full_pref_invalid": 155411,
+      "full_old_invalid": 911,
+      "all_candidates": 15741780,
+      "invalid_candidates": 312746,
+      "author_angle_mismatches": 0,
+      "both_invalid_with_contact": 1642,
+      "eligible": 552,
+      "time": 65.62826086956522
+    },
+    {
+      "arm": "streams",
+      "mode": "probe",
+      "command": [
+        "search90\\local_motion\\angle_audit\\probe.exe",
+        "experiment\\scenes\\ut_one.scene",
+        "streams",
+        "search90\\local_motion\\angle_audit\\probe\\streams",
+        "3000"
+      ],
+      "binary_sha256": "8ed4b05c3159faa2945f5d0e9fbc14e3ba479b76048085defe9d551746031426",
+      "frames": 577921,
+      "central_half_invalid": 143451,
+      "central_full_invalid": 143451,
+      "both_invalid": 143451,
+      "full_pref_invalid": 143375,
+      "full_old_invalid": 135,
+      "all_candidates": 17337630,
+      "invalid_candidates": 287348,
+      "author_angle_mismatches": 0,
+      "both_invalid_with_contact": 7812,
+      "eligible": 532,
+      "time": 74.39718045112782
+    },
+    {
+      "arm": "streams20",
+      "mode": "probe",
+      "command": [
+        "search90\\local_motion\\angle_audit\\probe.exe",
+        "experiment\\scenes\\ut_one.scene",
+        "streams20",
+        "search90\\local_motion\\angle_audit\\probe\\streams20",
+        "3000"
+      ],
+      "binary_sha256": "8ed4b05c3159faa2945f5d0e9fbc14e3ba479b76048085defe9d551746031426",
+      "frames": 555436,
+      "central_half_invalid": 139706,
+      "central_full_invalid": 139706,
+      "both_invalid": 139706,
+      "full_pref_invalid": 139610,
+      "full_old_invalid": 145,
+      "all_candidates": 16663080,
+      "invalid_candidates": 279922,
+      "author_angle_mismatches": 0,
+      "both_invalid_with_contact": 3984,
+      "eligible": 539,
+      "time": 70.61335807050092
+    },
+    {
+      "arm": "std",
+      "mode": "guard",
+      "command": [
+        "search90\\local_motion\\angle_audit\\guard.exe",
+        "experiment\\scenes\\ut_one.scene",
+        "std",
+        "search90\\local_motion\\angle_audit\\guard\\std",
+        "3000"
+      ],
+      "binary_sha256": "05decebf196131f4849b5c04ca0be10b9c73994d1b7fd5f4f480d36edad9a101",
+      "eligible": 555,
+      "time": 64.78342342342343
+    },
+    {
+      "arm": "std20",
+      "mode": "guard",
+      "command": [
+        "search90\\local_motion\\angle_audit\\guard.exe",
+        "experiment\\scenes\\ut_one.scene",
+        "std20",
+        "search90\\local_motion\\angle_audit\\guard\\std20",
+        "3000"
+      ],
+      "binary_sha256": "05decebf196131f4849b5c04ca0be10b9c73994d1b7fd5f4f480d36edad9a101",
+      "eligible": 549,
+      "time": 67.59890710382514
+    },
+    {
+      "arm": "streams",
+      "mode": "guard",
+      "command": [
+        "search90\\local_motion\\angle_audit\\guard.exe",
+        "experiment\\scenes\\ut_one.scene",
+        "streams",
+        "search90\\local_motion\\angle_audit\\guard\\streams",
+        "3000"
+      ],
+      "binary_sha256": "05decebf196131f4849b5c04ca0be10b9c73994d1b7fd5f4f480d36edad9a101",
+      "eligible": 556,
+      "time": 65.73938848920864
+    },
+    {
+      "arm": "streams20",
+      "mode": "guard",
+      "command": [
+        "search90\\local_motion\\angle_audit\\guard.exe",
+        "experiment\\scenes\\ut_one.scene",
+        "streams20",
+        "search90\\local_motion\\angle_audit\\guard\\streams20",
+        "3000"
+      ],
+      "binary_sha256": "05decebf196131f4849b5c04ca0be10b9c73994d1b7fd5f4f480d36edad9a101",
+      "eligible": 539,
+      "time": 67.40185528756957
+    }
+  ]
+}

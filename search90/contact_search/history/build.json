@@ -1,0 +1,54 @@
+[
+  {
+    "model": "feb13",
+    "header_command": [
+      "git",
+      "--git-dir=search90\\contact_search\\sources\\git-history.git",
+      "show",
+      "b4afbbd271df9c405e4d10f631da8b2d3f86ed92:include/tools/vector2D.h"
+    ],
+    "header_sha": "0bad75c7a33f1a7767a730c9e16fbbb4d9286c76bc20b8ab599ac2e7f0bd5c80",
+    "source_sha": "1b860c9c31ba2dd4a50394bda694773f05bce2557591b58d09e0aad776e39afe",
+    "build_command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "search90\\contact_search\\build\\feb13\\local.cpp",
+      "search90\\contact_search\\build\\sim.o",
+      "search90\\contact_search\\build\\planning.o",
+      "-o",
+      "search90\\contact_search\\build\\feb13\\sim.exe"
+    ],
+    "binary_sha": "bb5bd80ff36ab5bb9c3147d4c84a5a47ebc9b45fc8f6a360d8d4b349f88bb151"
+  },
+  {
+    "model": "feb19",
+    "header_command": [
+      "git",
+      "--git-dir=search90\\contact_search\\sources\\git-history.git",
+      "show",
+      "5f1fee059456de92f65c31001999bf127e6c77df:include/tools/vector2D.h"
+    ],
+    "header_sha": "d36afb3e7d30162621f64e0dfc9d2f8bcaf4e3971d7c4220cca3a8cfbf73525b",
+    "source_sha": "dc9fac521a3cc406129eb507d2badafbfd53e11ff73b875a22b2bf408665c561",
+    "build_command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "search90\\contact_search\\build\\feb19\\local.cpp",
+      "search90\\contact_search\\build\\sim.o",
+      "search90\\contact_search\\build\\planning.o",
+      "-o",
+      "search90\\contact_search\\build\\feb19\\sim.exe"
+    ],
+    "binary_sha": "617d5e16724a4d9bbfd0f30b7ee409703bc569128308bf7c6e52e600109a755f"
+  }
+]

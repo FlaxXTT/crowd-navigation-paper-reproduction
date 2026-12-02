@@ -1,0 +1,18 @@
+{
+  "planner": "fab0f11be53e7f3e7a178dded8245957fe8541626a9e24e300773c11a2059197",
+  "local": "e06570a17f80f1ebd24152ac3166f4073b60c3ff059d34474fcefa9a04d4eac9",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Iexperiment/vendor",
+    "experiment/sim.cpp",
+    "C:\\Users\\Lenovo\\Desktop\\\u8bba\u6587\u590d\u73b0\\search90\\navigation\\build\\physical_edge\\planning.cpp",
+    "C:\\Users\\Lenovo\\Desktop\\\u8bba\u6587\u590d\u73b0\\search90\\navigation\\build\\physical_edge\\local.cpp",
+    "-o",
+    "C:\\Users\\Lenovo\\Desktop\\\u8bba\u6587\u590d\u73b0\\search90\\navigation\\build\\physical_edge\\sim.exe"
+  ],
+  "compiler": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+  "binary": "ea992f39a9675763b3ecd14bae0519f0b1d3b5149af9808dd96443736f8d305e"
+}

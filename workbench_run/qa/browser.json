@@ -1,0 +1,20 @@
+{
+  "html": "\u4eba\u7fa4\u5bfc\u822a\u8bba\u6587\u590d\u73b0\u62a5\u544a.html",
+  "sha256": "9e599380ebe49bdc2ad724e57d873c382cc829e00075b57ea3868e372f4b6587",
+  "methods": 10,
+  "variants": 10,
+  "original_items": 14,
+  "rerun_figures": 5,
+  "principle_figures": 5,
+  "rerun_tables": 3,
+  "diagnostic_figures": 3,
+  "table_views": 15,
+  "plate_views": 27,
+  "code_views": 31,
+  "offline": true,
+  "viewport_widths": [
+    1360,
+    390
+  ],
+  "page_errors": []
+}

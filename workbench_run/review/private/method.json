@@ -1,0 +1,12 @@
+{
+  "role":"方法与实验设计盲审",
+  "model":"Codex（GPT-6）",
+  "scope":"逐项核对 methods.json 十张卡片的定义、步骤、数值与方法边界，参照 blind/method.md、实验模型与场景生成代码。根据 protocol.md 和 limits.json 核对执行性质：协议登记在新目录重新编译并运行同一冻结实现，不能证明独立从零实现；未核验实际执行结果、case 的经验性结论或原文结果。",
+  "findings":[
+    {"id":"M01","evidence":"blind/method.md §3 邻近圆盘规则 3；methods.json「速度转为策略」步骤 2","claim":"现有步骤遗漏预测线段不相交时也能得到确定侧向的分支。","correction":"说明排除区优先；未排除且两条轨迹不相交时，邻人的预测线段与本人预测带左区重叠记 R，与右区重叠记 L。","priority":"中"},
+    {"id":"M02","evidence":"blind/method.md §4 接受规则 1；methods.json「冲突与重规划」步骤 2","claim":"“旧剩余长度”未说明行人偏离原路径时从哪里计算。","correction":"把比较基准写为当前位置到吸引点的直线距离，加上从吸引点沿旧路径到目标的弧长。","priority":"低"},
+    {"id":"M03","evidence":"experiment/sim.cpp:193–195；blind/method.md §9 计划更换；methods.json「冲突与重规划」步骤 3","claim":"Strict 分支的说明假定总有与上游相容的替代速度。","correction":"说明避碰层可能找不到合格候选。论文未规定回退，本地实现累计 strict_empty 并取零目标速度。","priority":"中"},
+    {"id":"M04","evidence":"blind/method.md §8 单向实验表 1；methods.json「场景与评价」步骤 3","claim":"给出了表 1 检验双方与双侧方向，但省略显著性阈值。","correction":"补出双侧 Student t 检验的 p<0.001；将该阈值与本地科学验收使用的方向限值分列。","priority":"低"},
+    {"id":"M05","evidence":"blind/method.md §3 共同时间窗；methods.json「速度转为策略」","claim":"方法卡未标明不同层参与速度转策略的对象集合，读者按统一规则可能在路径跟随层也纳入邻人。","correction":"注明路径跟随策略只含静态障碍，避碰策略同时考虑静态障碍与邻人；调整层对象子集在论文附录未单列。","priority":"中"}
+  ]
+}

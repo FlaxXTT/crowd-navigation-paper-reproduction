@@ -1,0 +1,11 @@
+variant,name,origin,admitted,arrived,remaining,last_observed_arrival_s,observed_end_s
+ca,CA-Only,frozen_blind,80,78,2,72.2,180.0
+std,Standard,frozen_blind,80,74,6,89.4,180.0
+std20,Standard+2.0,post_unblinding,80,74,6,60.5,180.0
+std05,Standard+0.5,frozen_blind,80,75,5,100.6,180.0
+std01s,Standard+0.1+Strict,post_unblinding,80,78,2,76.4,180.0
+streams,Streams,post_unblinding,80,76,4,79.0,180.0
+streams20,Streams+2.0,post_unblinding,80,78,2,61.3,180.0
+streams05,Streams+0.5,post_unblinding,80,76,4,60.4,180.0
+streams01s,Streams+0.1+Strict,post_unblinding,80,76,4,67.6,180.0
+complete,Complete+Strict,post_unblinding,80,78,2,93.0,180.0

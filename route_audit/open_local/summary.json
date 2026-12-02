@@ -1,0 +1,428 @@
+[
+  {
+    "tick": 54,
+    "id": 10,
+    "time": 5.4,
+    "tau": 3.712187261916892,
+    "input_file": "event_54.json",
+    "input_sha256": "339b42df421fcf52f871d30deb10c8904c65b0e6ad071ab548cdd9868a9cef15",
+    "people": 8,
+    "wall_segments": 2,
+    "pref_adjusted": 1.347268113623549,
+    "preferred_speed": 1.347268113623549,
+    "sa": {
+      "wall_0": 1,
+      "agent_11": -1,
+      "agent_6": 1,
+      "agent_4": -1,
+      "agent_7": 1,
+      "agent_1": 1,
+      "agent_2": -1,
+      "agent_0": -1,
+      "agent_3": -1
+    },
+    "sc": {
+      "wall_0": 1,
+      "agent_11": -1,
+      "agent_6": -1,
+      "agent_4": -1,
+      "agent_7": 1,
+      "agent_1": -1,
+      "agent_2": -1,
+      "agent_0": -1,
+      "agent_3": -1
+    },
+    "conflict": [
+      {
+        "type": "agent",
+        "id": 1,
+        "sa": 1,
+        "sc": -1
+      },
+      {
+        "type": "agent",
+        "id": 6,
+        "sa": 1,
+        "sc": -1
+      }
+    ],
+    "ranks": {
+      "signed": {
+        "winner": 5,
+        "cost": 0.23239015801448945,
+        "runner": 8,
+        "runner_cost": 0.46702337773324964,
+        "margin": 0.2346332197187602,
+        "nonfinite": []
+      },
+      "abs_only": {
+        "winner": 5,
+        "cost": 0.23239015801448978,
+        "runner": 9,
+        "runner_cost": 0.9670233777332499,
+        "margin": 0.73463321971876,
+        "nonfinite": []
+      },
+      "2019_matched_cost": {
+        "winner": 5,
+        "cost": 0.2323779464,
+        "runner": 9,
+        "runner_cost": 0.681188941,
+        "margin": 0.44881099460000007,
+        "nonfinite": []
+      },
+      "2026_matched_cost": {
+        "winner": 5,
+        "cost": 0.2323807776,
+        "runner": 9,
+        "runner_cost": 0.9670242667,
+        "margin": 0.7346434891,
+        "nonfinite": []
+      },
+      "2026_adjusted_cost": {
+        "winner": 5,
+        "cost": 0.2323807776,
+        "runner": 9,
+        "runner_cost": 0.9670242667,
+        "margin": 0.7346434891,
+        "nonfinite": []
+      },
+      "2026_range5_cost": {
+        "winner": 5,
+        "cost": 0.2323807776,
+        "runner": 9,
+        "runner_cost": 0.9670242667,
+        "margin": 0.7346434891,
+        "nonfinite": []
+      },
+      "2026_people_only_cost": {
+        "winner": 5,
+        "cost": 0.2323807776,
+        "runner": 9,
+        "runner_cost": 0.6811890602,
+        "margin": 0.44880828260000005,
+        "nonfinite": []
+      }
+    },
+    "max_abs_2026_matched_difference": {
+      "distance": 8.843443144446184e-06,
+      "abs_only": 0.00036529650396666113,
+      "angle_adj": 0.0003624231904,
+      "angle_old": 9.387992075888044e-06
+    },
+    "max_independent_signed_error": 1.7763568394002505e-15
+  },
+  {
+    "tick": 84,
+    "id": 10,
+    "time": 8.4,
+    "tau": 3.715494945122251,
+    "input_file": "event_84.json",
+    "input_sha256": "a3f6ed3ca52c027b2fbaba3b1cceb2ce62a4750f8512c99e5b5e9b872b9752bd",
+    "people": 8,
+    "wall_segments": 2,
+    "pref_adjusted": 1.3472681136235487,
+    "preferred_speed": 1.347268113623549,
+    "sa": {
+      "wall_0": 1,
+      "agent_11": -1,
+      "agent_6": -1,
+      "agent_7": 1,
+      "agent_4": -1,
+      "agent_1": 1,
+      "agent_0": -1,
+      "agent_2": -1,
+      "agent_3": -1
+    },
+    "sc": {
+      "wall_0": 1,
+      "agent_6": -1,
+      "agent_7": 1,
+      "agent_1": -1,
+      "agent_0": -1,
+      "agent_2": -1,
+      "agent_3": -1
+    },
+    "conflict": [
+      {
+        "type": "agent",
+        "id": 1,
+        "sa": 1,
+        "sc": -1
+      }
+    ],
+    "ranks": {
+      "signed": {
+        "winner": 5,
+        "cost": 0.47668461021720976,
+        "runner": 4,
+        "runner_cost": 1.2079149361100767,
+        "margin": 0.731230325892867,
+        "nonfinite": []
+      },
+      "abs_only": {
+        "winner": 5,
+        "cost": 0.47668461021720976,
+        "runner": 9,
+        "runner_cost": 1.863712205615608,
+        "margin": 1.3870275953983981,
+        "nonfinite": []
+      },
+      "2019_matched_cost": {
+        "winner": 5,
+        "cost": 0.4766848087,
+        "runner": 9,
+        "runner_cost": 0.9254832268,
+        "margin": 0.44879841809999993,
+        "nonfinite": [
+          0,
+          1
+        ]
+      },
+      "2026_matched_cost": {
+        "winner": 5,
+        "cost": 0.4766845703,
+        "runner": 9,
+        "runner_cost": 1.863714814,
+        "margin": 1.3870302437,
+        "nonfinite": []
+      },
+      "2026_adjusted_cost": {
+        "winner": 5,
+        "cost": 0.4766845703,
+        "runner": 9,
+        "runner_cost": 1.863714814,
+        "margin": 1.3870302437,
+        "nonfinite": []
+      },
+      "2026_range5_cost": {
+        "winner": 5,
+        "cost": 0.4766845703,
+        "runner": 9,
+        "runner_cost": 1.863714814,
+        "margin": 1.3870302437,
+        "nonfinite": []
+      },
+      "2026_people_only_cost": {
+        "winner": 5,
+        "cost": 0.4766845703,
+        "runner": 9,
+        "runner_cost": 0.925483346,
+        "margin": 0.44879877570000004,
+        "nonfinite": []
+      }
+    },
+    "max_abs_2026_matched_difference": {
+      "distance": 1.103434532812031e-05,
+      "abs_only": 8.277049710070372e-06,
+      "angle_adj": 6.685564137853817e-07,
+      "angle_old": 2.7426356178535116e-06
+    },
+    "max_independent_signed_error": 1.7763568394002505e-15
+  },
+  {
+    "tick": 104,
+    "id": 10,
+    "time": 10.4,
+    "tau": 3.7116006760809825,
+    "input_file": "event_104.json",
+    "input_sha256": "72147d6a430d3e1d70ff3c2a68fb8a02de295d58d6c1ef8040167411c52d3cc2",
+    "people": 5,
+    "wall_segments": 3,
+    "pref_adjusted": 1.347268113623549,
+    "preferred_speed": 1.347268113623549,
+    "sa": {
+      "wall_4": -1,
+      "wall_0": 1,
+      "agent_1": 1,
+      "agent_6": -1,
+      "agent_0": -1,
+      "agent_2": -1
+    },
+    "sc": {
+      "wall_4": -1,
+      "wall_0": 1,
+      "agent_7": 1,
+      "agent_1": -1,
+      "agent_6": -1,
+      "agent_0": -1,
+      "agent_2": -1
+    },
+    "conflict": [
+      {
+        "type": "agent",
+        "id": 1,
+        "sa": 1,
+        "sc": -1
+      }
+    ],
+    "ranks": {
+      "signed": {
+        "winner": 5,
+        "cost": 0.24419432510166567,
+        "runner": 6,
+        "runner_cost": 0.6022025264368172,
+        "margin": 0.3580082013351515,
+        "nonfinite": []
+      },
+      "abs_only": {
+        "winner": 5,
+        "cost": 0.24419432510166567,
+        "runner": 3,
+        "runner_cost": 1.3797994464750571,
+        "margin": 1.1356051213733915,
+        "nonfinite": []
+      },
+      "2019_matched_cost": {
+        "winner": 5,
+        "cost": 0.2441918105,
+        "runner": 3,
+        "runner_cost": 0.6534035206,
+        "margin": 0.40921171009999996,
+        "nonfinite": []
+      },
+      "2026_matched_cost": {
+        "winner": 5,
+        "cost": 0.2441903949,
+        "runner": 3,
+        "runner_cost": 1.379799008,
+        "margin": 1.1356086131,
+        "nonfinite": []
+      },
+      "2026_adjusted_cost": {
+        "winner": 5,
+        "cost": 0.2441903949,
+        "runner": 3,
+        "runner_cost": 1.379799008,
+        "margin": 1.1356086131,
+        "nonfinite": []
+      },
+      "2026_range5_cost": {
+        "winner": 5,
+        "cost": 0.2441903949,
+        "runner": 3,
+        "runner_cost": 1.379799008,
+        "margin": 1.1356086131,
+        "nonfinite": []
+      },
+      "2026_people_only_cost": {
+        "winner": 5,
+        "cost": 0.2441903949,
+        "runner": 3,
+        "runner_cost": 0.653403461,
+        "margin": 0.4092130661,
+        "nonfinite": []
+      }
+    },
+    "max_abs_2026_matched_difference": {
+      "distance": 3.2335613120437756e-06,
+      "abs_only": 3.930201665669486e-06,
+      "angle_adj": 1.2318717235171306e-07,
+      "angle_old": 3.861425251928258e-06
+    },
+    "max_independent_signed_error": 1.5543122344752192e-15
+  },
+  {
+    "tick": 232,
+    "id": 10,
+    "time": 23.200000000000003,
+    "tau": 3.7136376298695035,
+    "input_file": "event_232.json",
+    "input_sha256": "b2f80e835175b3dafdc7611c418bf7769181246dbfde4eb41453f356ec4d636e",
+    "people": 6,
+    "wall_segments": 7,
+    "pref_adjusted": 1.3472681136235491,
+    "preferred_speed": 1.347268113623549,
+    "sa": {
+      "wall_13": -1,
+      "wall_0": 1,
+      "wall_5": -1,
+      "agent_1": -1,
+      "agent_6": -1,
+      "agent_2": -1
+    },
+    "sc": {
+      "wall_4": -1,
+      "wall_13": -1,
+      "wall_0": 1,
+      "wall_5": 1,
+      "agent_0": -1
+    },
+    "conflict": [
+      {
+        "type": "obstacle",
+        "id": 5,
+        "sa": -1,
+        "sc": 1
+      }
+    ],
+    "ranks": {
+      "signed": {
+        "winner": 6,
+        "cost": 0.32062349658034084,
+        "runner": 2,
+        "runner_cost": 0.4678761371000934,
+        "margin": 0.14725264051975256,
+        "nonfinite": []
+      },
+      "abs_only": {
+        "winner": 6,
+        "cost": 1.3206234965803407,
+        "runner": 2,
+        "runner_cost": 1.4678761371000935,
+        "margin": 0.14725264051975273,
+        "nonfinite": []
+      },
+      "2019_matched_cost": {
+        "winner": 2,
+        "cost": 0.8798097372,
+        "runner": 6,
+        "runner_cost": 1.017788887,
+        "margin": 0.13797914980000003,
+        "nonfinite": [
+          0,
+          1
+        ]
+      },
+      "2026_matched_cost": {
+        "winner": 6,
+        "cost": 1.320623755,
+        "runner": 2,
+        "runner_cost": 1.467879295,
+        "margin": 0.14725553999999996,
+        "nonfinite": []
+      },
+      "2026_adjusted_cost": {
+        "winner": 6,
+        "cost": 1.320623755,
+        "runner": 2,
+        "runner_cost": 1.467879295,
+        "margin": 0.14725553999999996,
+        "nonfinite": []
+      },
+      "2026_range5_cost": {
+        "winner": 6,
+        "cost": 1.320623755,
+        "runner": 2,
+        "runner_cost": 1.467879295,
+        "margin": 0.14725553999999996,
+        "nonfinite": []
+      },
+      "2026_people_only_cost": {
+        "winner": 2,
+        "cost": 0.8798093796,
+        "runner": 6,
+        "runner_cost": 1.017788768,
+        "margin": 0.1379793883999999,
+        "nonfinite": []
+      }
+    },
+    "max_abs_2026_matched_difference": {
+      "distance": 1.0601259454290357e-05,
+      "abs_only": 1.0234467173519946e-05,
+      "angle_adj": 3.7055641377570225e-07,
+      "angle_old": 5.20476960363947e-07
+    },
+    "max_independent_signed_error": 4.385380947269368e-15
+  }
+]

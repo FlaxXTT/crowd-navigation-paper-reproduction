@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "search90\\nonpenetration\\build_refined\\sim.cpp": "ebac87a36bfb84cae95055a733f16a5dddda9dabe9d64eac4114a08848b2c648",
+    "search90\\nonpenetration\\build_refined\\project.hpp": "2705b7568281a3f91a0fc2e67e4caec581986b49fb9be953177ccb63d611063c",
+    "search90\\contact_search\\build\\feb13\\local.cpp": "1b860c9c31ba2dd4a50394bda694773f05bce2557591b58d09e0aad776e39afe",
+    "search90\\contact_search\\history\\feb13_vector2D.h": "0bad75c7a33f1a7767a730c9e16fbbb4d9286c76bc20b8ab599ac2e7f0bd5c80",
+    "search90\\contact_search\\build\\planning.o": "da837520f6e12933deb50b3c58d0c93df574b301422ca461271c3af02e8e1939",
+    "experiment\\model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7"
+  },
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90/nonpenetration",
+    "-DENABLE_HARD=1",
+    "search90\\nonpenetration\\build_refined\\sim.cpp",
+    "search90\\contact_search\\build\\feb13\\local.cpp",
+    "search90\\contact_search\\build\\planning.o",
+    "-o",
+    "search90\\nonpenetration\\build_refined\\projected.exe"
+  ],
+  "binary": "70916fd1f085eda7647840cecf7f2a95aee7aae8a4f9840e0e8966e52d794e5b"
+}

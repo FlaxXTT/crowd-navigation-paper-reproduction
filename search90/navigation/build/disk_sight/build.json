@@ -1,0 +1,18 @@
+{
+  "planner": "2e1ea37f96146619b9375fed696f9ccc3f2eaf661845dfeac8dc62c7a1f8580b",
+  "local": "82b6f22dae1f1c3deb667c9d4fb6bbdfd4ff395d3a3fc8bb8f2058e7c80b8a01",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Iexperiment/vendor",
+    "experiment/sim.cpp",
+    "C:\\Users\\Lenovo\\Desktop\\\u8bba\u6587\u590d\u73b0\\search90\\navigation\\build\\disk_sight\\planning.cpp",
+    "independent_audit/diagnostics/speed_cost/build/local.cpp",
+    "-o",
+    "C:\\Users\\Lenovo\\Desktop\\\u8bba\u6587\u590d\u73b0\\search90\\navigation\\build\\disk_sight\\sim.exe"
+  ],
+  "compiler": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+  "binary": "e7cd8f6c31b83a87e76663a511f5a4b1317c39ac815a24bfb86b91dce2b8dde7"
+}

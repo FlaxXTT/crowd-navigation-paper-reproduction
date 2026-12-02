@@ -1,0 +1,24 @@
+{
+  "source": "2db34bb9645bb88706f042f53a7f369217777742f19d7d4d8a777919addd7076",
+  "helper": "143dd5652f5bf09b713ad7ea5e020e9c4bc42dfc2a2a4c950c085abfc5e49376",
+  "sim": "329ce134467e500255a04294f7875c49df993a84f2d5c2556b8063296dba87fc",
+  "local": "71093b574968fe881451e85e8f4c7404ff54eb5b41c5c49da5c831aeed8aa8ae",
+  "binary": "b641e9bea800bec8a99ab2644091625724a1f110d789f5603e79853005344477",
+  "cmd": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\historical_kernel",
+    "experiment\\sim.cpp",
+    "search90\\deep\\doors_soft\\planning.cpp",
+    "search90\\historical_kernel\\build\\local.cpp",
+    "-o",
+    "search90\\deep\\doors_soft\\sim.exe"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\friction_range\\build\\cap1_refine",
+    "-Isearch90\\historical_kernel",
+    "search90\\deep\\hcap\\sim.cpp",
+    "search90\\deep\\hcap\\planning.cpp",
+    "search90\\historical_kernel\\build\\local.cpp",
+    "-o",
+    "search90\\deep\\hcap\\sim.exe"
+  ],
+  "inputs": {
+    "search90/deep/hcap/sim.cpp": "e127dd96c6fda443a5bcc14704f0474087385330919a08cdc57e0cc072ba4f13",
+    "search90/deep/hcap/planning.cpp": "3a3c02505c98a4d0d37da7a2bbca2d35ac7d6c1ed7b52884504af6c7a1645075",
+    "search90/historical_kernel/build/local.cpp": "71093b574968fe881451e85e8f4c7404ff54eb5b41c5c49da5c831aeed8aa8ae",
+    "search90/friction_range/build/cap1_refine/tangent.hpp": "c80570e1e14128fa955b382f01895fca440c6c7c2836cb3914723afe02ee21b1",
+    "search90/door_graph.inc": "143dd5652f5bf09b713ad7ea5e020e9c4bc42dfc2a2a4c950c085abfc5e49376"
+  },
+  "binary": "7a290dc497a2fda49943c567ed79183ac8324ca1acb934c9c2fe2d40877343f3",
+  "contact": "cap1_refine",
+  "local": "historical_kernel",
+  "keep": "accept"
+}

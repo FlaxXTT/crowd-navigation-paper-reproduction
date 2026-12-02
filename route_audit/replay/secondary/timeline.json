@@ -1,0 +1,1237 @@
+{
+ "std": {
+  "first_tick": 504,
+  "last_tick": 1651,
+  "start": [
+   0.9982680377088039,
+   18.673394010002365
+  ],
+  "goal": [
+   1.3067395642636705,
+   2.018800107031975
+  ],
+  "arrival_point": [
+   1.596940701632121,
+   2.3621165521434304
+  ],
+  "actual_distance_m": 70.6156740691389,
+  "arrival_to_goal_m": 0.4495362962141203,
+  "closed_to_goal_m": 71.06521036535302,
+  "c_events": []
+ },
+ "std20": {
+  "first_tick": 504,
+  "last_tick": 1809,
+  "start": [
+   0.9982680377088039,
+   18.673394010002365
+  ],
+  "goal": [
+   1.3067395642636705,
+   2.018800107031975
+  ],
+  "arrival_point": [
+   1.7933751147678068,
+   2.1316921848399226
+  ],
+  "actual_distance_m": 87.27411483515883,
+  "arrival_to_goal_m": 0.4995585853994098,
+  "closed_to_goal_m": 87.77367342055824,
+  "c_events": [
+   {
+    "tick": 558,
+    "old_length": 66.6638016056323,
+    "new_length": 66.66377522464163,
+    "curve_delta_m": 0.007197189753933141,
+    "cuts5": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 588,
+    "old_length": 64.7140291506284,
+    "new_length": 64.72353649714235,
+    "curve_delta_m": 0.1034588641586436,
+    "cuts5": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 608,
+    "old_length": 63.65893386434537,
+    "new_length": 64.02806689663993,
+    "curve_delta_m": 2.2053656048664543,
+    "cuts5": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -6,
+     -9,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 628,
+    "old_length": 63.040205875153305,
+    "new_length": 63.388036622551965,
+    "curve_delta_m": 2.0468737043691414,
+    "cuts5": [
+     -6,
+     -9,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 648,
+    "old_length": 62.62474123014121,
+    "new_length": 77.98566897435036,
+    "curve_delta_m": 9.7989171413874,
+    "cuts5": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -4,
+     -13,
+     -22,
+     -32,
+     -39,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 671,
+    "old_length": 76.96807384339814,
+    "new_length": 75.27849105994406,
+    "curve_delta_m": 3.115306427812531,
+    "cuts5": [
+     -4,
+     -13,
+     -22,
+     -32,
+     -39,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "cuts10": [
+     -6,
+     -10,
+     -13,
+     -22,
+     -32,
+     -39,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 691,
+    "old_length": 74.54401752582613,
+    "new_length": 63.374248877019156,
+    "curve_delta_m": 8.927296389863352,
+    "cuts5": [
+     -6,
+     -10,
+     -13,
+     -22,
+     -32,
+     -39,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "cuts10": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 720,
+    "old_length": 62.54360206748388,
+    "new_length": 73.76819434785563,
+    "curve_delta_m": 8.967343234844536,
+    "cuts5": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -6,
+     -10,
+     -13,
+     -22,
+     -32,
+     -39,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 778,
+    "old_length": 70.18140776444764,
+    "new_length": 70.18003687380786,
+    "curve_delta_m": 0.047759542165572925,
+    "cuts5": [
+     -13,
+     -22,
+     -32,
+     -39,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "cuts10": [
+     -13,
+     -22,
+     -32,
+     -39,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 968,
+    "old_length": 57.69710928199219,
+    "new_length": 57.369538084572326,
+    "curve_delta_m": 2.3862579515066242,
+    "cuts5": [
+     -39,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "cuts10": [
+     -36,
+     -42,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 988,
+    "old_length": 56.48015497265899,
+    "new_length": 56.305598119084856,
+    "curve_delta_m": 2.370082918410296,
+    "cuts5": [
+     -36,
+     -42,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "cuts10": [
+     -39,
+     44,
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1405,
+    "old_length": 29.537700470775377,
+    "new_length": 29.568909819801693,
+    "curve_delta_m": 0.24573804938355637,
+    "cuts5": [
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "cuts10": [
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1577,
+    "old_length": 17.870699696899806,
+    "new_length": 17.839970617975617,
+    "curve_delta_m": 0.46826999940356867,
+    "cuts5": [
+     11,
+     1
+    ],
+    "cuts10": [
+     11,
+     1
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   }
+  ]
+ },
+ "reject": {
+  "first_tick": 504,
+  "last_tick": 1816,
+  "start": [
+   0.9982680377088039,
+   18.673394010002365
+  ],
+  "goal": [
+   1.3067395642636705,
+   2.018800107031975
+  ],
+  "arrival_point": [
+   1.72438625972649,
+   2.162146795963433
+  ],
+  "actual_distance_m": 82.70500908325795,
+  "arrival_to_goal_m": 0.44156204032799884,
+  "closed_to_goal_m": 83.14657112358594,
+  "c_events": [
+   {
+    "tick": 558,
+    "old_length": 66.6638016056323,
+    "new_length": 66.66377522464163,
+    "curve_delta_m": 0.007197189753933141,
+    "cuts5": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 588,
+    "old_length": 64.7140291506284,
+    "new_length": 64.72353649714235,
+    "curve_delta_m": 0.1034588641586436,
+    "cuts5": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 609,
+    "old_length": 63.609187089302985,
+    "new_length": 63.66077083143393,
+    "curve_delta_m": 0.3416332766823152,
+    "cuts5": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 629,
+    "old_length": 62.94327535669503,
+    "new_length": 63.1380144063154,
+    "curve_delta_m": 2.1690694826560564,
+    "cuts5": [
+     -3,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -6,
+     -9,
+     -12,
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 793,
+    "old_length": 55.021281641313095,
+    "new_length": 55.02057042932393,
+    "curve_delta_m": 0.07051977184043948,
+    "cuts5": [
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     -20,
+     -30,
+     -37,
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1006,
+    "old_length": 40.474807433636656,
+    "new_length": 40.78986464180879,
+    "curve_delta_m": 0.5017925142440217,
+    "cuts5": [
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     43,
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1126,
+    "old_length": 33.145139367092604,
+    "new_length": 35.31788921498617,
+    "curve_delta_m": 3.7493984773045335,
+    "cuts5": [
+     40,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     41,
+     34,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1181,
+    "old_length": 31.468848952494536,
+    "new_length": 33.21477565699757,
+    "curve_delta_m": 6.47058706570375,
+    "cuts5": [
+     41,
+     34,
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1201,
+    "old_length": 31.629276697839714,
+    "new_length": 29.789865709407195,
+    "curve_delta_m": 3.0466044805945023,
+    "cuts5": [
+     38,
+     29,
+     19,
+     11,
+     1
+    ],
+    "cuts10": [
+     41,
+     33,
+     29,
+     19,
+     11,
+     1
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1222,
+    "old_length": 28.4061280799001,
+    "new_length": 29.952852518827836,
+    "curve_delta_m": 5.939070985899831,
+    "cuts5": [
+     41,
+     33,
+     29,
+     19,
+     11,
+     1
+    ],
+    "cuts10": [
+     41,
+     34,
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1264,
+    "old_length": 27.173262988747013,
+    "new_length": 27.173113402166063,
+    "curve_delta_m": 0.01682856290492894,
+    "cuts5": [
+     31,
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     31,
+     21,
+     14,
+     2
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1297,
+    "old_length": 24.645645934917166,
+    "new_length": 25.01144431000037,
+    "curve_delta_m": 2.205643940044081,
+    "cuts5": [
+     21,
+     14,
+     2
+    ],
+    "cuts10": [
+     26,
+     23,
+     16,
+     14,
+     2
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1420,
+    "old_length": 16.881365847089107,
+    "new_length": 15.913508611760694,
+    "curve_delta_m": 2.683920914247943,
+    "cuts5": [
+     14,
+     2
+    ],
+    "cuts10": [
+     14,
+     8,
+     5
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1485,
+    "old_length": 11.648762264755305,
+    "new_length": 23.702539424027137,
+    "curve_delta_m": 7.16433128071003,
+    "cuts5": [
+     5
+    ],
+    "cuts10": [
+     -7,
+     -11,
+     -15,
+     16,
+     14,
+     2
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1505,
+    "old_length": 22.470389633303977,
+    "new_length": 22.763403273575427,
+    "curve_delta_m": 0.5028829401093917,
+    "cuts5": [
+     -7,
+     -11,
+     -15,
+     16,
+     14,
+     2
+    ],
+    "cuts10": [
+     -7,
+     -11,
+     -15,
+     16,
+     14,
+     2
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1525,
+    "old_length": 21.09400801113823,
+    "new_length": 13.419797978588058,
+    "curve_delta_m": 4.949180837782927,
+    "cuts5": [
+     -11,
+     -15,
+     16,
+     14,
+     2
+    ],
+    "cuts10": [
+     7,
+     5
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1545,
+    "old_length": 12.480929716780604,
+    "new_length": 12.610498964552226,
+    "curve_delta_m": 0.5040665764742139,
+    "cuts5": [
+     7,
+     5
+    ],
+    "cuts10": [
+     7,
+     5
+    ],
+    "same_channel": true,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1565,
+    "old_length": 11.979642300024562,
+    "new_length": 13.080754602169801,
+    "curve_delta_m": 2.2420041757919447,
+    "cuts5": [
+     5
+    ],
+    "cuts10": [
+     -7,
+     1
+    ],
+    "same_channel": false,
+    "graph": "medial",
+    "output": "funnel"
+   },
+   {
+    "tick": 1787,
+    "old_length": 1.9142980802202734,
+    "new_length": 1.9142980802202736,
+    "curve_delta_m": 2.220446049250313e-16,
+    "cuts5": [],
+    "cuts10": [],
+    "same_channel": true,
+    "graph": "direct",
+    "output": "direct"
+   }
+  ]
+ },
+ "std20_vs_std": {
+  "p1_above_1e-07": {
+   "tick": 530,
+   "time_s": 53.1,
+   "magnitude": 0.005958633817425033
+  },
+  "p1_above_0.001": {
+   "tick": 530,
+   "time_s": 53.1,
+   "magnitude": 0.005958633817425033
+  },
+  "v1_above_1e-07": {
+   "tick": 530,
+   "time_s": 53.1,
+   "magnitude": 0.05958633817423543
+  },
+  "v1_above_0.001": {
+   "tick": 530,
+   "time_s": 53.1,
+   "magnitude": 0.05958633817423543
+  },
+  "next_above_1e-07": {
+   "tick": 530,
+   "time_s": 53.0,
+   "magnitude": 0.14896584543558858
+  },
+  "next_above_0.001": {
+   "tick": 530,
+   "time_s": 53.0,
+   "magnitude": 0.14896584543558858
+  },
+  "p0_above_1e-07": {
+   "tick": 531,
+   "time_s": 53.1,
+   "magnitude": 0.005958633817425033
+  },
+  "p0_above_0.001": {
+   "tick": 531,
+   "time_s": 53.1,
+   "magnitude": 0.005958633817425033
+  },
+  "v0_above_1e-07": {
+   "tick": 531,
+   "time_s": 53.1,
+   "magnitude": 0.05958633817423543
+  },
+  "v0_above_0.001": {
+   "tick": 531,
+   "time_s": 53.1,
+   "magnitude": 0.05958633817423543
+  },
+  "att_above_1e-07": {
+   "tick": 531,
+   "time_s": 53.1,
+   "magnitude": 0.0006671553136598648
+  },
+  "pref_above_1e-07": {
+   "tick": 531,
+   "time_s": 53.1,
+   "magnitude": 0.001575591190275114
+  },
+  "pref_above_0.001": {
+   "tick": 531,
+   "time_s": 53.1,
+   "magnitude": 0.001575591190275114
+  },
+  "curve5_above_1e-07": {
+   "tick": 531,
+   "max_normalized_arclength_gap_m": 0.005958633817425033
+  },
+  "curve5_above_0.001": {
+   "tick": 531,
+   "max_normalized_arclength_gap_m": 0.005958633817425033
+  },
+  "curve10_above_1e-07": {
+   "tick": 531,
+   "max_normalized_arclength_gap_m": 0.005958633817425033
+  },
+  "curve10_above_0.001": {
+   "tick": 531,
+   "max_normalized_arclength_gap_m": 0.005958633817425033
+  },
+  "att_above_0.001": {
+   "tick": 532,
+   "time_s": 53.2,
+   "magnitude": 0.0010674671605209612
+  },
+  "cuts10": {
+   "tick": 608,
+   "std20": [
+    -6,
+    -9,
+    -12,
+    -20,
+    -30,
+    -37,
+    43,
+    40,
+    31,
+    21,
+    14,
+    2
+   ],
+   "std": [
+    -3,
+    -12,
+    -20,
+    -30,
+    -37,
+    43,
+    40,
+    31,
+    21,
+    14,
+    2
+   ]
+  },
+  "cuts5": {
+   "tick": 609,
+   "std20": [
+    -6,
+    -9,
+    -12,
+    -20,
+    -30,
+    -37,
+    43,
+    40,
+    31,
+    21,
+    14,
+    2
+   ],
+   "std": [
+    -3,
+    -12,
+    -20,
+    -30,
+    -37,
+    43,
+    40,
+    31,
+    21,
+    14,
+    2
+   ]
+  }
+ },
+ "std20_vs_reject": {
+  "cuts10": {
+   "tick": 608,
+   "std20": [
+    -6,
+    -9,
+    -12,
+    -20,
+    -30,
+    -37,
+    43,
+    40,
+    31,
+    21,
+    14,
+    2
+   ],
+   "reject": [
+    -3,
+    -12,
+    -20,
+    -30,
+    -37,
+    43,
+    40,
+    31,
+    21,
+    14,
+    2
+   ]
+  },
+  "curve10_above_1e-07": {
+   "tick": 608,
+   "max_normalized_arclength_gap_m": 2.2053656048664543
+  },
+  "curve10_above_0.001": {
+   "tick": 608,
+   "max_normalized_arclength_gap_m": 2.2053656048664543
+  },
+  "p1_above_1e-07": {
+   "tick": 609,
+   "time_s": 61.0,
+   "magnitude": 0.05025714483281175
+  },
+  "p1_above_0.001": {
+   "tick": 609,
+   "time_s": 61.0,
+   "magnitude": 0.05025714483281175
+  },
+  "v1_above_1e-07": {
+   "tick": 609,
+   "time_s": 61.0,
+   "magnitude": 0.5025714483280929
+  },
+  "v1_above_0.001": {
+   "tick": 609,
+   "time_s": 61.0,
+   "magnitude": 0.5025714483280929
+  },
+  "att_above_1e-07": {
+   "tick": 609,
+   "time_s": 60.9,
+   "magnitude": 2.1979936465991727
+  },
+  "att_above_0.001": {
+   "tick": 609,
+   "time_s": 60.9,
+   "magnitude": 2.1979936465991727
+  },
+  "pref_above_1e-07": {
+   "tick": 609,
+   "time_s": 60.9,
+   "magnitude": 0.5957613671080183
+  },
+  "pref_above_0.001": {
+   "tick": 609,
+   "time_s": 60.9,
+   "magnitude": 0.5957613671080183
+  },
+  "next_above_1e-07": {
+   "tick": 609,
+   "time_s": 60.9,
+   "magnitude": 1.2564286208202322
+  },
+  "next_above_0.001": {
+   "tick": 609,
+   "time_s": 60.9,
+   "magnitude": 1.2564286208202322
+  },
+  "cuts5": {
+   "tick": 609,
+   "std20": [
+    -6,
+    -9,
+    -12,
+    -20,
+    -30,
+    -37,
+    43,
+    40,
+    31,
+    21,
+    14,
+    2
+   ],
+   "reject": [
+    -3,
+    -12,
+    -20,
+    -30,
+    -37,
+    43,
+    40,
+    31,
+    21,
+    14,
+    2
+   ]
+  },
+  "curve5_above_1e-07": {
+   "tick": 609,
+   "max_normalized_arclength_gap_m": 2.157370023632104
+  },
+  "curve5_above_0.001": {
+   "tick": 609,
+   "max_normalized_arclength_gap_m": 2.157370023632104
+  },
+  "p0_above_1e-07": {
+   "tick": 610,
+   "time_s": 61.0,
+   "magnitude": 0.05025714483281175
+  },
+  "p0_above_0.001": {
+   "tick": 610,
+   "time_s": 61.0,
+   "magnitude": 0.05025714483281175
+  },
+  "v0_above_1e-07": {
+   "tick": 610,
+   "time_s": 61.0,
+   "magnitude": 0.5025714483280929
+  },
+  "v0_above_0.001": {
+   "tick": 610,
+   "time_s": 61.0,
+   "magnitude": 0.5025714483280929
+  }
+ }
+}

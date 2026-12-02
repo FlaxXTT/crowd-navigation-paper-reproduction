@@ -1,0 +1,3 @@
+condition,id,added_s,end_s,arrived,dist_m,observed_time_s,avg_speed_m_s,slow_s,last_x_m,last_y_m,path_changes
+frozen_replay,0,0,90.4,1,54.27983274,90.4,0.6004406276548673,0.8,24.02086761,13.68050113,4
+no_fallback,0,0,91.2,1,54.73116862,91.2,0.6001224629385965,0.8,24.015072,13.67930457,3

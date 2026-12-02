@@ -1,0 +1,36 @@
+--- frozen_abs/local.cpp
++++ raw_angle/local.cpp
+@@ -417,26 +417,25 @@
+         double gap=norm2(d)-diameter*diameter;touching|=gap<=eps;
+         discs.push_back({d,agents[j].v,gap});
+     }
++    auto raw_angle=[](Vec u,Vec v){
++        float ux=u.x,uy=u.y,vx=v.x,vy=v.y;
++        const double lengths=std::sqrt(ux*ux+uy*uy)*std::sqrt(vx*vx+vy*vy);
++        return std::acos(lengths==0?0.0f:float((ux*vx+uy*vy)/lengths));
++    };
+     const bool old_heading=norm2(a.v)>eps*eps;
+     const double old_angle=old_heading?signed_angle(center,a.v):0;
+     double best=inf;LocalPlan winner{{},{},false};
+     const auto& samples=angles();
+     for(size_t j=0;j<samples.size();++j){
+         const Sample& s=samples[j];
+-        // The two angular penalties are in radians; the angle of a zero
+-        // reference vector has no penalty.
+-        const double signed_offset=j%2?s.offset:-s.offset;
+-        double change=std::abs(signed_offset-old_angle);
+-        if(change>pi)change=2*pi-change;
+-        const double direction_cost=(norm2(adjusted)>eps*eps?s.offset:0)+(old_heading?change:0);
+         const Vec ray{center.x*s.cosine-center.y*s.sine,center.x*s.sine+center.y*s.cosine};
+         double wall_distance=sight;
+         bool wall_known=touching;
+         for(double fraction:{.5,1.0}){
+-            const double lower=direction_cost+std::abs(fraction-1);
+-            if(lower>=best-eps)continue;
+             const double speed=a.speed*fraction;
+             const Vec velocity=ray*speed;
++            const double lower=raw_angle(velocity,adjusted)+raw_angle(velocity,a.v)+std::abs(fraction-1);
++            if(!std::isfinite(lower) || lower>=best-eps)continue;
+             double distance=touching?0.0:sight;
+             if(!touching){
+                 if(!wall_known){

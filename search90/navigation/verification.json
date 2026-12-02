@@ -1,0 +1,88 @@
+{
+  "prefix_checks": [
+    {
+      "candidate": "absolute",
+      "arm": "std",
+      "frames": 1400,
+      "arrivals": 232
+    },
+    {
+      "candidate": "absolute",
+      "arm": "std20",
+      "frames": 1400,
+      "arrivals": 210
+    },
+    {
+      "candidate": "absolute",
+      "arm": "streams",
+      "frames": 1400,
+      "arrivals": 228
+    },
+    {
+      "candidate": "absolute",
+      "arm": "streams20",
+      "frames": 1400,
+      "arrivals": 216
+    },
+    {
+      "candidate": "body_margin",
+      "arm": "std",
+      "frames": 1400,
+      "arrivals": 231
+    },
+    {
+      "candidate": "body_margin",
+      "arm": "std20",
+      "frames": 1400,
+      "arrivals": 215
+    },
+    {
+      "candidate": "body_margin",
+      "arm": "streams",
+      "frames": 1400,
+      "arrivals": 229
+    },
+    {
+      "candidate": "body_margin",
+      "arm": "streams20",
+      "frames": 1400,
+      "arrivals": 221
+    },
+    {
+      "candidate": "disk_sight",
+      "arm": "std",
+      "frames": 1400,
+      "arrivals": 234
+    },
+    {
+      "candidate": "disk_sight",
+      "arm": "std20",
+      "frames": 1400,
+      "arrivals": 216
+    },
+    {
+      "candidate": "disk_sight",
+      "arm": "streams",
+      "frames": 1400,
+      "arrivals": 232
+    },
+    {
+      "candidate": "disk_sight",
+      "arm": "streams20",
+      "frames": 1400,
+      "arrivals": 222
+    }
+  ],
+  "geometry": {
+    "geometry_checks": [
+      "point_ray_fraction=1",
+      "disk_ray_fraction=0.354165",
+      "analytic_disk_fraction=0.354174",
+      "clear_and_recovery=passed"
+    ],
+    "edge_checks": [
+      "fragment_decision=0",
+      "physical_decision=-1"
+    ]
+  }
+}

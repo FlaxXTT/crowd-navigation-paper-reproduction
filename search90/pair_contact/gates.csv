@@ -1,0 +1,7 @@
+mode,seed,std_flux_delta,streams_flux_delta,faster,more,passed
+roots,20201203,0,0,True,True,False
+roots,71001,0,0,True,True,False
+separating,20201203,-21,63,True,True,False
+separating,71001,37,43,True,True,False
+ignore_all,20201203,12,62,True,True,False
+ignore_all,71001,15,58,True,True,False

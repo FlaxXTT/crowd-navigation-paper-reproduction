@@ -1,0 +1,29 @@
+--- 
++++ 
+@@ -422,18 +422,16 @@
+         const double lengths=std::sqrt(ux*ux+uy*uy)*std::sqrt(vx*vx+vy*vy);
+         return std::acos(lengths==0?0.0f:float((ux*vx+uy*vy)/lengths));
+     };
+-    const bool old_heading=norm2(a.v)>eps*eps;
+-    const double old_angle=old_heading?signed_angle(center,a.v):0;
+-    double best=inf;LocalPlan winner{{},{},false};
+-    const auto& samples=angles();
+-    for(size_t j=0;j<samples.size();++j){
+-        const Sample& s=samples[j];
+-        const Vec ray{center.x*s.cosine-center.y*s.sine,center.x*s.sine+center.y*s.cosine};
+-        double wall_distance=sight;
+-        bool wall_known=touching;
+-        for(double fraction:{.5,1.0}){
++
++    double best=inf; LocalPlan winner{{},{},false};
++    for (double fraction:{.5,1.0}) {
++        for(int ai=0; ai<15; ++ai) {
++            const double theta=pi*double(ai-7)/14;
++            const Vec ray{center.x*std::cos(theta)-center.y*std::sin(theta),center.x*std::sin(theta)+center.y*std::cos(theta)};
+             const double speed=a.speed*fraction;
+             const Vec velocity=ray*speed;
++            double wall_distance=sight;
++            bool wall_known=false;
+             const double lower=raw_angle(velocity,adjusted)+raw_angle(velocity,a.v)+std::abs(fraction-1);
+             if(!std::isfinite(lower) || lower>=best-eps)continue;
+             double distance=touching?0.0:sight;

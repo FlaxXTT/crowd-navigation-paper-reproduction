@@ -1,0 +1,23 @@
+{
+  "angle": "",
+  "cosAngle": "",
+  "GetCost": "",
+  "firstTTC": "",
+  "contact": "",
+  "source_paths": {
+    "policy.h": "include/core/policy.h",
+    "vector2D.h": "include/tools/vector2D.h",
+    "agent.cpp": "src/core/agent.cpp",
+    "costFunction.cpp": "src/core/costFunction.cpp",
+    "policy.cpp": "src/core/policy.cpp",
+    "worldBase.cpp": "src/core/worldBase.cpp"
+  },
+  "git_blobs": {
+    "policy.h": "8f7d755eac4193939fee91f6a5fc353dbb5957ae",
+    "vector2D.h": "05f5ee1c146bda0b9415a0b9cd5d09e5f3f77762",
+    "agent.cpp": "658422cbbf2d179e7d33310baaa381079a7a2d7d",
+    "costFunction.cpp": "bef178585a2b4c5d1c24e18ee6b2796360fb6df1",
+    "policy.cpp": "9f95c093a3ea3ff090b826ff61d07c4a121c154e",
+    "worldBase.cpp": "60a3c5a8e818cd7cb9f2b900a7f6105cb604b5f8"
+  }
+}

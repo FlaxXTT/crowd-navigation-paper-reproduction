@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "command": [
+      "g++",
+      "-Isearch90\\wall_response",
+      "-Isearch90\\friction_range\\build\\k60000",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Isearch90\\historical_kernel",
+      "search90\\wall_response\\build\\sim.cpp",
+      "search90\\deep\\doors_friction\\planning.cpp",
+      "search90\\historical_kernel\\build\\local.cpp",
+      "-o",
+      "search90\\wall_response\\build\\sim.exe"
+    ],
+    "official_sim": "4317b493fcdb11d74c5283eaa1ac7c48b64841736b36a4c8e17e6ce46ec60aec",
+    "original_executable": "1248710ba33c13f10dd8a523a8dafc6a3399604ad14641b8467c780379913780",
+    "generated_sim": "3f3498bb2efd5598bf18eba1e854b921dd898f8d2b9c9adf49596364a0489ee5",
+    "slide": "25ad79b348e98ab4776344ca658088f6a21d456f3bf23e25f78061a29ad7b759"
+  },
+  "exe": "52b82d39d622e666a6c2227b99e058bc3abd7046f17ee9a62410867983eada0b"
+}

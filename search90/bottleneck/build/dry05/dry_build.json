@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "cmd": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Isearch90\\historical_kernel",
+      "search90\\bottleneck\\build\\dry05\\sim.cpp",
+      "search90\\deep\\doors_friction\\planning.cpp",
+      "search90\\historical_kernel\\build\\local.cpp",
+      "-o",
+      "search90\\bottleneck\\build\\dry05\\sim.exe"
+    ],
+    "test": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Iexperiment",
+      "-Isearch90\\bottleneck\\build\\dry05",
+      "search90\\bottleneck\\static_fixture.cpp",
+      "-o",
+      "search90\\bottleneck\\build\\dry05\\fixture.exe"
+    ],
+    "parent": "f68260838e1129e8afb27002e7bb6c636b3645b6d6985979beea156fb39ae3ee",
+    "sources": [
+      "18d8fc1f47ebbbb1d366f368eaad1ad415367df544b54806b7e02571fb00f845",
+      "9929451dcaffe254f6ef1a56bd786b648fb2df41108a963a26bbebe39f418f23",
+      "7e5b8b93486dc379e5c8dac63bd6987718a288c2c4b94e35a0795f60de65b6ff"
+    ]
+  },
+  "exe": "5d77c7367c8418c35eb1c539abe7ddad16b1ff5f651509c0134a5c0967e9f4d5",
+  "fixture": "2b15c303848a26bc1834f627b892de51297011d35ca826fd6bee800dda60a581"
+}

@@ -1,0 +1,17 @@
+model,scene,variant,direction,n,failed,classes,top_count,top_share,top_sequence
+frozen,ut_one,std,0,360,0,1,360,1.0,-3 -12 -20 -30 -37 43 40 31 21 14 2
+frozen,ut_one,std20,0,360,0,1,360,1.0,-3 -12 -20 -30 -37 43 40 31 21 14 2
+frozen,ut_two,std,0,180,0,1,180,1.0,-3 -12 -20 -30 -37 43 40 31 21 14 2
+frozen,ut_two,std,1,180,0,1,180,1.0,-2 -14 -21 -31 -40 -43 37 30 20 12 3
+frozen,ut_two,std20,0,180,0,1,180,1.0,-3 -12 -20 -30 -37 43 40 31 21 14 2
+frozen,ut_two,std20,1,180,0,1,180,1.0,-2 -14 -21 -31 -40 -43 37 30 20 12 3
+frozen,ut_guide,std,0,180,0,1,180,1.0,-3 -12 -20 -30 -37 43 40 31 21 14 2
+frozen,ut_guide,std,1,180,0,1,180,1.0,-1 -11 -19 -29 -38 -44 39 32 22 13 4
+raw_video_aligned,ut_one,std,0,360,0,1,360,1.0,-3 -12 -19 -30 -37 43 36 29 18 11 2
+raw_video_aligned,ut_one,std20,0,360,0,1,360,1.0,-3 -12 -19 -30 -37 43 36 29 18 11 2
+raw_video_aligned,ut_two,std,0,180,0,1,180,1.0,-3 -12 -19 -30 -37 43 36 29 18 11 2
+raw_video_aligned,ut_two,std,1,180,0,1,180,1.0,-2 -11 -18 -29 -36 -43 37 30 19 12 3
+raw_video_aligned,ut_two,std20,0,180,0,1,180,1.0,-3 -12 -19 -30 -37 43 36 29 18 11 2
+raw_video_aligned,ut_two,std20,1,180,0,1,180,1.0,-2 -11 -18 -29 -36 -43 37 30 19 12 3
+raw_video_aligned,ut_guide,std,0,180,0,1,180,1.0,-3 -12 -19 -30 -37 43 36 29 18 11 2
+raw_video_aligned,ut_guide,std,1,180,0,1,180,1.0,-1 -13 -15 -31 -33 -44 40 32 22 14 4

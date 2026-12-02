@@ -1,0 +1,7 @@
+scene,variant,requested_t,frame_t,frame_minus_requested,frame_n,frame_cumulative_arrived,trace_t,trace_minus_requested,dots,arrived_dots,status
+ut_one,ca,120,120.0,0.0,356,0,120.0,0.0,356,0,observed
+ut_one,std,120,120.0,0.0,336,24,120.0,0.0,336,0,observed
+ut_one,std20,120,120.0,0.0,344,16,120.0,0.0,345,1,observed
+ut_two,std,120,120.0,0.0,354,6,120.0,0.0,354,0,observed
+ut_two,std20,120,120.0,0.0,349,11,120.0,0.0,349,0,observed
+ut_guide,std,120,120.0,0.0,346,14,120.0,0.0,346,0,observed

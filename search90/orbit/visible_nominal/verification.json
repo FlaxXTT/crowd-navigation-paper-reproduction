@@ -1,0 +1,12 @@
+{
+  "reference": "search90\\density_speed\\runs\\3000\\visible_nominal\\20201203\\raw\\circle__complete",
+  "identical": [
+    "events",
+    "trace",
+    "individuals",
+    "frames",
+    "damping",
+    "transfer",
+    "walking"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "diff_base": "04b8ba538e7243ce47ae7d0326e2e8bae9de0dc216b5608bdc433057a533e6ce",
+  "source": "f139fda51d41948aa3bb65f0f326290490ba4345641e597e90c417c632019740",
+  "exe": "4b4668b97fb30ded395a92c3d0442c1204bbfdbab44648148b9c3b96ecfadafc",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "search90\\deep\\visiblearea\\local.cpp",
+    "experiment/sim.cpp",
+    "experiment/planning.cpp",
+    "-o",
+    "search90\\deep\\visiblearea\\sim.exe"
+  ]
+}

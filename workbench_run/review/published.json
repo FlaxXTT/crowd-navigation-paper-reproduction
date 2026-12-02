@@ -1,0 +1,112 @@
+{
+  "rows": [
+    [
+      "第一轮 · 两个证据视角",
+      "gpt-6.2-astra 核对方法白名单与实现，gpt-6.2-sol 独立重算结果并核查图表。两份反馈分别写入私有文件。"
+    ],
+    [
+      "第二轮 · 独立裁决",
+      "gpt-6.1-terra 在新会话核对 10 个问题 ID。修订包括速度转策略的分支、ID 10 的计划路程差、图 10 计时来源和跨场景比较标签。科学门槛保持锁定。"
+    ],
+    [
+      "第三轮 · 修订复核",
+      "gpt-6.1-sol 只核对保留问题是否修正。方法、结果、裁决和复核四次调用分别新建空上下文。交付检查通过后结束，未启动额外科学试验。"
+    ]
+  ],
+  "decisions": [
+    {
+      "id": "M01",
+      "decision": "采纳",
+      "reason": "论文 §4.2.2 和 blind/method.md §3 对不相交的邻人预测线段仍有左右区域重叠判定；现有卡片只描述相交分支。",
+      "action": "补一句未排除且不相交时按邻人预测线段与左右区域的重叠判侧；同时把“当前位置加速度向量乘预测时长”改为“当前位置加上速度向量与预测时长的乘积”。"
+    },
+    {
+      "id": "M02",
+      "decision": "采纳",
+      "reason": "论文 §6 的接受式以当前位置至吸引点距离加吸引点至目标的旧路径长度为基准；“旧剩余长度”在偏离旧路时不够明确。",
+      "action": "简述该两段之和，保留原有不等式和 W。"
+    },
+    {
+      "id": "M03",
+      "decision": "采纳",
+      "reason": "blind/method.md §9 记载论文未规定无合格候选的回退，本地 experiment/sim.cpp 记录 strict_empty 并取零目标速度；原卡片没有表明这一边界。",
+      "action": "标明无相容候选时论文未规定，本地实现取零目标速度。"
+    },
+    {
+      "id": "M04",
+      "decision": "部分采纳",
+      "reason": "表 1 图注确为双侧 Student t 检验 p<0.001，atlas 表 1 已说明；方法卡省略不影响限值判定。",
+      "action": "若在方法卡补充，明确这是论文显著性门槛，与本地只检验方向的科学限值分开；无需作为阻塞修改。"
+    },
+    {
+      "id": "M05",
+      "decision": "采纳",
+      "reason": "论文 §5.2 和 blind/method.md §3 明确路径跟随策略只考虑静态障碍，避碰策略也考虑邻人；调整层对象子集未单列。",
+      "action": "简短标明两个确定的对象集合及调整层未单列的边界。"
+    },
+    {
+      "id": "ID10_REMAINING_PLAN",
+      "decision": "采纳",
+      "reason": "route_audit/报告.md 四种路程差表明 1.311307 m 是新旧剩余计划差，而非新计划长度；原文句式错误。",
+      "action": "写新计划 55.8606 m、旧剩余计划 54.5493 m，差 +1.3113 m；区分同一对截线的 +0.9005 m 与立即接受相对延迟一帧的全程 +0.3126 m。"
+    },
+    {
+      "id": "FIG10_RERUN_TIMING",
+      "decision": "采纳",
+      "reason": "rerun/evidence.json 给出本轮九配置十项小计 8.8375–26.5044 μs，atlas fig10.local 的 6.07–21.27 是冻结运行；图像切换须同步区分。",
+      "action": "按图像视图标明各自范围和来源；说明计时不在 148 个运动文件的字节一致检查内。"
+    },
+    {
+      "id": "SCIENCE_CONTRAST_LABELS",
+      "decision": "采纳",
+      "reason": "report.js 的 checks 仅显示增强变体，ci_result.json 明确各自 baseline，T3 的两个 Standard 属不同场景。",
+      "action": "显示完整场景与增强配置减基线配置；保持 limits.json 中的不等号、零界限和既有结果。"
+    },
+    {
+      "id": "HISTORICAL_PAIRED_SAMPLE",
+      "decision": "采纳",
+      "reason": "independent_audit/diagnostics/seed/report.md 将 35 个差值限定在两臂均合格的同一请求 ID，且入场时刻或地点可能不同。",
+      "action": "说明这是五个固定种子的历史解盲诊断，仅涉及两配置均合格的请求交集，35 个配置差值均为正。"
+    },
+    {
+      "id": "FIG5_NEIGHBOR_TIMING",
+      "decision": "采纳",
+      "reason": "论文 §4.2.2 及 blind/method.md §3 先排除特定前后位置，再在主体到达交点时判断邻人侧向；“各自到达交点的时间”易误导。",
+      "action": "改写为先排除初始在后方或预测末位在前方的邻人，相交时读取主体到交点那一刻邻人的侧向。"
+    }
+  ],
+  "review_roles": [
+    {
+      "round": 1,
+      "role": "methods",
+      "model": "gpt-6.2-astra",
+      "context": "fork_turns=none",
+      "file": "private/method.json",
+      "task": "按方法白名单核对算法步骤、对象域和实现边界，限制六项有依据的意见。"
+    },
+    {
+      "round": 1,
+      "role": "results",
+      "model": "gpt-6.2-sol",
+      "context": "fork_turns=none",
+      "file": "private/results.json",
+      "task": "从本轮个体记录重算统计，对照论文图表及页面声称的结论，限制六项有依据的意见。"
+    },
+    {
+      "round": 2,
+      "role": "adjudication",
+      "model": "gpt-6.1-terra",
+      "context": "fork_turns=none",
+      "file": "ruling.json",
+      "task": "核查一审的实质意见，接受、部分接受或驳回，允许证据报告发布但不得覆盖科学失败。"
+    },
+    {
+      "round": 3,
+      "role": "release",
+      "model": "gpt-6.1-sol",
+      "context": "fork_turns=none",
+      "file": "release.json",
+      "task": "只复核二审保留的问题是否修正，一次后结束；未经解决的阻塞问题保留。"
+    }
+  ]
+}

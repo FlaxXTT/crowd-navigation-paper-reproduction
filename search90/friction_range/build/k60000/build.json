@@ -1,0 +1,28 @@
+{
+  "model": "k60000",
+  "kappa": 60000,
+  "mu": null,
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "search90\\friction_range\\build\\k60000\\sim.cpp",
+    "search90\\contact_search\\build\\feb13\\local.cpp",
+    "search90\\contact_search\\build\\planning.o",
+    "-o",
+    "search90\\friction_range\\build\\k60000\\sim.exe"
+  ],
+  "files": {
+    "search90/friction_range/build/k60000/tangent.hpp": "a25cde74a0dbb09e419e96b861d7ec73620eb349aad97558b3ac75bd56c8537b",
+    "search90/friction_range/build/k60000/sim.cpp": "4317b493fcdb11d74c5283eaa1ac7c48b64841736b36a4c8e17e6ce46ec60aec",
+    "search90/contact_search/build/feb13/local.cpp": "1b860c9c31ba2dd4a50394bda694773f05bce2557591b58d09e0aad776e39afe",
+    "search90/contact_search/build/planning.o": "da837520f6e12933deb50b3c58d0c93df574b301422ca461271c3af02e8e1939",
+    "experiment/model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7",
+    "search90/contact_search/history/feb13_vector2D.h": "0bad75c7a33f1a7767a730c9e16fbbb4d9286c76bc20b8ab599ac2e7f0bd5c80"
+  },
+  "binary": "45cc1372e76d0a67befe505f6381919fcde2532513a5b73feb369c50823b47a4"
+}

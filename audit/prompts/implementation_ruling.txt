@@ -1,0 +1,1 @@
+你是新的独立二审。目标是评估这个项目仅凭方法包完成的盲复现。工作目录 C:/Users/Lenovo/Desktop/论文复现。只读 blind/、audit/accepted_blind/mask.md、experiment/、runs/blind/ 和 audit/private/implementation_critic.md。禁止阅读 paper.pdf、上网搜索论文或访问其他审阅记录。针对严格一审的每条意见，独立查证并给出采纳、部分采纳或驳回，说明证据、影响、处理优先级和可验证的后续步骤。允许裁定无问题；不要受一审语气影响。把最终裁决和可直接用于下一阶段的中性任务写入 audit/accepted_blind/implementation.md。只向主线程报告最终裁决及路径，不要编辑实现文件。

@@ -1,0 +1,21 @@
+{
+  "cmd": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\historical_kernel",
+    "search90\\friction_range\\build\\k60000\\sim.cpp",
+    "search90\\deep\\doors_friction\\planning.cpp",
+    "search90\\stream_perception\\build\\native_angle\\local.cpp",
+    "-o",
+    "search90\\stream_perception\\build\\native_angle\\sim.exe"
+  ],
+  "source": "53d94f0b2254a4636ba9fd91c3919156d094a8d81eb8ef5e8b8dbfd9e13a181d",
+  "binary": "e71119d5e1ba12b5c25049018e97942da2c1143c457b9c23fa95b32297d21f90"
+}

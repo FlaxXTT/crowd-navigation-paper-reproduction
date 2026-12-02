@@ -1,0 +1,24 @@
+--- frozen_abs/local.cpp
++++ stream_fov/local.cpp
+@@ -243,15 +243,18 @@
+     visible_walls(a.p,result.edges);return result;
+ }
+ Vec streams(const std::vector<Agent>& agents,int i,const Nearby& n,Vec preferred){
+-    if(n.agents.empty() || norm2(preferred)<eps*eps)return preferred;
+-    const Agent& a=agents[i];const Vec d=heading(a);
++    if(norm2(preferred)<eps*eps)return preferred;
++    const Agent& a=agents[i];const Vec d=norm2(a.v)>eps*eps?a.v:heading(a);
+     const Vec alignment=norm2(a.v)>eps*eps?a.v:preferred;
+     std::array<int,5> selected;
+     int used=0;
+     // Perceive supplies visible neighbors in increasing distance before
+     // appending additional contacts. Back-facing or occluded contacts do not vote.
+     if(n.world)walls.prepare(*n.world);
+-    for(int j:n.agents){
++    NeighborSearch query{agents,i,a.p,d,{},0,{}};
++    if(!people.nodes.empty())query.visit(0);
++    for(int index=0;index<query.size;++index){
++        int j=query.top[index].second;
+         Vec displacement=agents[j].p-a.p;
+         if(dot(displacement,d)<-eps || norm2(displacement)>stream_range*stream_range ||
+            (n.world && !walls.visible(a.p,agents[j].p)))continue;

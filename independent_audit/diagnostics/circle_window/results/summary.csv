@@ -1,0 +1,8 @@
+variant,n,arrived_180s,arrived_300s,arrived_600s,last_arrival_s
+std20,80,74,74,74,60.5
+std05,80,75,75,75,100.6
+std01s,80,78,78,78,76.4
+streams20,80,78,78,78,61.3
+streams05,80,76,76,76,60.4
+streams01s,80,76,76,76,67.6
+complete,80,78,78,78,93.0

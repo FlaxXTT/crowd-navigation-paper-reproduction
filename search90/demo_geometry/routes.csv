@@ -1,0 +1,5 @@
+layout,vertices,purple_gap_width_m,first_x_at_purple_mid_y,enters_purple_gap,lower_gates_x,initial_first_lower_gate_y,lower_top_width_m,lower_middle_width_m,lower_bottom_width_m
+legacy,30,1.0,3.611988629792444,False,11.75,2.538466,1.0,1.0,1.0
+continuous,0,0.9807265976207882,,False,11.505190298546506,,0.9807265976207882,0.9807265976207873,0.9807265976207876
+snapped_paper,31,1.0,6.499998093867496,True,11.5,2.500004,1.0,1.0,1.0
+snapped_video,31,1.0,6.499998093867496,True,11.5,2.500004,1.0,1.0,1.0

@@ -1,0 +1,11 @@
+{
+  "reference": {
+    "p10_m": 0.4008644365014991,
+    "median_m": 0.4642661084046633,
+    "p90_m": 0.5378337268269888
+  },
+  "selected": [
+    5000
+  ],
+  "criterion": "postpeak exact 56, mean absolute error of nearest-neighbor P10/P50/P90"
+}

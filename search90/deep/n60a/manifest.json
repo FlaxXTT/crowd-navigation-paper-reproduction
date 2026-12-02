@@ -1,0 +1,31 @@
+{
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\friction_range\\build\\k60000",
+    "-Isearch90\\historical_kernel",
+    "search90\\deep\\n60a\\sim.cpp",
+    "search90\\deep\\n60a\\planning.cpp",
+    "search90\\contact_search\\build\\feb13\\local.cpp",
+    "-o",
+    "search90\\deep\\n60a\\sim.exe"
+  ],
+  "inputs": {
+    "search90/deep/n60a/sim.cpp": "a7fe81229cf7bcc3123d2b311a4501a34dc0cc549d020ffdffd4c391fa7c10b6",
+    "search90/deep/n60a/planning.cpp": "3a3c02505c98a4d0d37da7a2bbca2d35ac7d6c1ed7b52884504af6c7a1645075",
+    "search90/contact_search/build/feb13/local.cpp": "1b860c9c31ba2dd4a50394bda694773f05bce2557591b58d09e0aad776e39afe",
+    "search90/friction_range/build/k60000/tangent.hpp": "a25cde74a0dbb09e419e96b861d7ec73620eb349aad97558b3ac75bd56c8537b",
+    "search90/door_graph.inc": "143dd5652f5bf09b713ad7ea5e020e9c4bc42dfc2a2a4c950c085abfc5e49376"
+  },
+  "binary": "99e7d78d1c3c4073855d14cb858ddfc4385a9678aceea549ef673e7735644f53",
+  "contact": "k60000",
+  "local": "feb13",
+  "keep": "accept"
+}

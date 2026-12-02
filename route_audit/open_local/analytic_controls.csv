@@ -1,0 +1,13 @@
+case,year,candidate,speed,analytic_ttc,native_ttc,analytic_agreement,native_cost,distance,first
+empty_straight,2019,0,0.5,inf,inf,True,0.5,5.0,none
+empty_straight,2019,1,1.0,inf,inf,True,0.0,5.0,none
+empty_straight,2026,0,0.5,inf,inf,True,0.5,5.0,none
+empty_straight,2026,1,1.0,inf,inf,True,0.0,5.0,none
+perpendicular_crossing,2019,0,1.0,1.6464466094067263,1.646446586,True,3.353553295,1.646446586,agent_1
+perpendicular_crossing,2026,0,1.0,1.6464466094067263,1.646446586,True,3.353553295,1.646446586,agent_1
+wall_interior,2019,0,1.0,1.75,inf,False,0.0,5.0,none
+wall_interior,2026,0,1.0,1.75,1.75,True,3.25,1.75,wall_1
+separated_equal_velocities,2019,0,1.0,inf,-0.0,False,5.0,-0.0,agent_1
+separated_equal_velocities,2026,0,1.0,inf,-0.0,False,5.0,-0.0,agent_1
+exact_tangent_double_root,2019,0,2.0,1,16.0,False,1.0,5.0,agent_1
+exact_tangent_double_root,2026,0,2.0,1,16.0,False,1.0,5.0,agent_1

@@ -1,0 +1,30 @@
+{
+  "candidate": "v60a",
+  "parent_binary": "0212791e677e9b6de62d75ad9bb727ca4045b1897887c160a09f818431af2d98",
+  "command": [
+    "g++",
+    "-Isearch90\\selected_performance\\v60a\\build",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\friction_range\\build\\k60000",
+    "-Isearch90\\historical_kernel",
+    "-fopenmp",
+    "search90\\selected_performance\\v60a\\build\\sim.cpp",
+    "search90\\selected_performance\\v60a\\build\\planning.cpp",
+    "search90\\selected_performance\\v60a\\build\\local.cpp",
+    "-o",
+    "search90\\selected_performance\\v60a\\build\\sim.exe"
+  ],
+  "sources": {
+    "local.cpp": "e4f3836474ac680662b356ca7665da57a11c2bcac0f4b2cbf11ce55325ac5a7e",
+    "model.hpp": "c7cf2de7678dddd09fdba71b1a9541d4821333f3dd81d443ffa488a22bede4f3",
+    "planning.cpp": "6a0821c7c7acdfe6fb723d4fbda8b55b5a3262994176d3d4c3d8ef87bcc3b0bf",
+    "sim.cpp": "d2bb0236d3f2a7ffb555135c8f963a195db1c8f0e53402bc1cf38e650f24ef85"
+  }
+}

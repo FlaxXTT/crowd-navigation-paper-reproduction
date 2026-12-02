@@ -1,0 +1,19 @@
+--- control/local.cpp
++++ separating/local.cpp
+@@ -414,7 +414,7 @@
+     }
+     for(int j:n.agents){
+         Vec d=agents[j].p-a.p;
+-        double gap=norm2(d)-diameter*diameter;touching|=gap<=eps;
++        double gap=norm2(d)-diameter*diameter;
+         discs.push_back({d,agents[j].v,gap});
+     }
+     auto raw_angle=[](Vec u,Vec v){
+@@ -449,6 +449,7 @@
+                 if(lower+sight-distance>=best-eps)continue;
+                 for(const DiscNeighbor& b:discs){
+                     Vec rel=velocity-b.velocity;
++                    if(b.gap<=eps && dot(b.relative,rel)<0)continue;
+                     distance=std::min(distance,speed*disk_time(b.relative,b.gap,rel,norm2(rel)));
+                     if(lower+sight-distance>=best-eps)break;
+                 }

@@ -1,0 +1,24 @@
+{
+  "inputs": {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "experiment/sim.cpp",
+      "experiment/planning.cpp",
+      "search90\\historical_kernel\\nominal\\local.cpp",
+      "-o",
+      "search90\\historical_kernel\\nominal\\sim.exe"
+    ],
+    "original_source_sha256": "e74439bc59e3273751c1e221df461a87dd31f3c6199eb0760f190588f1ca0617",
+    "source_sha256": "9b9edea1ac6eb3aa0ddc8b865ad924d0e0c38d66341ba86b7470deec452b7985",
+    "from_formula": "const float deviationFromPreferredSpeed = abs(speed - prefSpeed) / prefSpeed;",
+    "to_formula": "const float deviationFromPreferredSpeed = abs(speed - agent->getPreferredSpeed()) / agent->getPreferredSpeed();"
+  },
+  "binary": "d2cdcedb93bc9c4b4ca7b1d698246c26c6bddd3206b65546a54cbee4d1e494f3"
+}

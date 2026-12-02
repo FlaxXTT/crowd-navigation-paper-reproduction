@@ -1,0 +1,91 @@
+{
+ "id": 151,
+ "intervention_tick": 608,
+ "formal": {
+  "std": {
+   "events.csv": {
+    "equal": true,
+    "bytes": 15975,
+    "sha256": "a2cc4748e06678004d06abb161684757998535d1b1d6982d53e335e43e71c631"
+   },
+   "frames.csv": {
+    "equal": true,
+    "bytes": 117360,
+    "sha256": "f7d6018609e0b24ae6e012b4a66597885d9b5fb20eceda0da6421b9c0063daaf"
+   },
+   "individuals.csv": {
+    "equal": true,
+    "bytes": 33275,
+    "sha256": "e0ed84e4326483444fa50a5c8871f097b1db667d55af75e1afc5e0c9e57ce530"
+   },
+   "trace.csv": {
+    "equal": true,
+    "bytes": 26309,
+    "sha256": "325c836ccc08aff326d8108eab0207fd0f674c23fd797e68f863b6d9a8d944d7"
+   }
+  },
+  "std20": {
+   "events.csv": {
+    "equal": true,
+    "bytes": 757672,
+    "sha256": "04357f04b56f8f9764d15d45674959acef3b2127a8f4c8119499038cc89e4c54"
+   },
+   "frames.csv": {
+    "equal": true,
+    "bytes": 117237,
+    "sha256": "31854cd76c744b8a02a40df7f1e2811f7fa7583c734c51675924e1888091d5ad"
+   },
+   "individuals.csv": {
+    "equal": true,
+    "bytes": 33183,
+    "sha256": "4671f3889e4701b5411359bac35ee5f5a356b242a5d8b553f9915464a66f3b9e"
+   },
+   "trace.csv": {
+    "equal": true,
+    "bytes": 28660,
+    "sha256": "1e66398d2886de3ae8a9fe0cbb4ba58838bbf2043b82cb160bde8db74664c321"
+   }
+  }
+ },
+ "prefix_csv": {
+  "events.csv": {
+   "equal": true,
+   "bytes": 33894,
+   "sha256": "08658506733e8a1ca8e1d54c083f10827dd62903006bea410f6b32acfa94ab95"
+  },
+  "frames.csv": {
+   "equal": true,
+   "bytes": 21828,
+   "sha256": "ed4a57c56cefeaecc1b02b39c2b18139ea034a758d5c7146f1d3879e0392a84b"
+  },
+  "individuals.csv": {
+   "equal": true,
+   "bytes": 50,
+   "sha256": "8010cf824f52e199d31d2457df21c228f388534449df8e696ebe74a21d6bf021"
+  },
+  "trace.csv": {
+   "equal": true,
+   "bytes": 36,
+   "sha256": "852ba3d0ba40dbdc2babed9e6a8150de051af6f8e3dd5b2fb243f38feae1a070"
+  }
+ },
+ "prefix_selected_frames": {
+  "equal": true,
+  "bytes": 96872,
+  "sha256": "b60d5b1f384394bc5a40b7f9afa616c3ac1a6ff8964ad02d999a12b6a6a2969c"
+ },
+ "frame_start_state.jsonl": {
+  "equal": true,
+  "bytes": 231658,
+  "sha256": "453b3be51f60d3d547a295f20305ef4b66b30e7d24ca3087bc8445aa1cf182f0"
+ },
+ "event_608.json": {
+  "equal": true,
+  "bytes": 137226,
+  "sha256": "8f1af39ee5d161c52e3201aab1f7290eeaa6f482b6384b8aaff303296a7b4109"
+ },
+ "intervention_frame_same_motion_and_stage5": true,
+ "next_accept_tick": 609,
+ "next_accept_changes_channel": false,
+ "stage_flags_match_event_csv_all_three_arms": true
+}

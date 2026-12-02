@@ -1,0 +1,226 @@
+{
+  "repo": "https://github.com/FlaxXTT/paper-reproduction-workbench",
+  "commit": "0a662ebd37afb3817afee8f37c3f9f10e619e90d",
+  "snapshot": "upstream",
+  "mechanisms": [
+    {
+      "title": "自动编排与异常退出",
+      "detail": "n8n 依次投递执行与三路审计任务，轮询回执。执行异常进入错误分支。判定通过则存报告；退回、且仍有轮次时才提交反馈并启动下一轮。这里的 CI 指每轮证据提交后的程序化验收。",
+      "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/build_workflow.py#L68-L103",
+      "sources": [
+        {
+          "file": "build_workflow.py",
+          "first": 68,
+          "last": 103,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/build_workflow.py#L68-L103"
+        }
+      ]
+    },
+    {
+      "title": "锁定协议和图表证据",
+      "detail": "登记时保存独立验收计划及摘要。首次提取 1–48 条限值，每条须有论文原句、已锁定目标和数值边界，每个目标至少有一条指标限值。图中进入门禁的观测还须注明文件、面板和意义。证据不足的图面板可记为 needs_evidence。",
+      "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/paper_limits.py#L8-L67",
+      "sources": [
+        {
+          "file": "paper_limits.py",
+          "first": 8,
+          "last": 67,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/paper_limits.py#L8-L67"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 615,
+          "last": 625,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L615-L625"
+        }
+      ]
+    },
+    {
+      "title": "盲态执行与归档",
+      "detail": "盲态执行器收到方法材料、匿名目标、脱敏修订动作和稳定工作区。仓库检索延至揭盲。每轮先保存候选，再复跑、检查限值、登记两方证据摘要，随后写揭盲回执。",
+      "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L637-L659",
+      "sources": [
+        {
+          "file": "coordinator.py",
+          "first": 637,
+          "last": 659,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L637-L659"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 462,
+          "last": 482,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L462-L482"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 735,
+          "last": 741,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L735-L741"
+        }
+      ]
+    },
+    {
+      "title": "新工作区与独立复跑",
+      "detail": "复跑方收到固定代码快照、执行条件、新工作区和新令牌。其请求中没有候选输出。协调器从双方逐样本数据核算并逐项校验样本、上报值、重跑一致性及论文容差。服务回执本身不能证明机器隔离。",
+      "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L427-L447",
+      "sources": [
+        {
+          "file": "coordinator.py",
+          "first": 427,
+          "last": 447,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L427-L447"
+        },
+        {
+          "file": "reproduction_evidence.py",
+          "first": 279,
+          "last": 322,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/reproduction_evidence.py#L279-L322"
+        }
+      ]
+    },
+    {
+      "title": "CI 决定评审是否启动",
+      "detail": "两方须同时满足锁定限值。任一断言失败，当轮三路审计、挑刺、仲裁和常规终审跳过，程序直接产生失败反馈；连续失败诊断单独处理。",
+      "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/paper_limits.py#L69-L104",
+      "sources": [
+        {
+          "file": "paper_limits.py",
+          "first": 69,
+          "last": 104,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/paper_limits.py#L69-L104"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 660,
+          "last": 675,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L660-L675"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 701,
+          "last": 710,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L701-L710"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 750,
+          "last": 766,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L750-L766"
+        }
+      ]
+    },
+    {
+      "title": "全新评审上下文",
+      "detail": "执行器可延续自己的会话，其他 Agent 角色默认 fresh。Bridge 校验唯一请求编号和会话回执，协调器拒收该运行中重复使用的评审会话 ID。复审可接收前轮问题 ID、至多 240 字符的结论和可选断言名。",
+      "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/agent_routes.py#L80-L107",
+      "sources": [
+        {
+          "file": "agent_routes.py",
+          "first": 80,
+          "last": 107,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/agent_routes.py#L80-L107"
+        },
+        {
+          "file": "agent_routes.py",
+          "first": 19,
+          "last": 25,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/agent_routes.py#L19-L25"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 248,
+          "last": 256,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L248-L256"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 396,
+          "last": 405,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L396-L405"
+        }
+      ]
+    },
+    {
+      "title": "三视角、挑刺与裁决",
+      "detail": "方法、实验、结果各自审计。另开会话提出至多 32 项疑点；第二位逐条保留或驳回并说明理由。保留项须有可执行修订和可解析的论文与当轮证据引用，才进入仲裁。最终通过还要求模型同意、全部 CI 通过、无悬而未决的审计问题、历史问题复验通过。",
+      "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/adversarial_review.py#L7-L60",
+      "sources": [
+        {
+          "file": "adversarial_review.py",
+          "first": 7,
+          "last": 60,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/adversarial_review.py#L7-L60"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 507,
+          "last": 530,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L507-L530"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 742,
+          "last": 761,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L742-L761"
+        }
+      ]
+    },
+    {
+      "title": "任务和问题的去重",
+      "detail": "异步任务按运行、轮次、角色组成的键只提交一次。断言沿用原 ID；审计问题由角色、目标、措辞和位置计算短摘要，终审文字意见由原文计算摘要。相同键合并，未通过复验的旧问题继承。不同措辞可能产生不同键。",
+      "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L259-L289",
+      "sources": [
+        {
+          "file": "coordinator.py",
+          "first": 259,
+          "last": 289,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L259-L289"
+        },
+        {
+          "file": "reproduction_evidence.py",
+          "first": 435,
+          "last": 489,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/reproduction_evidence.py#L435-L489"
+        }
+      ]
+    },
+    {
+      "title": "轮次预算和停止条件",
+      "detail": "最多 3 轮。连续两轮 CI 失败立即停止，由单次诊断调用读取最近两轮各至多 8 项摘要。协调器先落盘并加锁，诊断报错也会停止。内置聊天接口的诊断输出上限为 1,024 token。达到轮数上限仍未获批则报告 needs_review。",
+      "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L533-L571",
+      "sources": [
+        {
+          "file": "coordinator.py",
+          "first": 533,
+          "last": 571,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L533-L571"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 751,
+          "last": 771,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L751-L771"
+        },
+        {
+          "file": "live_adapters.py",
+          "first": 303,
+          "last": 318,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/live_adapters.py#L303-L318"
+        },
+        {
+          "file": "coordinator.py",
+          "first": 793,
+          "last": 812,
+          "url": "https://github.com/FlaxXTT/paper-reproduction-workbench/blob/0a662ebd37afb3817afee8f37c3f9f10e619e90d/coordinator.py#L793-L812"
+        }
+      ]
+    }
+  ],
+  "local_adaptation": [
+    "Windows 本地编排与独立工作目录属于本次执行方式。上游桌面程序面向 macOS；完整实时模式要求独立执行器、复跑服务及评审端。操作系统进程隔离与全新模型会话须分别提供证据。",
+    "若本地给代码差异、参数、种子或场景建立排重指纹，固定生成退回理由，或因无新材料提前结束，应列为本地策略。上述源码的确定性停止条件为获批、轮次用尽、连续两轮 CI 失败，以及编排任务异常。",
+    "上游未给这篇人群导航论文设定任何具体数值、几何阈值或审阅通过票数。缺失作者输入时，候选与复跑一致只说明同一输入下可重复。论文数值的验收另需可比的协议、数据和来源明确的容差。"
+  ]
+}
+

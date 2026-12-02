@@ -1,0 +1,3 @@
+seed,unchanged_conditions,changed_conditions,ut_one,ut_two,ut_guide,machine_points,ut_one_numeric_ge90,ut_two_numeric_ge90,ut_guide_numeric_ge90,all_7_time_signs,two_way_benefit,guidance_benefit,circle_all_7
+20201203,24,20,38,27,45,48.569686411149824,False,False,False,False,True,True,False
+71001,24,20,37,18,48,47.25,False,False,False,False,True,True,False

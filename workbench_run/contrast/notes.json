@@ -1,0 +1,37 @@
+{
+  "fig6": {
+    "match": "两边的 CA-Only 与 Standard 都受阻，Standard+2.0 都到达且各有四次路径替换。",
+    "difference": "原图前三次换路在左半区，本轮左、右各两次。90.4 秒是本轮到达时间，作者未列逐事件时间或坐标。",
+    "why": "历史解盲消融只关闭梯形图搜索回退，22.2 秒的替换消失，主角仍在 91.2 秒到达。相同事件数不足以确认采用了同一路线。",
+    "code": "experiment/summarize.py · demo_tables；comparison/supplement/run.py · 移除单个规划回退分支",
+    "sources": ["workbench_run/atlas/fig6.png", "workbench_run/rerun/sandbox/results/tables/demo.csv", "workbench_run/rerun/sandbox/results/tables/demo_path_changes.csv", "comparison/supplement/results/demo.csv", "comparison/supplement/results/disable_fallback.patch"]
+  },
+  "fig7": {
+    "match": "同在 120 秒，CA-Only 聚在入口，Standard 贴着内侧通道，Standard+2.0 分散在更多通道。",
+    "difference": "分流后，原文 Standard+2.0 比 Standard 快 13.17 秒，本轮慢 14.47 秒。原图未公布逐人坐标或此刻的精确人数。",
+    "why": "本轮这两组合格者的平均路程从 71.71 米增至 81.60 米，平均速度仅从 0.621 增至 0.630 米/秒。历史速度代价试验缩小了时间效应误差，仍未恢复其方向。",
+    "code": "experiment/summarize.py · snapshot、ut_tables；experiment/local.cpp · 局部候选速度的代价",
+    "sources": ["workbench_run/atlas/fig7.png", "workbench_run/rerun/sandbox/results/tables/uturn_snapshots.csv", "workbench_run/rerun/sandbox/results/tables/table1_ut_one.csv", "comparison/paper_tables.csv", "independent_audit/diagnostics/speed_cost/comparisons.csv"]
+  },
+  "fig8": {
+    "match": "120 秒时，无引导 Standard 的两股流在右端弯道挤在一起；加右侧引导后，两股流沿内外两侧通过。策略与引导也都增加了合格到达人数。",
+    "difference": "相对无引导 Standard，Standard+2.0 在原文多到达 495 人、本轮多 95 人；引导 Standard 在原文多 532 人、本轮多 189 人。",
+    "why": "无引导基线原文只有 37 人合格并标为死锁，本轮已有 181 人合格，末 30 秒仍到达 83 人。单帧和本地停滞指标都无法确定作者的死锁时刻。",
+    "code": "experiment/scenes.py · uturn；experiment/summarize.py · stagnation、snapshot、ut_tables",
+    "sources": ["workbench_run/atlas/fig8.png", "workbench_run/rerun/sandbox/results/tables/uturn_snapshots.csv", "workbench_run/rerun/sandbox/results/tables/uturn_stagnation.csv", "workbench_run/rerun/sandbox/results/tables/table2_ut_two.csv", "workbench_run/rerun/sandbox/results/tables/table3_ut_guide.csv", "comparison/paper_tables.csv"]
+  },
+  "fig9": {
+    "match": "无引导 Standard 比 CA-Only 滞留更多人，本轮分别剩 6 人、2 人。引导 Standard 在原文呈现有序绕行，本轮 80 人全部到达。",
+    "difference": "原文 §7.3 明述无引导冲突消解增强组全员到达，图 9(c) 的 Standard+0.5 在本轮 180 秒内为 75/80。§7.4 未单列引导 Standard 的到达人数。",
+    "why": "作者按最后一名未受阻者到达取帧，本轮用最后一条已记录到达。历史解盲试验把七个无引导增强条件延至 600 秒，各条件在 180 秒后的到达数均无增长。作者的逐人初态与受阻判据未给出。",
+    "code": "experiment/scenes.py · circle；experiment/summarize.py · circle_table；independent_audit/diagnostics/circle_window/run.py",
+    "sources": ["workbench_run/atlas/fig9.png", "paper.pdf", "workbench_run/rerun/sandbox/results/tables/circle.csv", "independent_audit/diagnostics/circle_window/results/summary.csv"]
+  },
+  "fig10": {
+    "match": "两边都在单向 UTurn 的 50–300 秒窗口内，先按每帧在场人数归一，再对帧取平均，单位均为微秒/人/帧。",
+    "difference": "原文十二步总计 16.85–18.15，本轮十个已计时步骤的小计为 8.84–26.50 微秒/人/帧。步骤 2、3 缺测，九个本轮完整总计均未定义。",
+    "why": "作者每个实例四线程，本轮每实例单线程，机器与并发负载也不同。部分可见性查询并入本地步骤 4，现有记录无法给出跨实现加速比或验证实时容量。",
+    "code": "experiment/sim.cpp · 步骤 2、3 输出空值；experiment/summarize.py · timing_table",
+    "sources": ["workbench_run/atlas/fig10.png", "paper.pdf", "workbench_run/rerun/sandbox/results/tables/figure10_timing.csv", "workbench_run/rerun/report.md"]
+  }
+}

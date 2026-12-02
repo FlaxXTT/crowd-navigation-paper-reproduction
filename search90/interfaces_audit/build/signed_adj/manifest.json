@@ -1,0 +1,49 @@
+{
+  "inputs": {
+    "source": {
+      "search90/interfaces_audit/build/signed_adj/kernel.hpp": "c39c8dd7f3c40bb146612cdf188eb734f8f72c795e80fac301ba0626b387d76e",
+      "search90/interfaces_audit/build/signed_adj/local.cpp": "71093b574968fe881451e85e8f4c7404ff54eb5b41c5c49da5c831aeed8aa8ae",
+      "search90/interfaces_audit/build/signed_adj/upstream/bodies.inc": "fa29875072ed697b98314418ad4390aec974a3fa4de5078e3a07be7373f349ce",
+      "search90/interfaces_audit/build/signed_adj/upstream/COPYING": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+      "search90/interfaces_audit/build/signed_adj/upstream/declCostFunction.inc": "add3ae7ba9b193eb520bf3424e91ddd19fbd72a3c00c87d50a02c27d87f9bfe1",
+      "search90/interfaces_audit/build/signed_adj/upstream/declVanToll.inc": "b4650e424a80e017d9807dd6773de3e6591d57b56da3c88520b09433213a0535",
+      "search90/interfaces_audit/build/signed_adj/upstream/vector2D.h": "0bad75c7a33f1a7767a730c9e16fbbb4d9286c76bc20b8ab599ac2e7f0bd5c80",
+      "search90/interfaces_audit/fixture.cpp": "c045a35b8e7f900115ab806ea781702d7b1cda3cb1f822c10c8407076ff1122b",
+      "search90/friction_range/build/k60000/sim.cpp": "4317b493fcdb11d74c5283eaa1ac7c48b64841736b36a4c8e17e6ce46ec60aec",
+      "search90/friction_range/build/k60000/tangent.hpp": "a25cde74a0dbb09e419e96b861d7ec73620eb349aad97558b3ac75bd56c8537b",
+      "search90/deep/doors_friction/planning.cpp": "2db34bb9645bb88706f042f53a7f369217777742f19d7d4d8a777919addd7076",
+      "search90/door_graph.inc": "143dd5652f5bf09b713ad7ea5e020e9c4bc42dfc2a2a4c950c085abfc5e49376",
+      "experiment/model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7"
+    },
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Isearch90\\historical_kernel",
+      "search90\\friction_range\\build\\k60000\\sim.cpp",
+      "search90\\deep\\doors_friction\\planning.cpp",
+      "search90\\interfaces_audit\\build\\signed_adj\\local.cpp",
+      "-o",
+      "search90\\interfaces_audit\\build\\signed_adj\\sim.exe"
+    ],
+    "fixture": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-Isearch90\\interfaces_audit\\build\\signed_adj",
+      "search90\\interfaces_audit\\fixture.cpp",
+      "-o",
+      "search90\\interfaces_audit\\build\\signed_adj\\fixture.exe"
+    ]
+  },
+  "fixture": "d37f4be7ea6b9beea769dda5f6d0a3664598087b92e7c0256164941fd89a6a9b",
+  "binary": "b0b79bf7b77ca3977559eb93580339ce612f14df81cb3a4975a350fbefb00d02"
+}

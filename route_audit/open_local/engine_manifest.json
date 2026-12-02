@@ -1,0 +1,12 @@
+{
+  "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+  "archive_sha256": "30edcc9fbabfa0a3fb1d735cde28b7508d1a847803c2fd27599964da2637c856",
+  "url": "https://gitlab.inria.fr/api/v4/projects/7842/repository/archive.tar.gz?sha=6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4&path=src/Engine",
+  "files_sha256": {
+    "CostFunctions/VanToll.cpp": "3ad162d801441f8799a024d65c8c96ed223008518661e7e8a6aea9c31951aaee",
+    "CostFunctions/VanToll.h": "0bf572f8e4a384abbe43ec18f4facb87c727a54118f60f7d73c37fda63b7e873",
+    "core/costFunction.cpp": "c7d64b62c26879984affae2e8551bf6f39679ba9d8fa0ebfb5fffddb8b73cb92",
+    "core/worldBase.h": "20c13cd629ade57ea2211669a156c630c2179fc19dc72a920aea783e96dbd07a",
+    "tools/vector2D.h": "ce47a2dcef51537a5fb64dd0572af747b682412d5746de0810f58f45709ee0fe"
+  }
+}

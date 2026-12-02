@@ -1,0 +1,110 @@
+--- frozen/local.cpp
++++ historical/local.cpp
+@@ -1,3 +1,4 @@
++#include "kernel.hpp"
+ #include "model.hpp"
+ #include <limits>
+ #include <numeric>
+@@ -400,77 +401,32 @@
+     return decisions;
+ }
+ LocalPlan avoid(const World& w,const std::vector<Agent>& agents,int i,const Nearby& n,Vec adjusted,double tau,const Strategy* target){
+-    const Agent& a=agents[i];
+-    Vec center=unit(adjusted);
+-    if(norm2(center)<eps)center=unit(heading(a));
+-    if(norm2(center)<eps)center={1,0};
+-    if(a.speed<=eps)return {Vec{},target?velocity_strategy(w,agents,i,n,{},tau,true):Strategy{},true};
+-    thread_local std::vector<Capsule> obstacles;
+-    thread_local std::vector<DiscNeighbor> discs;
+-    obstacles.clear();discs.clear();
+-    bool touching=false;
+-    for(const Edge& e:n.edges){
+-        obstacles.emplace_back(a.p,e);touching|=obstacles.back().touching;
+-    }
+-    for(int j:n.agents){
+-        Vec d=agents[j].p-a.p;
+-        double gap=norm2(d)-diameter*diameter;touching|=gap<=eps;
+-        discs.push_back({d,agents[j].v,gap});
+-    }
+-    const bool old_heading=norm2(a.v)>eps*eps;
+-    const double old_angle=old_heading?signed_angle(center,a.v):0;
+-    double best=inf;LocalPlan winner{{},{},false};
+-    const auto& samples=angles();
+-    for(size_t j=0;j<samples.size();++j){
+-        const Sample& s=samples[j];
+-        // The two angular penalties are in radians; the angle of a zero
+-        // reference vector has no penalty.
+-        const double signed_offset=j%2?s.offset:-s.offset;
+-        double change=std::abs(signed_offset-old_angle);
+-        if(change>pi)change=2*pi-change;
+-        const double direction_cost=(norm2(adjusted)>eps*eps?s.offset:0)+(old_heading?change:0);
+-        const Vec ray{center.x*s.cosine-center.y*s.sine,center.x*s.sine+center.y*s.cosine};
+-        double wall_distance=sight;
+-        bool wall_known=touching;
+-        for(double fraction:{.5,1.0}){
+-            const double lower=direction_cost+fraction-1;
+-            if(lower>=best-eps)continue;
+-            const double speed=a.speed*fraction;
+-            const Vec velocity=ray*speed;
+-            double distance=touching?0.0:sight;
+-            if(!touching){
+-                if(!wall_known){
+-                    for(const Capsule& obstacle:obstacles)
+-                        wall_distance=std::min(wall_distance,obstacle.hit(ray,1.0));
+-                    wall_known=true;
+-                }
+-                distance=wall_distance;
+-                // Each nearer contact increases the objective. Once this
+-                // candidate loses it cannot be rescued by another neighbor.
+-                if(lower+sight-distance>=best-eps)continue;
+-                for(const DiscNeighbor& b:discs){
+-                    Vec rel=velocity-b.velocity;
+-                    distance=std::min(distance,speed*disk_time(b.relative,b.gap,rel,norm2(rel)));
+-                    if(lower+sight-distance>=best-eps)break;
+-                }
+-            }
+-            const double cost=lower+sight-distance;
+-            if(cost>=best-eps)continue;
+-            Strategy decision;
+-            if(target){
+-                decision=velocity_strategy(w,agents,i,n,velocity,tau,true);
+-                if(!consistent(decision,*target))continue;
+-            }
+-            best=cost;winner={velocity,std::move(decision),true};
+-        }
+-    }
+-    // Zero speed is compatible with every target. found=false explicitly
+-    // identifies this fallback as outside the stipulated 30 samples.
+-    if(!winner.found)winner.s=velocity_strategy(w,agents,i,n,{},tau,true);
+-    return winner;
+-}
++    namespace h=native13;
++    auto to_float=[](Vec v){return Vector2D(float(v.x),float(v.y));};
++    const auto& a=agents[i];
++    const h::Person body{.25f};
++    thread_local h::Agent focal;
++    focal.position=to_float(a.p); focal.velocity=to_float(a.v); focal.pref=to_float(adjusted); focal.nominal=float(a.speed);
++    focal.neighbors.first.clear();focal.neighbors.second.clear();
++    for(int j:n.agents)focal.neighbors.first.push_back({to_float(agents[j].p),to_float(agents[j].v),&body});
++    for(const auto& e:n.edges)focal.neighbors.second.push_back({to_float(e.a),to_float(e.b)});
++    thread_local h::Filter objective;
++    thread_local h::CostFunctionList costs{{&objective,1.0f}};
++    const h::SamplingParameters sampling;
++    const h::WorldBase world;
++    objective.best=h::MaxFloat;
++    if(target){
++        objective.accepts=[&](const Vector2D& v){
++            return consistent(velocity_strategy(w,agents,i,n,{v.x(),v.y()},tau,true),*target);
++        };
++    }else objective.accepts={};
++    const auto best=objective.ApproximateGlobalMinimumBySampling(&focal,&world,sampling,costs);
++    Vec v{best.x(),best.y()};
++    return {v,target?velocity_strategy(w,agents,i,n,v,tau,true):Strategy{},!best.isZero()};
++}
++
+ Vec contact(const std::vector<Agent>& agents,int i,const Nearby& n){
+-    constexpr double stiffness=2000;
++    constexpr double stiffness=5000;
+     const Agent& a=agents[i];Vec force{};
+     for(int j:n.agents){
+         Vec away=a.p-agents[j].p;double d2=norm2(away);

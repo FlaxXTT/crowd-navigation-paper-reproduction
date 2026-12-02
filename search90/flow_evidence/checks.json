@@ -1,0 +1,20 @@
+{
+  "paper": {
+    "fig7_inlet": true,
+    "fig7_wider": true,
+    "fig8_bend": true,
+    "guidance_lanes": true
+  },
+  "frozen": {
+    "fig7_inlet": true,
+    "fig7_wider": true,
+    "fig8_bend": false,
+    "guidance_lanes": true
+  },
+  "raw_video_aligned": {
+    "fig7_inlet": true,
+    "fig7_wider": true,
+    "fig8_bend": false,
+    "guidance_lanes": true
+  }
+}

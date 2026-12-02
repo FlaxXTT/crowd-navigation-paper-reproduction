@@ -1,0 +1,24 @@
+{
+  "source": "2db34bb9645bb88706f042f53a7f369217777742f19d7d4d8a777919addd7076",
+  "helper": "143dd5652f5bf09b713ad7ea5e020e9c4bc42dfc2a2a4c950c085abfc5e49376",
+  "sim": "4317b493fcdb11d74c5283eaa1ac7c48b64841736b36a4c8e17e6ce46ec60aec",
+  "local": "71093b574968fe881451e85e8f4c7404ff54eb5b41c5c49da5c831aeed8aa8ae",
+  "binary": "1248710ba33c13f10dd8a523a8dafc6a3399604ad14641b8467c780379913780",
+  "cmd": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\historical_kernel",
+    "search90\\friction_range\\build\\k60000\\sim.cpp",
+    "search90\\deep\\doors_friction\\planning.cpp",
+    "search90\\historical_kernel\\build\\local.cpp",
+    "-o",
+    "search90\\deep\\doors_friction\\sim.exe"
+  ]
+}

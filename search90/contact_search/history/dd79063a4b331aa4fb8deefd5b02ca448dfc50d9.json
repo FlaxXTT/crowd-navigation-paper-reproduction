@@ -1,0 +1,25 @@
+{
+  "angle": "inline float angle(const Vector2D& va, const Vector2D& vb)\n{\n\tconst double lengths = va.magnitude() * vb.magnitude();\n\tif (lengths == 0)\n\t\treturn 0;\n\n\treturn (float)acos(va.dot(vb) / lengths);\n}",
+  "cosAngle": "inline float cosAngle(const Vector2D& va, const Vector2D& vb)\n{\n\treturn cosf(angle(va, vb));\n}",
+  "GetCost": "float VanToll::GetCost(const Vector2D& velocity, const Agent* agent, const WorldBase * world)\n{\n\tconst Vector2D& currentPos = agent->getPosition();\n\tconst Vector2D& currentVel = agent->getVelocity();\n\tconst Vector2D& prefVel = agent->ComputePreferredVelocity();\n\tconst float prefSpeed = prefVel.magnitude();\n\tconst float speed = velocity.magnitude();\n\n\t// compute the time to collision\n\tconst float candidateTTC = ComputeTimeToFirstCollision(agent->getRadius(), currentPos, velocity, GetNeighborsOfAgent(agent, world), false);\n\n\t// compute the distance to collision, bounded by the viewing distance\n\tfloat distanceToCollision = (candidateTTC == MaxFloat ? MaxFloat : candidateTTC * speed);\n\tif (distanceToCollision > maxDistance)\n\t\tdistanceToCollision = maxDistance;\n\n\tconst float distanceToCollisionFrac = (maxDistance - distanceToCollision) / maxDistance;\n\n\tconst float deviationFromPreferredAngle = angle(velocity, prefVel);\n\tconst float deviationFromPreferredSpeed = abs(speed - prefSpeed) / prefSpeed;\n\tconst float deviationFromCurrentAngle = angle(velocity, currentVel);\n\n\t// The cost of this velocity is a weighted sum of various factors\n\tconst float Weight_DistanceToCollision = 1;\n\tconst float Weight_DeviationFromPreferredAngle = 1;\n\tconst float Weight_DeviationFromPreferredSpeed = 1;\n\tconst float Weight_DeviationFromCurrentAngle = 1;\n\n\tconst float candidateCost =\n\t\tWeight_DistanceToCollision * (maxDistance - distanceToCollision) +\n\t\tWeight_DeviationFromPreferredAngle * deviationFromPreferredAngle +\n\t\tWeight_DeviationFromPreferredSpeed * deviationFromPreferredSpeed +\n\t\tWeight_DeviationFromCurrentAngle * deviationFromCurrentAngle;\n\n\treturn candidateCost;\n}",
+  "firstTTC": "float CostFunction::ComputeTimeToFirstCollision(const float radius, const Vector2D& position, const Vector2D& velocity, \n\tconst NeighborList& neighbors, bool ignoreCurrentCollisions) const\n{\n\tfloat minTTC = MaxFloat;\n\n\tfor (const auto& neighbor : neighbors)\n\t{\n\t\tfloat ttc = ComputeTimeToCollision(radius, position, velocity, neighbor.realAgent->getRadius(), neighbor.position, neighbor.velocity);\n\t\t\n\t\t// ignore current collisions?\n\t\tif (ignoreCurrentCollisions && ttc == 0)\n\t\t\tcontinue;\n\n\t\tif (ttc < minTTC)\n\t\t\tminTTC = ttc;\n\t}\n\n\treturn minTTC;\n}",
+  "contact": "",
+  "source_paths": {
+    "policy.h": "include/core/policy.h",
+    "vector2D.h": "include/tools/vector2D.h",
+    "VanToll.cpp": "src/CostFunctions/VanToll.cpp",
+    "agent.cpp": "src/core/agent.cpp",
+    "costFunction.cpp": "src/core/costFunction.cpp",
+    "policy.cpp": "src/core/policy.cpp",
+    "worldBase.cpp": "src/core/worldBase.cpp"
+  },
+  "git_blobs": {
+    "policy.h": "ba8a3a4c0b3fe5a965a5797764764a7a1f6342c5",
+    "vector2D.h": "9928c1848a682fd33cd278c8475b65f415c4b3f0",
+    "VanToll.cpp": "62c9fa07a4d26e4f73e57a422cff4592f17ed15e",
+    "agent.cpp": "0932b20a29de47080f56e15f0e2c20981abc03c6",
+    "costFunction.cpp": "4da1d2e59993a7ae156a3edfadd411310f97e5ff",
+    "policy.cpp": "2b8c582f513d6754396277b183943f65b64021a5",
+    "worldBase.cpp": "3ad74a6694d389cce172b6082c2c90e092177aef"
+  }
+}

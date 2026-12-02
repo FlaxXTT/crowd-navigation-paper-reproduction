@@ -1,0 +1,108 @@
+{
+  "technical": "passed",
+  "cases": 37,
+  "matched": 148,
+  "locked_digest": "e092a7bbfc91e53a409d40ab954d0b9e4bff2198f9102a947e86880898cb39a5",
+  "scientific": "failed",
+  "checks": [
+    {
+      "id": "T1_TIME",
+      "enhanced": "ut_one__std20",
+      "baseline": "ut_one__std",
+      "operator": "<",
+      "bound": 0,
+      "unit": "s",
+      "passed": false,
+      "candidate": 14.470640950711086,
+      "rerun": 14.470640950711086
+    },
+    {
+      "id": "T1_TIME",
+      "enhanced": "ut_one__std05",
+      "baseline": "ut_one__std",
+      "operator": "<",
+      "bound": 0,
+      "unit": "s",
+      "passed": false,
+      "candidate": 10.885167690127545,
+      "rerun": 10.885167690127545
+    },
+    {
+      "id": "T1_TIME",
+      "enhanced": "ut_one__std01s",
+      "baseline": "ut_one__std",
+      "operator": "<",
+      "bound": 0,
+      "unit": "s",
+      "passed": false,
+      "candidate": 9.543401677539606,
+      "rerun": 9.543401677539606
+    },
+    {
+      "id": "T1_TIME",
+      "enhanced": "ut_one__streams20",
+      "baseline": "ut_one__streams",
+      "operator": "<",
+      "bound": 0,
+      "unit": "s",
+      "passed": false,
+      "candidate": 6.27428940925877,
+      "rerun": 6.27428940925877
+    },
+    {
+      "id": "T1_TIME",
+      "enhanced": "ut_one__streams05",
+      "baseline": "ut_one__streams",
+      "operator": "<",
+      "bound": 0,
+      "unit": "s",
+      "passed": false,
+      "candidate": 7.146490602277396,
+      "rerun": 7.146490602277396
+    },
+    {
+      "id": "T1_TIME",
+      "enhanced": "ut_one__streams01s",
+      "baseline": "ut_one__streams",
+      "operator": "<",
+      "bound": 0,
+      "unit": "s",
+      "passed": false,
+      "candidate": 5.339976655175221,
+      "rerun": 5.339976655175221
+    },
+    {
+      "id": "T1_TIME",
+      "enhanced": "ut_one__complete",
+      "baseline": "ut_one__std",
+      "operator": "<",
+      "bound": 0,
+      "unit": "s",
+      "passed": false,
+      "candidate": 9.047117167222837,
+      "rerun": 9.047117167222837
+    },
+    {
+      "id": "T2_N",
+      "enhanced": "ut_two__std20",
+      "baseline": "ut_two__std",
+      "operator": ">",
+      "bound": 0,
+      "unit": "people",
+      "passed": true,
+      "candidate": 95,
+      "rerun": 95
+    },
+    {
+      "id": "T3_GUIDE",
+      "enhanced": "ut_guide__std",
+      "baseline": "ut_two__std",
+      "operator": ">",
+      "bound": 0,
+      "unit": "people",
+      "passed": true,
+      "candidate": 189,
+      "rerun": 189
+    }
+  ]
+}

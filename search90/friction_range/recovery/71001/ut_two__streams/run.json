@@ -1,0 +1,23 @@
+{
+  "binary": "e907c1840f449096ece8e548be30a64a1e3d2fc8c2b2c5759f94d97c90421abd",
+  "scene": "10907749e3b6680b4dc0ad62e2fdfe527a40106f4fc779bc27d1a11ff8279ffe",
+  "command": [
+    "search90\\friction_range\\build\\cap1_refine\\sim.exe",
+    "search90\\study\\k5000_video2_aligned\\71001\\inputs\\scenes\\ut_two.scene",
+    "streams",
+    "search90\\friction_range\\recovery\\71001\\ut_two__streams",
+    "3000"
+  ],
+  "original_code": 1,
+  "verified_prefix_to": 196.7,
+  "exit": 0,
+  "stderr": "",
+  "outputs": {
+    "damping.csv": "13f82d82fa240bde35acf8c4b706fc7f5a49d39de5421d040bf3266e79dfff59",
+    "events.csv": "6111dd9d0b1c68a3c6d4f289499cee5a5168655eddf27e4e7776734f2adb0a4f",
+    "frames.csv": "91b2a0220d2ac581b6991291f7c9c9b03166a98b41c99a732b1beae5b39511d4",
+    "individuals.csv": "82e7869674520bf592cd72a2f4619a4685f0b608bc2df6942319a7520792f908",
+    "timing.csv": "14f4f61d7f35149b36b0078276c5bdbb1f9b0e0deebb383b7fa78c18a29a3648",
+    "trace.csv": "526b6f7a58f8e8502fa1546d20c33c77f1349dc988b5a9755d4586ca1cd4c943"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "candidate": "doors_friction",
+  "discovery_seed": 20201203,
+  "reference_dir": "search90\\study\\doors_friction_video3_aligned\\20201203\\raw",
+  "verified_csv": 65,
+  "verified_runs": 13,
+  "primary_rows": 9,
+  "matched_top_two": 8,
+  "matched_top_three": 1,
+  "matched_stage_set": 1,
+  "cross_cpu_timing_scored": false
+}

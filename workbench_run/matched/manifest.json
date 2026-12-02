@@ -1,0 +1,79 @@
+{
+  "source": "../rerun/sandbox/{experiment/scenes,results/raw,results/tables}",
+  "observations": "export_observations.py supplies the initial route and model headings by read-only replay; every exported agent position is checked against the frozen trace.",
+  "build": "python export_observations.py && python draw.py",
+  "figures": {
+    "6": {
+      "initial_plan_points": 30,
+      "route_changes_s": [
+        15.1,
+        22.2,
+        48.3,
+        50.3
+      ],
+      "limits": "Support agents were placed once. Stationary agents have no recorded heading."
+    },
+    "7": {
+      "time_s": 120,
+      "active_agents": {
+        "ut_one__ca": 356,
+        "ut_one__std": 336,
+        "ut_one__std20": 344
+      },
+      "frame": "Post-removal agents. Orange upper to lower, purple reverse. UTurn geometry displayed at the paper's 2:1 frame ratio."
+    },
+    "8": {
+      "time_s": 120,
+      "active_agents": {
+        "ut_two__std": 354,
+        "ut_two__std20": 349,
+        "ut_guide__std": 346
+      },
+      "frame": "Post-removal agents. Orange upper to lower, purple reverse. UTurn geometry displayed at the paper's 2:1 frame ratio."
+    },
+    "9": {
+      "panels": {
+        "circle__ca": {
+          "last_arrival_s": 72.2,
+          "arrived": 78,
+          "still_active": 2
+        },
+        "circle__std": {
+          "last_arrival_s": 89.4,
+          "arrived": 74,
+          "still_active": 6
+        },
+        "circle__std05": {
+          "last_arrival_s": 100.6,
+          "arrived": 75,
+          "still_active": 5
+        },
+        "circle_guide__std": {
+          "last_arrival_s": 73.6,
+          "arrived": 80,
+          "still_active": 0
+        }
+      },
+      "frame": "History through last observed arrival in each variant. Each disk is its own agent's final recorded position up to that time, including positions at removal for earlier arrivals. Hue follows initial angular order."
+    },
+    "10": {
+      "variants": [
+        "std",
+        "std20",
+        "std05",
+        "std01s",
+        "streams",
+        "streams20",
+        "streams05",
+        "streams01s",
+        "complete"
+      ],
+      "unit": "microseconds per agent per frame",
+      "missing_steps": [
+        2,
+        3
+      ],
+      "stack": "Only the 10 observed stages. Bottom-to-top stage order. Missing stages have no segment. Per-machine timings."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+t,id,x,y,kind,layer
+17.6,14,-3.229001747,-6.713096562,path_change,follow
+17.6,34,6.713096562,-3.229001747,path_change,follow
+17.6,54,3.229001747,6.713096562,path_change,follow
+17.6,74,-6.713096562,3.229001747,path_change,follow
+17.7,5,-7.819511122,-2.814193084,path_change,follow
+17.7,25,2.814193084,-7.819511122,path_change,follow
+17.7,45,7.819511122,2.814193084,path_change,follow
+17.7,65,-2.814193084,7.819511122,path_change,follow

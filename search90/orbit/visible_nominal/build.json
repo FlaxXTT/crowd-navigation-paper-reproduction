@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-Isearch90\\friction_range\\build\\k60000",
+      "-ffp-contract=off",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Isearch90\\historical_kernel",
+      "search90\\orbit\\visible_nominal\\sim.cpp",
+      "search90\\orbit\\visible_nominal\\planning.cpp",
+      "search90\\density_speed\\build\\visible_nominal\\local.cpp",
+      "-o",
+      "search90\\orbit\\visible_nominal\\probe.exe"
+    ],
+    "sources": [
+      "ee535e4812705250ddb9ec54403aae5ca973496a542f7c900c23e71f80cde80f",
+      "38faf522bed7dd84c82fd8102ec63177337289c3dca83969e45e8163081a8917"
+    ],
+    "parent": "4eab8e8cbb46aa1a72442b76d90fdac5b73784c3e44fc3fb930e96ec716aef2f"
+  },
+  "exe": "731c680d2f60593f418ab850db261b0bc1019e2e113851fd8328af59e561b1a1"
+}

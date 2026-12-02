@@ -1,0 +1,124 @@
+{
+  "figures": [
+    {
+      "id": "table1_time",
+      "title": "七个增强变体的平均用时都出现反向变化",
+      "image": "table1_time.png",
+      "values": [
+        {
+          "variant": "Standard+2.0",
+          "baseline": "Standard",
+          "paper_s": -13.17,
+          "rerun_s": 14.470641
+        },
+        {
+          "variant": "Standard+0.5",
+          "baseline": "Standard",
+          "paper_s": -12.99,
+          "rerun_s": 10.885168
+        },
+        {
+          "variant": "Standard+0.1+Strict",
+          "baseline": "Standard",
+          "paper_s": -13.13,
+          "rerun_s": 9.543402
+        },
+        {
+          "variant": "Streams+2.0",
+          "baseline": "Streams",
+          "paper_s": -11.14,
+          "rerun_s": 6.274289
+        },
+        {
+          "variant": "Streams+0.5",
+          "baseline": "Streams",
+          "paper_s": -11.5,
+          "rerun_s": 7.146491
+        },
+        {
+          "variant": "Streams+0.1+Strict",
+          "baseline": "Streams",
+          "paper_s": -11.19,
+          "rerun_s": 5.339977
+        },
+        {
+          "variant": "Complete+Strict",
+          "baseline": "Standard",
+          "paper_s": -7.86,
+          "rerun_s": 9.047117
+        }
+      ],
+      "sources": [
+        "comparison/paper_tables.csv",
+        "workbench_run/rerun/sandbox/results/tables/table1_ut_one.csv"
+      ],
+      "caption": "七行分别按各自基线求差。原文缩短 7.86–13.17 秒，本轮延长 5.34–14.47 秒。本轮使用冻结种子 20201203。"
+    },
+    {
+      "id": "speed_cost",
+      "title": "改变速度代价后，误差缩小，方向仍相反",
+      "image": "speed_cost.png",
+      "values": [
+        {
+          "seed": 42001,
+          "signed_mae_s": 20.551175287663863,
+          "signed_matches": 0,
+          "absolute_mae_s": 14.609104399228864,
+          "absolute_matches": 0
+        },
+        {
+          "seed": 42002,
+          "signed_mae_s": 20.415016626610587,
+          "signed_matches": 0,
+          "absolute_mae_s": 14.101165240494417,
+          "absolute_matches": 0
+        },
+        {
+          "seed": 42003,
+          "signed_mae_s": 20.580250460783446,
+          "signed_matches": 0,
+          "absolute_mae_s": 14.175938398368274,
+          "absolute_matches": 0
+        }
+      ],
+      "sources": [
+        "independent_audit/diagnostics/speed_cost/comparisons.csv",
+        "independent_audit/diagnostics/speed_cost/run.py",
+        "experiment/local.cpp"
+      ],
+      "caption": "每个种子在相同请求流上只更换速度代价公式，按表 1 基线计算七个效应，逐项取与原文差值的绝对值再求均值。该检验无法确定作者程序使用的公式。"
+    },
+    {
+      "id": "two_way_arrivals",
+      "title": "双向通行均有改善，原文的增幅更大",
+      "image": "two_way_arrivals.png",
+      "values": [
+        {
+          "scene": "ut_two",
+          "variant": "std",
+          "paper": 37,
+          "rerun": 181
+        },
+        {
+          "scene": "ut_two",
+          "variant": "std20",
+          "paper": 532,
+          "rerun": 276
+        },
+        {
+          "scene": "ut_guide",
+          "variant": "std",
+          "paper": 569,
+          "rerun": 370
+        }
+      ],
+      "sources": [
+        "comparison/paper_tables.csv",
+        "workbench_run/rerun/sandbox/results/tables/table2_ut_two.csv",
+        "workbench_run/rerun/sandbox/results/tables/table3_ut_guide.csv"
+      ],
+      "caption": "两种干预各自对比同一无引导 Standard。原文该基线仅 37 人合格，且被标为死锁。本轮基线有 181 人合格，末 30 秒仍有到达。两套死锁判据无法直接对照。"
+    }
+  ],
+  "script": "make_figures.py"
+}

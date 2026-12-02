@@ -1,0 +1,189 @@
+{
+  "files": [
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "COPYING",
+      "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+    },
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "include/core/agent.h",
+      "sha256": "786290ef67998dc32436a7228af282be69d1ffa53d20aee96349ba8f6122a93c"
+    },
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "include/core/policy.h",
+      "sha256": "08b35abf3c67f4cc109cad800f0b04529c8baba0bbeb632137e1e93e80bd1f2d"
+    },
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "include/tools/vector2D.h",
+      "sha256": "8bb32c222f19614a7f6e93284ab1b2d0934649b4d5cac210b217bd0159ffb57c"
+    },
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "src/CostFunctions/SocialForcesAvoidance.cpp",
+      "sha256": "3b65a09d32b7728430d79defa1f1eebc1bd2c727f03cd3c852e77c335fdd52d8"
+    },
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "src/CostFunctions/VanToll.cpp",
+      "sha256": "c47a0b0e4b29748d783dcce2d4849fc458dc7e55b2cfcf6097c962ef5adc0ac8"
+    },
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "src/core/agent.cpp",
+      "sha256": "60de6553768d5a7b3de556322dc4084965d952ba9cb7aa1b0f8b34b124f85911"
+    },
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "src/core/costFunction.cpp",
+      "sha256": "40a5afba1d49d991c03106d96aac1335b45b4488991855aab6503aed0e030f28"
+    },
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "src/core/policy.cpp",
+      "sha256": "084c93384cb51589a27fe8767d7fa1f943f69e4fe5b1183142e6f7a014c482bb"
+    },
+    {
+      "year": "2019",
+      "commit": "a4c3ec8cf11115865fbd46b65e3950856649a644",
+      "path": "src/core/worldBase.cpp",
+      "sha256": "e02430e814d8b9a28c1981e4842eee9f82d6488f6339eea25858e935351a2d64"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "COPYING",
+      "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "examples/policies/VanToll.xml",
+      "sha256": "a6abb01759a6c6427104d3beba0ea71d5f1c132fa165e27d3e3c332c2f8c9170"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "src/Engine/CostFunctions/SocialForcesAvoidance.cpp",
+      "sha256": "741bead366464470e250417d1eae9e55f700ec6a9ca2a2adb8fd0823e85ed5fe"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "src/Engine/CostFunctions/VanToll.cpp",
+      "sha256": "4404569c3a9042ecc793ce4a1a173b82db5ffde10c6403ae89fb6291f65b2264"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "src/Engine/core/agent.cpp",
+      "sha256": "72f817da6467ed93ef279be943ecf7b52eec15ec32d377fb79d4ca11074edaa2"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "src/Engine/core/agent.h",
+      "sha256": "8062eb227089d0475d195968fdebfb8c90b5a5e066b703270e1cc0317b17c817"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "src/Engine/core/costFunction.cpp",
+      "sha256": "15c3b24b8f840d5800bb3ece194589a53d6c0066dab5a43ab9c257d9c237e4f0"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "src/Engine/core/policy.cpp",
+      "sha256": "957b5fb16bd126a211921b10bf2c184f1d10a9a71ec410a0931b0433cc7fb0b6"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "src/Engine/core/policy.h",
+      "sha256": "831b7ad39fcf4cbccdcace0405ac1f123c694d1d3e727f098afe3a0502fc1b77"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "src/Engine/core/worldBase.cpp",
+      "sha256": "31b8595f2104a48af54a4ba679ff52482406119a70e8df35684e673036ef8753"
+    },
+    {
+      "year": "2020",
+      "commit": "86e92847c79c9b444e90b0f97d8a9409c9f58ade",
+      "path": "src/Engine/tools/vector2D.h",
+      "sha256": "b43d8a3fc39780726c886fec542c5f32bef6ec97a661ac2b52c36fdb890510c3"
+    },
+    {
+      "year": "later",
+      "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+      "path": "src/Engine/CostFunctions/SocialForcesAvoidance.cpp",
+      "sha256": "ca3161533f8bf8253e6b4c2fd0b5eb00bda8a0d08bb0b84aabd6b48e5c568683"
+    },
+    {
+      "year": "later",
+      "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+      "path": "src/Engine/CostFunctions/VanToll.cpp",
+      "sha256": "3ad162d801441f8799a024d65c8c96ed223008518661e7e8a6aea9c31951aaee"
+    },
+    {
+      "year": "later",
+      "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+      "path": "src/Engine/core/agent.cpp",
+      "sha256": "89a473b00e0a9c77c47ac885d4d96dc322ab3a3c51645af9948f104ca5a0bfed"
+    },
+    {
+      "year": "later",
+      "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+      "path": "src/Engine/core/agent.h",
+      "sha256": "b62ebc0b9a8c16e8f9867cd8d4d37d6ddd75367385a52dbba730c9edaf0d861c"
+    },
+    {
+      "year": "later",
+      "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+      "path": "src/Engine/core/costFunction.cpp",
+      "sha256": "c7d64b62c26879984affae2e8551bf6f39679ba9d8fa0ebfb5fffddb8b73cb92"
+    },
+    {
+      "year": "later",
+      "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+      "path": "src/Engine/core/policy.cpp",
+      "sha256": "715fb2cb5bd81cdc548f27e20ced9d5bb6a8f53f8c30abc09ef5c962b501ab3d"
+    },
+    {
+      "year": "later",
+      "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+      "path": "src/Engine/core/policy.h",
+      "sha256": "11786484a8ef961b987ce6fb29498698c0d449e64d8ebf047b0fdefafc69cc25"
+    },
+    {
+      "year": "later",
+      "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+      "path": "src/Engine/core/worldBase.cpp",
+      "sha256": "821078d33df32b5a6bdd12d8ef31e0ba1b2af95dcc032f59208ad55c30e7745c"
+    },
+    {
+      "year": "later",
+      "commit": "6ac29c7a195e0a0df2ad12963a6065c4bdb6cad4",
+      "path": "src/Engine/tools/vector2D.h",
+      "sha256": "ce47a2dcef51537a5fb64dd0572af747b682412d5746de0810f58f45709ee0fe"
+    }
+  ],
+  "archives": {
+    "2019": "59e2d12f6f31b39bb7d9f4e38f2b15e3fe4c392ad960399ef9505b84373cd117",
+    "2020": "c922af686c8272cf35eb9d56c77c3405fdae4b59d9340d880cc17035cc259df6",
+    "later": "30edcc9fbabfa0a3fb1d735cde28b7508d1a847803c2fd27599964da2637c856"
+  }
+}

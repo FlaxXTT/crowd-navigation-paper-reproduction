@@ -1,0 +1,65 @@
+{
+  "roots": [
+    ".github",
+    "audit",
+    "blind",
+    "build",
+    "comparison",
+    "experiment",
+    "freeze",
+    "independent_audit",
+    "optimization_review",
+    "route_audit",
+    "runs",
+    "search90",
+    "tools",
+    "workbench_run",
+    "paper.pdf",
+    "README.md",
+    "人群导航论文复现报告.html"
+  ],
+  "archives": [
+    {
+      "name": "reproduction-01.zip",
+      "files": 4620,
+      "size": 279880316,
+      "sha256": "5883a3e73e16c5da9b23cda9ee6a654c300e0a96674bf68b9df5bfcb36e26ecf"
+    },
+    {
+      "name": "reproduction-02.zip",
+      "files": 5440,
+      "size": 269666890,
+      "sha256": "2238a4563d508ba5793f7f6b30a40ccd97b7af51ebb183a55069b4d65498af14"
+    },
+    {
+      "name": "reproduction-03.zip",
+      "files": 7072,
+      "size": 257406587,
+      "sha256": "9bd6f35d240c7e34fa6acc28b6994781cebc9cfc56c58696ba74edb163a1a41d"
+    },
+    {
+      "name": "reproduction-04.zip",
+      "files": 4638,
+      "size": 247793857,
+      "sha256": "843adf61e6d2e0c95cf4da2885a28fcd02c790f735a0dc7d28fb220ed610882c"
+    },
+    {
+      "name": "reproduction-05.zip",
+      "files": 4485,
+      "size": 240500038,
+      "sha256": "6fcae7b2419a36bb5ae3a3b874dd1178aed492300bd4e5d1daf8bf26f6f569fc"
+    },
+    {
+      "name": "reproduction-06.zip",
+      "files": 3491,
+      "size": 250698599,
+      "sha256": "755f139451e46e53b8f36902b4634a47cdb1daf0da82088af351b510ce651dcf"
+    },
+    {
+      "name": "reproduction-07.zip",
+      "files": 3229,
+      "size": 220672571,
+      "sha256": "dcb0ea058abd1c383c2c7b6f7fd0a9b8175a600cd721edd933be664d3a1d1d90"
+    }
+  ]
+}

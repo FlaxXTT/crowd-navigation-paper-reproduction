@@ -1,0 +1,50 @@
+{
+  "heading": [
+    "PASS: reversal, relaxation, rest, push independence, actual neighbor FOV."
+  ],
+  "contact": [
+    "shift=0 edges=2 F=(100,100) vnew=(0.424264068712,0.424264068712) p=(0.229470562748,0.229470562748)",
+    "shift=1 edges=2 F=(100,100) vnew=(0.424264068712,0.424264068712) p=(0.229470562748,0.229470562748)",
+    "shift=2 edges=2 F=(100,100) vnew=(0.424264068712,0.424264068712) p=(0.229470562748,0.229470562748)",
+    "shift=3 edges=2 F=(100,100) vnew=(0.424264068712,0.424264068712) p=(0.229470562748,0.229470562748)",
+    "All contact checks passed"
+  ],
+  "local_regression": [
+    "PASS exact partial edge occlusion",
+    "PASS wall and FOV occlusion plus rear contact",
+    "PASS metric clipping at 5 m",
+    "PASS ten closest with unlimited range plus rear overlap",
+    "PASS full-scene static TTC beyond nearby walls",
+    "PASS swept disk strikes segment endpoint",
+    "PASS agent strips, simultaneous crossing, earlier/later arrival",
+    "PASS edge-parallel R",
+    "PASS edge-parallel L",
+    "PASS perpendicular edge undecided",
+    "PASS cross extension near first endpoint",
+    "PASS per-object conflict remains X on third vote",
+    "PASS zero velocity",
+    "PASS zero time window",
+    "PASS signed speed term chooses half speed in open space",
+    "PASS dynamic collision prediction distinguishes moving/stopped neighbor",
+    "PASS Strict empty sample set reported and stopped",
+    "PASS Strict enforces requested signs",
+    "PASS Streams density and speed interpolation",
+    "PASS Streams excludes opposite velocity",
+    "PASS Streams density uses all visible agents inside 8 m",
+    "PASS agent contact force equal and opposite",
+    "PASS wall pushes toward free space",
+    "PASS 80 scenes vs exhaustive all-30 numerical contact oracle",
+    "PASS 80 constrained scenes vs exhaustive all-30 numerical contact oracle"
+  ],
+  "planning_regression": [
+    "detour direction=-1 decision=-1 y=7.5 clearance=0.499996",
+    "detour direction=-1 decision=1 y=2.5 clearance=0.499996",
+    "detour direction=1 decision=-1 y=2.5 clearance=0.499996",
+    "detour direction=1 decision=1 y=7.5 clearance=0.499996",
+    "gap=0.95 reachable=0",
+    "gap=1 reachable=1",
+    "gap=1.05 reachable=1",
+    "lookahead=5 ref=2.2 suffix=9.8",
+    "first_visibility_boundary_x=4.766666667"
+  ]
+}

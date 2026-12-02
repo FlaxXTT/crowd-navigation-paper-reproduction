@@ -1,0 +1,14 @@
+{
+  "arm": "streams",
+  "mode": "guard",
+  "command": [
+    "search90\\local_motion\\angle_audit\\guard.exe",
+    "experiment\\scenes\\ut_one.scene",
+    "streams",
+    "search90\\local_motion\\angle_audit\\guard\\streams",
+    "3000"
+  ],
+  "binary_sha256": "05decebf196131f4849b5c04ca0be10b9c73994d1b7fd5f4f480d36edad9a101",
+  "eligible": 556,
+  "time": 65.73938848920864
+}

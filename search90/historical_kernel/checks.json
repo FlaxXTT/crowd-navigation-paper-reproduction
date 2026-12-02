@@ -1,0 +1,137 @@
+{
+  "commands": [
+    [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-Iexperiment",
+      "-Isearch90\\historical_kernel",
+      "search90\\historical_kernel\\probe.cpp",
+      "-o",
+      "search90\\historical_kernel\\audit\\direct.exe"
+    ],
+    [
+      "g++",
+      "-DINTEGRATION",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-Iexperiment",
+      "-Isearch90\\historical_kernel",
+      "search90\\historical_kernel\\probe.cpp",
+      "-o",
+      "search90\\historical_kernel\\audit\\integration.exe"
+    ]
+  ],
+  "tests": [
+    {
+      "case": "aligned_empty",
+      "n": 2,
+      "integration_verified": false,
+      "nonfinite": 0,
+      "winner": [],
+      "max_clipped_distance_delta": 0.0
+    },
+    {
+      "case": "separated_comoving",
+      "n": 1,
+      "integration_verified": false,
+      "nonfinite": 0,
+      "winner": [],
+      "max_clipped_distance_delta": 5.0
+    },
+    {
+      "case": "tangent_double_root",
+      "n": 1,
+      "integration_verified": false,
+      "nonfinite": 0,
+      "winner": [],
+      "max_clipped_distance_delta": 3.0
+    },
+    {
+      "case": "wall_interior_normal",
+      "n": 1,
+      "integration_verified": false,
+      "nonfinite": 0,
+      "winner": [],
+      "max_clipped_distance_delta": 0.0
+    },
+    {
+      "case": "wall_centerline_misses",
+      "n": 1,
+      "integration_verified": false,
+      "nonfinite": 0,
+      "winner": [],
+      "max_clipped_distance_delta": 0.3371670181520947
+    },
+    {
+      "case": "wall_shifted_hit_outside",
+      "n": 1,
+      "integration_verified": false,
+      "nonfinite": 0,
+      "winner": [],
+      "max_clipped_distance_delta": 0.7844652758473085
+    },
+    {
+      "case": "adjusted_speed_half_nominal",
+      "n": 30,
+      "integration_verified": true,
+      "nonfinite": 0,
+      "winner": [
+        7
+      ],
+      "max_clipped_distance_delta": 0.0
+    },
+    {
+      "case": "replay_54",
+      "n": 30,
+      "integration_verified": true,
+      "nonfinite": 0,
+      "winner": [
+        21
+      ],
+      "max_clipped_distance_delta": 0.0659521534993548
+    },
+    {
+      "case": "replay_84",
+      "n": 30,
+      "integration_verified": true,
+      "nonfinite": 2,
+      "winner": [
+        21
+      ],
+      "max_clipped_distance_delta": 1.1010849810144663e-05
+    },
+    {
+      "case": "replay_104",
+      "n": 30,
+      "integration_verified": true,
+      "nonfinite": 0,
+      "winner": [
+        21
+      ],
+      "max_clipped_distance_delta": 4.068788024724768e-06
+    },
+    {
+      "case": "replay_232",
+      "n": 30,
+      "integration_verified": true,
+      "nonfinite": 2,
+      "winner": [
+        9
+      ],
+      "max_clipped_distance_delta": 0.3902000602223161
+    }
+  ],
+  "inputs": {
+    "54": "339b42df421fcf52f871d30deb10c8904c65b0e6ad071ab548cdd9868a9cef15",
+    "84": "a3f6ed3ca52c027b2fbaba3b1cceb2ce62a4750f8512c99e5b5e9b872b9752bd",
+    "104": "72147d6a430d3e1d70ff3c2a68fb8a02de295d58d6c1ef8040167411c52d3cc2",
+    "232": "b2f80e835175b3dafdc7611c418bf7769181246dbfde4eb41453f356ec4d636e"
+  }
+}

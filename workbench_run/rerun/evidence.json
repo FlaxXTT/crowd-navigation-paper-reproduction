@@ -1,0 +1,339 @@
+{
+  "started_utc": "2026-12-02T12:14:12.947496+00:00",
+  "new_results_frozen_utc": "2026-12-02T12:16:18.079398+00:00",
+  "comparison_finished_utc": "2026-12-02T12:16:18.478446+00:00",
+  "receipt_sha256": "9f6ede9c5da3d9bf98fb5a760971f8761c5199dbed771f4635583f9816d4bd8c",
+  "zip_sha256": "86fdc7fcfe4ffd983bf566722f54f0d0d9b58fde8d609461caaf52fecd14d11e",
+  "protocol_sha256": "ee8c4bccd9ad22bb25dd8bc1c6788a3f23444c0bc30dcf6110618a7850038f95",
+  "replay_script_sha256": "fef56e3009745faee65b1e7fbd7a1496df58c2a9ff3dbbd4b244df9a8fa7cf52",
+  "sealed_members_verified": 441,
+  "regenerated_scene_files": 12,
+  "fresh_manifest_sha256": "cd39b76de6b9e422a238bdee1f759ce944dcd3372ff43ef47a5e514d60d005ba",
+  "scenario_seed": 20201203,
+  "jobs": 8,
+  "simulation_budget": 37,
+  "registered": 37,
+  "completed": 37,
+  "technical_retries": 0,
+  "motion_byte_matches": 148,
+  "motion_files": 148,
+  "timing_byte_matches": 7,
+  "formal_validation_passed": 37,
+  "sampled_centres_outside": 0,
+  "tables_byte_matches": {
+    "circle.csv": true,
+    "demo.csv": true,
+    "demo_path_changes.csv": true,
+    "figure10_timing.csv": false,
+    "table1_ut_one.csv": true,
+    "table2_ut_two.csv": true,
+    "table3_ut_guide.csv": true,
+    "uturn_snapshots.csv": true,
+    "uturn_stagnation.csv": true,
+    "uturn_t_tests.csv": true
+  },
+  "timing_measured_subtotal_us_range": [
+    8.837514964515,
+    26.504353482789995
+  ],
+  "timing_scope": "UTurn one-way excluding CA; wall clock, steps 2 and 3 not recorded",
+  "ci_pass": true,
+  "cases": [
+    {
+      "case": "ut_one__ca",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_one__std",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_one__std20",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_one__std05",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_one__std01s",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_one__streams",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_one__streams20",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_one__streams05",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_one__streams01s",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_one__complete",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__ca",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__std",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__std20",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__std05",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__std01s",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__streams",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__streams20",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__streams05",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__streams01s",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_two__complete",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__ca",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__std",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__std20",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__std05",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__std01s",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__streams",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__streams20",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__streams05",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__streams01s",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "ut_guide__complete",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": false
+    },
+    {
+      "case": "circle__ca",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": true
+    },
+    {
+      "case": "circle__std",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": true
+    },
+    {
+      "case": "circle__std05",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": true
+    },
+    {
+      "case": "circle_guide__std",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": true
+    },
+    {
+      "case": "demo__ca",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": true
+    },
+    {
+      "case": "demo__std",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": true
+    },
+    {
+      "case": "demo__std20",
+      "completed": true,
+      "attempts": 1,
+      "motion_matches": 4,
+      "differing_motion": [],
+      "timing_matches": true
+    }
+  ]
+}

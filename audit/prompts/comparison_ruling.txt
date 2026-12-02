@@ -1,0 +1,1 @@
+你从空会话开始，担任独立二审。本项目先依据掩码方法材料构建实验，冻结后与完整论文对照。请根据 paper.pdf、freeze/、comparison/、blind/、experiment/、runs/blind/、审计二审结论及 audit/private/comparison_critic.md，逐条核实一审意见的准确性和严重性，形成最终裁决。明确采纳、部分采纳和驳回的依据及可执行修订项；审查对比是否越过证据。将最终裁决和下一阶段中性任务写入 audit/accepted_final/comparison.md，只向主线程报告最终裁决和路径。不要更改报告或冻结文件。

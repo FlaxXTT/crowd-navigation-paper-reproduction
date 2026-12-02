@@ -1,0 +1,21 @@
+{
+  "cmd": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\historical_kernel",
+    "search90\\friction_range\\build\\k60000\\sim.cpp",
+    "search90\\deep\\doors_friction\\planning.cpp",
+    "search90\\stream_perception\\build\\velocity_cone\\local.cpp",
+    "-o",
+    "search90\\stream_perception\\build\\velocity_cone\\sim.exe"
+  ],
+  "source": "947d0744fab2ea12ade5513711a7dd923ea2c9f8bbd0f11fe7f19e3c41e33466",
+  "binary": "2c2366c3c68fb7bacf77da6cf064ca073b3f0756c8818fb55026d2ee734276f7"
+}

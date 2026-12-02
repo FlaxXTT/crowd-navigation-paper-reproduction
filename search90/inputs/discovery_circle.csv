@@ -1,0 +1,13 @@
+model,scene,variant,admitted,arrived,last_arrival_s,observed_end_s,scene_sha256
+aligned,circle,ca,80,78,48.2,180.0,d902b03f929de3290aebaf85368d1600baf0670b7d1ee27b7b1a4f66205cfe7a
+aligned,circle,std,80,80,77.2,77.2,d902b03f929de3290aebaf85368d1600baf0670b7d1ee27b7b1a4f66205cfe7a
+aligned,circle,std05,80,75,86.9,180.0,d902b03f929de3290aebaf85368d1600baf0670b7d1ee27b7b1a4f66205cfe7a
+aligned,circle_guide,std,80,80,34.5,34.5,6ac15435a2bb226a78cdd9aedaa3352bdb17d723d7153019b69b06f0bde5c9c7
+pixels,circle,ca,80,74,53.8,180.0,d1c4e4797db19ba5a00d773c8acf364130ed06ef0d383cd61c17e5e6da1310db
+pixels,circle,std,80,78,76.4,180.0,d1c4e4797db19ba5a00d773c8acf364130ed06ef0d383cd61c17e5e6da1310db
+pixels,circle,std05,80,77,107.8,180.0,d1c4e4797db19ba5a00d773c8acf364130ed06ef0d383cd61c17e5e6da1310db
+pixels,circle_guide,std,80,80,36.2,36.2,ce9f7f57af7ac9eaad5e21c28fbf4436dfc96b1f66ceec95b3a3d1f0071f90c4
+single,circle,ca,80,79,77.4,180.0,4df8ba4135fd7fbd6877c323ff9a6aa5388045e97bf0f2349877c0fd399f9e7f
+single,circle,std,80,76,83.3,180.0,4df8ba4135fd7fbd6877c323ff9a6aa5388045e97bf0f2349877c0fd399f9e7f
+single,circle,std05,80,74,75.0,180.0,4df8ba4135fd7fbd6877c323ff9a6aa5388045e97bf0f2349877c0fd399f9e7f
+single,circle_guide,std,80,80,31.4,31.4,626af8bc80da83e273a2d66b62b3e557a8b484ed8eee413ee5e721bdf9d521e9

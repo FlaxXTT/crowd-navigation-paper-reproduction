@@ -1,0 +1,77 @@
+[
+  {
+    "condition": "std",
+    "eligible": 406,
+    "arrived": 557,
+    "mean_time": 115.56551724137931,
+    "mean_dist": 71.71183428261084,
+    "person_frames": 840616,
+    "conflict_none": 755021,
+    "conflict_obstacles": 25899,
+    "conflict_agents": 37125,
+    "conflict_both": 22571,
+    "accepted_none": 0,
+    "accepted_obstacles": 0,
+    "accepted_agents": 0,
+    "accepted_both": 0,
+    "selected_half": 831467,
+    "selected_full": 9149,
+    "selected_other": 0,
+    "motion_sha256": {
+      "individuals.csv": "e0ed84e4326483444fa50a5c8871f097b1db667d55af75e1afc5e0c9e57ce530",
+      "events.csv": "a2cc4748e06678004d06abb161684757998535d1b1d6982d53e335e43e71c631",
+      "trace.csv": "325c836ccc08aff326d8108eab0207fd0f674c23fd797e68f863b6d9a8d944d7",
+      "frames.csv": "f7d6018609e0b24ae6e012b4a66597885d9b5fb20eceda0da6421b9c0063daaf"
+    }
+  },
+  {
+    "condition": "std20",
+    "eligible": 354,
+    "arrived": 504,
+    "mean_time": 130.0361581920904,
+    "mean_dist": 81.60203236451977,
+    "person_frames": 913029,
+    "conflict_none": 808781,
+    "conflict_obstacles": 27647,
+    "conflict_agents": 52100,
+    "conflict_both": 24501,
+    "accepted_none": 0,
+    "accepted_obstacles": 4462,
+    "accepted_agents": 8243,
+    "accepted_both": 2957,
+    "selected_half": 884535,
+    "selected_full": 28494,
+    "selected_other": 0,
+    "motion_sha256": {
+      "individuals.csv": "4671f3889e4701b5411359bac35ee5f5a356b242a5d8b553f9915464a66f3b9e",
+      "events.csv": "04357f04b56f8f9764d15d45674959acef3b2127a8f4c8119499038cc89e4c54",
+      "trace.csv": "1e66398d2886de3ae8a9fe0cbb4ba58838bbf2043b82cb160bde8db74664c321",
+      "frames.csv": "31854cd76c744b8a02a40df7f1e2811f7fa7583c734c51675924e1888091d5ad"
+    }
+  },
+  {
+    "condition": "std20_obstacles",
+    "eligible": 336,
+    "arrived": 487,
+    "mean_time": 134.38095238095238,
+    "mean_dist": 83.99026170619048,
+    "person_frames": 934461,
+    "conflict_none": 879048,
+    "conflict_obstacles": 55413,
+    "conflict_agents": 0,
+    "conflict_both": 0,
+    "accepted_none": 0,
+    "accepted_obstacles": 10260,
+    "accepted_agents": 0,
+    "accepted_both": 0,
+    "selected_half": 902805,
+    "selected_full": 31656,
+    "selected_other": 0,
+    "motion_sha256": {
+      "individuals.csv": "006a258a061989dfdb18cf80d5ff81dac888ddccb777ae2bd96cffd366229ebf",
+      "events.csv": "091f51b28a55fb141348e13a4e143d399a9eae10caa0c49f71f3da7bdd3bd942",
+      "trace.csv": "9c5527dcf0231a6efc5a61423c1c7633b255a53381eb8ca92199a88be460b787",
+      "frames.csv": "53bdbbb42087df7fab061c0f22379402d3a78607f8149e05274e1b7fa00d2447"
+    }
+  }
+]

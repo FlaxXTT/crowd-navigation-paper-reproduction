@@ -1,0 +1,20 @@
+{
+  "binary": "8c6db9c7f44be81673e2366dc8633a97d89361eca531313aa37029f6910a8034",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Iexperiment/vendor",
+    "-Iexperiment",
+    "-Iroute_audit\\open_local\\build\\upstream\\include\\tools",
+    "search90\\deep\\vfloat\\sim.cpp",
+    "experiment/planning.cpp",
+    "search90\\deep\\vfloat\\local.cpp",
+    "-o",
+    "search90\\deep\\vfloat\\sim.exe"
+  ],
+  "base": "0ded926149d89d70cff4ad7d377541dd080177cdcdc105a04d12364cb4fc1c1f",
+  "sim": "9b1237149fa67134126490e76ee9eba6a89c673c34a739809ec05993355f4524",
+  "local": "8b7236cb6809106008b773aaa4b7ecb0ebe82d35f1108faa55fc0950003986fc"
+}

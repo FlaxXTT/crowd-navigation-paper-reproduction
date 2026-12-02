@@ -1,0 +1,45 @@
+--- frozen_abs/local.cpp
++++ raw_disc/local.cpp
+@@ -353,6 +353,22 @@
+     return side_decision(cross(step,a+travel*((lo+hi)*.5)));
+ }
+ struct DiscNeighbor {Vec relative,velocity;double gap;};
++float author_disc_time(Vec d,double gap,Vec v,Vec other){
++    float vx=float(v.x)-float(other.x),vy=float(v.y)-float(other.y);
++    float a=vx*vx+vy*vy,b=-2*(float(d.x)*vx+float(d.y)*vy),c=float(gap);
++    if(c<=0)return 0;
++    float disc=b*b-4*a*c;
++    if(disc<0)return std::numeric_limits<float>::max();
++    float t1=std::numeric_limits<float>::max(),t2=t1;
++    if(disc==0)t1=-b/2*a;
++    else{
++        float mid=-b/(2*a),off=std::sqrt(disc)/(2*a);
++        t1=mid+off;t2=mid-off;
++    }
++    if(t1<0)t1=std::numeric_limits<float>::max();
++    if(t2<0)t2=std::numeric_limits<float>::max();
++    return std::min(t1,t2);
++}
+ struct Sample {double cosine,sine,offset;};
+ const std::array<Sample,15>& angles(){
+     static const std::array<Sample,15> result=[]{
+@@ -413,8 +429,8 @@
+         obstacles.emplace_back(a.p,e);touching|=obstacles.back().touching;
+     }
+     for(int j:n.agents){
+-        Vec d=agents[j].p-a.p;
+-        double gap=norm2(d)-diameter*diameter;touching|=gap<=eps;
++        float dx=float(agents[j].p.x)-float(a.p.x),dy=float(agents[j].p.y)-float(a.p.y);
++        Vec d{dx,dy};float gap=dx*dx+dy*dy-float(diameter*diameter);touching|=gap<=0;
+         discs.push_back({d,agents[j].v,gap});
+     }
+     const bool old_heading=norm2(a.v)>eps*eps;
+@@ -450,7 +466,7 @@
+                 if(lower+sight-distance>=best-eps)continue;
+                 for(const DiscNeighbor& b:discs){
+                     Vec rel=velocity-b.velocity;
+-                    distance=std::min(distance,speed*disk_time(b.relative,b.gap,rel,norm2(rel)));
++                    distance=std::min(distance,speed*author_disc_time(b.relative,b.gap,velocity,b.velocity));
+                     if(lower+sight-distance>=best-eps)break;
+                 }
+             }

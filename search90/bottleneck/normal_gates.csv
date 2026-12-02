@@ -1,0 +1,5 @@
+mode,seed,complete,faster,more,baseline_change,tail_change,enhanced_change,passed
+normal5000,20201203,True,True,True,-7,-1,-140,False
+normal5000,71001,True,True,True,-16,1,-85,False
+normal20000,20201203,True,True,True,-5,31,7,False
+normal20000,71001,True,True,True,4,26,0,False

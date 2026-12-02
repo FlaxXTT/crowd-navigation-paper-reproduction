@@ -1,0 +1,22 @@
+{
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Iexperiment/vendor",
+    "-Iexperiment",
+    "search90\\inputs\\endpoint_fixed\\sim.cpp",
+    "search90\\local_motion\\build\\raw_angle\\local.cpp",
+    "experiment/planning.cpp",
+    "-o",
+    "search90\\inputs\\endpoint_fixed\\sim.exe"
+  ],
+  "files": {
+    "search90\\local_motion\\build\\raw_angle\\local.cpp": "d6a9eb4c14d6999acb94b7e4edb261b56f10ce6e3be6040b0fe53ba1a41c0974",
+    "experiment\\model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7",
+    "experiment\\planning.cpp": "f0f04d63f81bc97d337ce4e08bdb8be9a7629cb934e12398d5a938dfd9f179e2",
+    "search90\\inputs\\endpoint_fixed\\sim.cpp": "a308e6b9eb3ef25e9b9d78d20ef462c689070a1abe254bd75c38098629b9bf98",
+    "search90\\inputs\\endpoint_fixed\\sim.exe": "09fe0e8c775e61c5ee7807a821fd277e517b36cc05d8b1bf30f0f9ec5f43f82c"
+  }
+}

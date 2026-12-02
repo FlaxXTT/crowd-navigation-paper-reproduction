@@ -1,0 +1,13 @@
+mode,geometry,variant,status,cause,exe_sha256,stiffness_N_m,arrived,last_arrival_s,max_center_square_population,central_at_last_arrival,agents_overlapping_peers_by_5cm,max_pair_overlap_m,pair_frames_over5cm,agents_overlapping_pillars_by_5cm,max_wall_overlap_m,wall_agent_frames_over5cm
+control,aligned,ca,0,,0a12cb4f56b4b75b55de1f2c553ef5d0188db939642b78f9a6d02283d4872661,5000.0,80.0,31.7,76.0,0.0,48.0,0.2526492787048429,1386.0,40.0,0.20615236809999993,1152.0
+control,aligned,std,0,,0a12cb4f56b4b75b55de1f2c553ef5d0188db939642b78f9a6d02283d4872661,5000.0,80.0,51.2,78.0,0.0,76.0,0.3388082508957806,10832.0,73.0,0.249891557,4211.0
+control,aligned,std05,0,,0a12cb4f56b4b75b55de1f2c553ef5d0188db939642b78f9a6d02283d4872661,5000.0,80.0,40.3,55.0,0.0,36.0,0.2360107677553996,169.0,19.0,0.1783474009999999,130.0
+control,pixels,ca,0,,0a12cb4f56b4b75b55de1f2c553ef5d0188db939642b78f9a6d02283d4872661,5000.0,80.0,33.2,70.0,0.0,30.0,0.24322771816520994,565.0,29.0,0.22193773830000008,711.0
+control,pixels,std,0,,0a12cb4f56b4b75b55de1f2c553ef5d0188db939642b78f9a6d02283d4872661,5000.0,80.0,53.9,78.0,0.0,73.0,0.4178048133896211,15442.0,72.0,0.2496426988,5229.0
+control,pixels,std05,0,,0a12cb4f56b4b75b55de1f2c553ef5d0188db939642b78f9a6d02283d4872661,5000.0,80.0,40.6,51.0,0.0,43.0,0.2356075899223002,322.0,26.0,0.21993143700000006,243.0
+strict,aligned,ca,1,swept contact or speed limit,70916fd1f085eda7647840cecf7f2a95aee7aae8a4f9840e0e8966e52d794e5b,,,,,,,,,,,
+strict,aligned,std,1,swept contact or speed limit,70916fd1f085eda7647840cecf7f2a95aee7aae8a4f9840e0e8966e52d794e5b,,,,,,,,,,,
+strict,aligned,std05,1,swept contact or speed limit,70916fd1f085eda7647840cecf7f2a95aee7aae8a4f9840e0e8966e52d794e5b,,,,,,,,,,,
+strict,pixels,ca,1,swept contact or speed limit,70916fd1f085eda7647840cecf7f2a95aee7aae8a4f9840e0e8966e52d794e5b,,,,,,,,,,,
+strict,pixels,std,1,swept contact or speed limit,70916fd1f085eda7647840cecf7f2a95aee7aae8a4f9840e0e8966e52d794e5b,,,,,,,,,,,
+strict,pixels,std05,0,,70916fd1f085eda7647840cecf7f2a95aee7aae8a4f9840e0e8966e52d794e5b,5000.0,79.0,38.1,45.0,0.0,0.0,9.919999105489907e-08,0.0,0.0,9.94000000087425e-08,0.0

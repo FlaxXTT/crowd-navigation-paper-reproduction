@@ -1,0 +1,3 @@
+mode,seed,baseline_error_delta,enhanced_error_delta,single,two,passed
+launch_speed,20201203,-0.0033055096864700317,0.04217439889907837,True,True,False
+launch_speed,71001,-0.04197031259536743,-0.010287374258041382,True,True,True

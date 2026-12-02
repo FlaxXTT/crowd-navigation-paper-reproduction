@@ -1,0 +1,70 @@
+--- locked/sim.cpp
++++ wall_response/sim.cpp
+@@ -12,7 +12,10 @@
+ constexpr double dt = 0.1;
+ 
+ #include "tangent.hpp"
+-std::ofstream damping_audit;
++#include "slide.hpp"
++#include <cstdlib>
++std::ofstream damping_audit,wall_audit;
++bool enable_slide=false;
+ struct Variant {bool direct=false,flow=false,check_a=false,check_c=false,strict=false; int cooldown=0;};
+ Variant variant(const std::string& name) {
+     if(name=="ca") return {true};
+@@ -100,6 +103,7 @@
+ void simulate(const Scene& scene,const std::string& scene_name,Variant config,Output& out,int limit) {
+     setup_planner(scene.world);
+     const auto& world=scene.world;
++    const wall_slide::FreeSpace free_space(world);
+     const bool corridor=scene_name.rfind("ut_",0)==0;
+     std::vector<Agent> agents;
+     size_t admitted=0,due=0;
+@@ -132,6 +136,8 @@
+             agents.push_back(std::move(a));
+         }
+ 
++        int triggers=0,grazes=0,retained=0,corner=0,multi=0,limits=0,outside=0,after_outside=0;
++        double tangent_chord=0,walked=0,discarded=0;
+         const int n=int(agents.size());
+         std::vector<Step> step(n);
+         bool timed=corridor && tick>=500 && n>0;
+@@ -215,9 +221,17 @@
+             a.v=prediction[i];
+             Vec q=a.p+a.v*dt;
+             if(std::any_of(z.nearby.edges.begin(),z.nearby.edges.end(),[&](const Edge& edge){return crosses(a.p,q,edge);})) {
+-                q=a.p;a.v={};++totals.wall_guard;
++                const auto response=wall_slide::respond(world,a.p,a.v,dt);
++                ++triggers;grazes+=response.impacts==0;retained+=norm2(response.v)>1.e-14;
++                corner+=response.corners>0;multi+=response.impacts>1;limits+=response.limit;
++                tangent_chord+=norm(response.p-a.p);walked+=response.walked;discarded+=norm(q-a.p);
++                after_outside+=!free_space.permits(world,response.p);
++                if(enable_slide){q=response.p;a.v=response.v;}
++                else {q=a.p;a.v={};}
++                ++totals.wall_guard;
+             }
+             a.dir=unit(a.dir+(unit(z.next)-a.dir)*(dt/0.25));
++            outside+=!free_space.permits(world,q);
+             double distance=norm(q-a.p);
+             if(!std::isfinite(distance)) throw std::runtime_error("Non-finite motion");
+             totals.dist+=distance;a.dist+=distance;a.p=q;
+@@ -233,6 +247,7 @@
+         agents.erase(std::remove_if(agents.begin(),agents.end(),finished),agents.end());
+         out.frames<<end<<','<<agents.size()<<','<<totals.arrived<<','<<totals.dist<<','<<admitted<<','<<due
+                   <<','<<totals.wall_guard<<','<<totals.path_fail<<','<<totals.strict_empty<<'\n';
++        wall_audit<<end<<','<<triggers<<','<<grazes<<','<<retained<<','<<corner<<','<<multi<<','<<limits<<','<<outside<<','<<after_outside<<','<<tangent_chord<<','<<walked<<','<<discarded<<'\n';
+         final_tick=tick+1;
+         if(!corridor && ((admitted==scene.requests.size() && agents.empty()) || (scene_name=="demo" && demo_done))) break;
+     }
+@@ -251,6 +266,11 @@
+         if(fs::exists(folder) && !fs::is_empty(folder)) throw std::runtime_error("Output directory must be empty");
+         fs::create_directories(folder);
+         auto scene=load(scene_file);
++        const char* mode=std::getenv("WALL_RESPONSE_MODE");
++        if(!mode || (std::string(mode)!="zero" && std::string(mode)!="slide"))throw std::runtime_error("set WALL_RESPONSE_MODE to zero or slide");
++        enable_slide=std::string(mode)=="slide";
++        wall_audit.open(folder/"wall_response.csv");
++        wall_audit<<std::setprecision(14)<<"t,triggers,grazes,retain_velocity,corner_frames,multi_hit_frames,limit_freezes,solid_center_frames,solid_response_centers,recovered_chord,clipped_path,proposed_length\n";
+         Output out(folder); damping_audit.open(folder/"damping.csv"); damping_audit<<std::setprecision(14)<<"t,max_speed,contacts,iterations,residual,energy_before,energy_after\n";
+         simulate(scene,scene_file.stem().string(),variant(argv[2]),out,argc==5?std::stoi(argv[4]):scene.ticks);
+     } catch(const std::exception& e) {std::cerr<<e.what()<<'\n';return 1;}

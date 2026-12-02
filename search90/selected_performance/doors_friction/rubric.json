@@ -1,0 +1,36 @@
+{
+  "protocol_scope": "search90/protocol.md, performance section",
+  "methods": {
+    "weight": 2,
+    "measured": "12 separately timed real operations, per-frame normalization and 4 actual OpenMP threads; CPUs and OS recorded",
+    "status": "measurement conditions documented; algorithms and CPUs differ"
+  },
+  "nine_absolute_values": {
+    "weight": 4,
+    "comparable_rows": 0,
+    "total_rows": 9,
+    "status": "unknown on original CPU; no cross-CPU absolute credit"
+  },
+  "stage_ranking_share": {
+    "weight": 2,
+    "top_two": 8,
+    "top_three": 1,
+    "rows": 9,
+    "complete_local_share": 0.5812199125332664,
+    "complete_paper_share": 0.700681940303262,
+    "status": "partial empirical agreement"
+  },
+  "frame_and_scale": {
+    "weight": 2,
+    "measured_frame_ms": [
+      1.8326032399999999,
+      2.46869248
+    ],
+    "observed_peak_agents": 261.0,
+    "frames_over_budget": 0.0,
+    "tested_5500_6000": false,
+    "status": "local full-frame budget verified at observed population; extrapolation unverified"
+  },
+  "independent_score": null,
+  "reason": "protocol assigns joint weights without fractional split for ordering versus share or for full frame versus extrapolation"
+}

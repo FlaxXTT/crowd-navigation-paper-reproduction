@@ -1,0 +1,23 @@
+{
+  "sim": "99b707f553fe105d64de777fa1625c609ca1bebbd2f259409578691ad75e669d",
+  "local": "71093b574968fe881451e85e8f4c7404ff54eb5b41c5c49da5c831aeed8aa8ae",
+  "exe": "fa2de3a27b5e21eff7dc60f3974ec7a98d13bb658b746567d673bd0106f16aa9",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\historical_kernel",
+    "-Isearch90\\friction_range\\build\\k60000",
+    "search90\\deep\\horizon_scope\\sim.cpp",
+    "experiment/planning.cpp",
+    "search90\\deep\\horizon_scope\\local.cpp",
+    "-o",
+    "search90\\deep\\horizon_scope\\sim.exe"
+  ]
+}

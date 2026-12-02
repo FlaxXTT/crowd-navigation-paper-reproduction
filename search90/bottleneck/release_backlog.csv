@@ -1,0 +1,13 @@
+seed,scene,variant,delayed_frames,first_delayed_frame,max_backlog,delayed_through_120
+20201203,ut_one,std,0,,0,0
+20201203,ut_one,std20,0,,0,0
+20201203,ut_two,std,0,,0,0
+20201203,ut_two,std20,0,,0,0
+20201203,ut_guide,std,0,,0,0
+20201203,ut_guide,std20,0,,0,0
+71001,ut_one,std,0,,0,0
+71001,ut_one,std20,0,,0,0
+71001,ut_two,std,10,293.1,2,0
+71001,ut_two,std20,0,,0,0
+71001,ut_guide,std,0,,0,0
+71001,ut_guide,std20,0,,0,0

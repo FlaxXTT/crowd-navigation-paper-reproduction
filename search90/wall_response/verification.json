@@ -1,0 +1,23 @@
+{
+  "short_runs": 16,
+  "analytic_fixtures": 18,
+  "prefix_files_rechecked": 32,
+  "completed_individual_subsets_verified": 8,
+  "first_interventions_verified": 8,
+  "all_guards_recovered_from_finite_wall_hits": true,
+  "center_solid_or_limit_count": 0,
+  "confirmation_criteria": {
+    "std": {
+      "flow": false,
+      "guards": false
+    },
+    "streams": {
+      "flow": false,
+      "guards": false
+    }
+  },
+  "discovery_seeds": [
+    20201203,
+    71001
+  ]
+}

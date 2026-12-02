@@ -1,0 +1,20 @@
+{
+  "binary": "5651717f8935429236c41cc8b4f0406640bd1256d1e03768702289b4d601cccb",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Iexperiment/vendor",
+    "-Iexperiment",
+    "-Iroute_audit\\open_local\\build\\upstream\\include\\tools",
+    "search90\\deep\\k5000-oldorder-cost-radius\\sim.cpp",
+    "experiment/planning.cpp",
+    "search90\\deep\\k5000-oldorder-cost-radius\\local.cpp",
+    "-o",
+    "search90\\deep\\k5000-oldorder-cost-radius\\sim.exe"
+  ],
+  "base": "0ded926149d89d70cff4ad7d377541dd080177cdcdc105a04d12364cb4fc1c1f",
+  "sim": "b0d8fd19a7842b5f2a15cb75d80bc9fee86af0a4462eddad9139738d2dbba263",
+  "local": "5442343973aa426eaf3966af713611b7f4016449f4cd4fbf167cdc7c80471bd2"
+}

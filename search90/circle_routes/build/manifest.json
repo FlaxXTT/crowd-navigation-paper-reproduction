@@ -1,0 +1,22 @@
+{
+  "args": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "search90\\circle_routes\\build\\sim.cpp",
+    "search90\\local_motion\\build\\raw_angle\\local.cpp",
+    "experiment\\planning.cpp",
+    "-o",
+    "search90\\circle_routes\\build\\sim.exe"
+  ],
+  "sha256": {
+    "search90\\circle_routes\\build\\sim.cpp": "34a9dc4d2df8132951cd43cd89e30e154c4419eb842fe2d59fa6e5feb31503ca",
+    "search90\\local_motion\\build\\raw_angle\\local.cpp": "d6a9eb4c14d6999acb94b7e4edb261b56f10ce6e3be6040b0fe53ba1a41c0974",
+    "experiment\\planning.cpp": "f0f04d63f81bc97d337ce4e08bdb8be9a7629cb934e12398d5a938dfd9f179e2",
+    "experiment\\model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7",
+    "search90\\circle_routes\\build\\sim.exe": "fd9fb9df78b7160d5d6d6558c689b5dfbf00a96c19e3bd9786af522df3760a72"
+  }
+}

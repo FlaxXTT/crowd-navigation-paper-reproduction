@@ -1,0 +1,6 @@
+[
+  {"round":1,"role":"methods","model":"gpt-6.2-astra","context":"fork_turns=none","file":"private/method.json","task":"按方法白名单核对算法步骤、对象域和实现边界，限制六项有依据的意见。"},
+  {"round":1,"role":"results","model":"gpt-6.2-sol","context":"fork_turns=none","file":"private/results.json","task":"从本轮个体记录重算统计，对照论文图表及页面声称的结论，限制六项有依据的意见。"},
+  {"round":2,"role":"adjudication","model":"gpt-6.1-terra","context":"fork_turns=none","file":"ruling.json","task":"核查一审的实质意见，接受、部分接受或驳回，允许证据报告发布但不得覆盖科学失败。"},
+  {"round":3,"role":"release","model":"gpt-6.1-sol","context":"fork_turns=none","file":"release.json","task":"只复核二审保留的问题是否修正，一次后结束；未经解决的阻塞问题保留。"}
+]

@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-Isearch90\\friction_range\\build\\k60000",
+      "-ffp-contract=off",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Isearch90\\historical_kernel",
+      "search90\\bottleneck\\passage_build\\sim.cpp",
+      "search90\\deep\\doors_friction\\planning.cpp",
+      "search90\\historical_kernel\\build\\local.cpp",
+      "-o",
+      "search90\\bottleneck\\passage_build\\sim.exe"
+    ],
+    "source": "9a76d43ab1d3a23979f84c7f5a4e5c976274e14ffaaff5414f58dc7a481c8e45",
+    "parent": "f68260838e1129e8afb27002e7bb6c636b3645b6d6985979beea156fb39ae3ee"
+  },
+  "binary": "9fde8a54d65f067650f01ff22439e5f4e600c412af7c2b64cf66744f1151c40c"
+}

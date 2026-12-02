@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "source": [
+      "05a3df82bb71876e92c1ae73e401c1565f6bd63ba7229d7fae4d7cda122a7b62",
+      "fc3490962705910d7ad5a19ec4d845ab8cef4b8badab3cf26a6541259cefcc76",
+      "92f4e4ad73fa14f1dd8f6f51e49aac34d4e2d447779d448becdd2b556fa8bd8b",
+      "6c47657e2da74bfdcea81e23fe1df3813e19f5fcf2d74f4b97c694c076aad6aa",
+      "cead7807070eac410bbccf2d623daccc0ed45d776a1b345fbf3f5761be9627a5"
+    ],
+    "parent": "e933e24e5dbe1c0dda0eb40a98a3427818d911a1fcd15b779cb55e7d646dd4df",
+    "cmd": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Isearch90\\historical_kernel",
+      "search90\\bottleneck\\active_build\\sim.cpp",
+      "search90\\deep\\doors_friction\\planning.cpp",
+      "search90\\historical_kernel\\build\\local.cpp",
+      "-o",
+      "search90\\bottleneck\\active_build\\sim.exe"
+    ]
+  },
+  "exe": "58d21f8dc53bff36ea5ff5c80391355fdb0147d3dde71f058f4cdcef63d97b02"
+}

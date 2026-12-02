@@ -1,0 +1,16 @@
+variant,threads,rep,verified_motion_csv,event_rows
+complete,1,1,4,26749
+std,1,1,4,1532
+complete,4,1,4,26749
+std,4,1,4,1532
+std01s,4,1,4,30584
+std05,4,1,4,14754
+std20,4,1,4,9090
+streams,4,1,4,1649
+streams01s,4,1,4,2411
+streams05,4,1,4,2417
+streams20,4,1,4,2461
+complete,4,2,4,26749
+std,4,2,4,1532
+complete,4,3,4,26749
+std,4,3,4,1532

@@ -1,0 +1,6 @@
+seed,cohort,conditions,ut_one,ut_two,ut_guide,points,unknown,upper_bound,ut_one_numeric_ge90,ut_two_numeric_ge90,ut_guide_numeric_ge90,all_7_time_signs,two_way_benefit,guidance_benefit,circle_all_7,passed
+20201203,discovery,44,55,28,41,61.397212543554005,13.0,74.397212543554,False,False,False,True,True,True,True,False
+71001,discovery,44,57,14,42,59.336236933797906,13.0,72.3362369337979,False,False,False,True,True,True,True,False
+81001,held_out,44,57,19,42,58.286585365853654,13.0,71.28658536585365,False,False,False,True,True,True,True,False
+81002,held_out,44,59,17,40,59.01829268292683,13.0,72.01829268292683,False,False,False,True,True,True,True,False
+81003,held_out,44,56,20,41,60.116724738675956,13.0,73.11672473867596,False,False,False,True,True,True,True,False

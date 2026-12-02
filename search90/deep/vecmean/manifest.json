@@ -1,0 +1,19 @@
+{
+  "diff_base": "04b8ba538e7243ce47ae7d0326e2e8bae9de0dc216b5608bdc433057a533e6ce",
+  "source": "2ac1664ebfb277dc8d314d296877169265730959a224dcecb1628249ee808010",
+  "exe": "d8cda868054c97a20cfa807790b3ed8f016374cd61bf3680963b1d9d2d5e1598",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "search90\\deep\\vecmean\\local.cpp",
+    "experiment/sim.cpp",
+    "experiment/planning.cpp",
+    "-o",
+    "search90\\deep\\vecmean\\sim.exe"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "candidate": "doors_friction",
+    "parent_binary": "1248710ba33c13f10dd8a523a8dafc6a3399604ad14641b8467c780379913780",
+    "command": [
+      "g++",
+      "-Isearch90\\selected_performance\\doors_friction\\build",
+      "-Isearch90\\friction_range\\build\\k60000",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Isearch90\\historical_kernel",
+      "-fopenmp",
+      "search90\\selected_performance\\doors_friction\\build\\sim.cpp",
+      "search90\\selected_performance\\doors_friction\\build\\planning.cpp",
+      "search90\\selected_performance\\doors_friction\\build\\local.cpp",
+      "-o",
+      "search90\\selected_performance\\doors_friction\\build\\sim.exe"
+    ],
+    "sources": {
+      "local.cpp": "2155e65b3905a3e0002039795110616cb9915b1cdc64c24ef2be48eb25a77011",
+      "model.hpp": "c7cf2de7678dddd09fdba71b1a9541d4821333f3dd81d443ffa488a22bede4f3",
+      "planning.cpp": "83446a289bfb629e5a3b4e68c279de12f213051e9a48f44ddf6817292ffce998",
+      "sim.cpp": "1c916fbc1fb3bd7d28103e08fc29f609b62c7daf8681e236e88055e3e9fd1523"
+    }
+  },
+  "binary": "238fb11666d38ed28a21670b400181beb6d0fa60a40f5e4c899f4f9bc7898068"
+}

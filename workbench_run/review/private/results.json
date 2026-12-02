@@ -1,0 +1,42 @@
+{
+  "role": "独立结果证据审计",
+  "model": "GPT-6",
+  "scope": "核对纸本 PDF、14 项图表和本轮报告的数据来源。从 30 个新运行 individuals.csv 独立复算三张 UTurn 表的合格人数以及四项轨迹指标的均值与样本标准差。9 项硬限方向复算一致，单向七项 +5.34–+14.47 s 全部失败，双向 +95 人和引导 +189 人通过。技术复跑证据与科学失败分别成立。",
+  "findings": [
+    {
+      "id": "ID10_REMAINING_PLAN",
+      "evidence": "workbench_run/report_template.html 的 ID 10 段；route_audit/报告.md 第 33 行和 route_audit/review/补完二审裁决.md 第 30–33 行",
+      "claim": "“增强版同一位置的新剩余计划长 1.3113 m”把差值写成了新计划长度。",
+      "correction": "改为同一当前位置、同一目标，新计划 55.8606 m，旧剩余计划 54.5493 m，增加 1.3113 m。将 +0.9005 m 限于两配置的同一对截线，将 +0.3126 m 说明为立即接受减延迟一帧的全程差。",
+      "priority": "P2"
+    },
+    {
+      "id": "FIG10_RERUN_TIMING",
+      "evidence": "workbench_run/atlas/atlas.json 的 fig10.local；workbench_run/report.js 的 updatePlate；workbench_run/rerun/evidence.json 和 rerun/sandbox/results/tables/figure10_timing.csv",
+      "claim": "切到“本轮复跑图”仍只显示冻结运行的 6.07–21.27 微秒说明，图像却是本轮计时；运动结果的逐字节一致不能用于这个量。",
+      "correction": "为复跑图显示本轮九配置十项计时小计 8.84–26.50 μs/代理/帧，并保留冻结运行 6.07–21.27 的来源标签；如说明技术一致，写明计时排除在 148 份运动文件之外。",
+      "priority": "P2"
+    },
+    {
+      "id": "SCIENCE_CONTRAST_LABELS",
+      "evidence": "workbench_run/ci_result.json 的 enhanced 和 baseline；workbench_run/report.js 的 checks 渲染；workbench_run/limits.json",
+      "claim": "“主张 / 对照”表仅显示增强配置并去掉其场景。T3_GUIDE 一行实际显示“Standard”，无法从该行识别是哪两个 Standard 相减；T1 里的 Streams 基线也不可见。",
+      "correction": "用场景和配置同时标明被减数及减数，如“带引导双向 Standard − 无引导双向 Standard”；单向七项分别显示对应 Standard 或 Streams 基线。保持锁定的严格不等号、数值和裁决。",
+      "priority": "P2"
+    },
+    {
+      "id": "HISTORICAL_PAIRED_SAMPLE",
+      "evidence": "workbench_run/report_template.html 的速度诊断段；independent_audit/diagnostics/seed/report.md 第 21 行",
+      "claim": "“35 个同人筛选比较”模糊了历史试验中同一请求 ID 须在两配置均合格的事后条件。两臂实际入场时刻或地点也可不同。",
+      "correction": "改为“另五个固定种子中，仅比较两种配置均合格的同一请求 ID，35 个配置差值均为正”；说明这是历史解盲后诊断，范围限于该交集。",
+      "priority": "P3"
+    },
+    {
+      "id": "FIG5_NEIGHBOR_TIMING",
+      "evidence": "workbench_run/atlas/atlas.json 的 fig5.reading；paper.pdf 第 5 页 §4.2.2",
+      "claim": "“看各自到达交点的时间”省略了先筛去初始在后方、预测末位在前方的邻人，也易将规则误读为比较两个到达时刻输出。",
+      "correction": "交代示意中的判断顺序：先筛去初始在后方或预测末位在前方的邻人；若预测线段相交，则取主体到达交点的一刻，读取邻人当时位于主体预测线的哪一侧。",
+      "priority": "P3"
+    }
+  ]
+}

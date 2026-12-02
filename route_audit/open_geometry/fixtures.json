@@ -1,0 +1,549 @@
+{
+  "straight": {
+    "input": {
+      "start": [
+        0.5,
+        1
+      ],
+      "goal": [
+        5.5,
+        1
+      ],
+      "doors": [
+        {
+          "left": [
+            2,
+            2
+          ],
+          "right": [
+            2,
+            0
+          ]
+        },
+        {
+          "left": [
+            4,
+            2
+          ],
+          "right": [
+            4,
+            0
+          ]
+        }
+      ],
+      "cells": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ]
+    },
+    "expected_m": 5.0,
+    "calculation": {
+      "waypoints": [
+        [
+          0.5,
+          1.0
+        ],
+        [
+          5.5,
+          1.0
+        ]
+      ],
+      "length_m": 5.0,
+      "feasibility": {
+        "feasible": true,
+        "outside_cells": [],
+        "portals": 2,
+        "gate_tolerance_m": 1e-05,
+        "cell_tolerance_m": 2e-05
+      },
+      "bounds": {
+        "lower_m": 5.0,
+        "upper_m": 5.000000882411613,
+        "gap_m": 8.824116131123105e-07,
+        "iterations": 9,
+        "tol_m": 1e-06,
+        "feasible_gate_points": [
+          [
+            0.5,
+            1.0
+          ],
+          [
+            2.0,
+            1.0011504858165723
+          ],
+          [
+            4.0,
+            1.001150485816584
+          ],
+          [
+            5.5,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "corner": {
+    "input": {
+      "start": [
+        0.5,
+        1
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "doors": [
+        {
+          "left": [
+            2,
+            2
+          ],
+          "right": [
+            2,
+            0
+          ]
+        },
+        {
+          "left": [
+            2,
+            2
+          ],
+          "right": [
+            4,
+            2
+          ]
+        }
+      ],
+      "cells": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            2,
+            6
+          ]
+        ]
+      ]
+    },
+    "expected_m": 4.965053297900374,
+    "calculation": {
+      "waypoints": [
+        [
+          0.5,
+          1.0
+        ],
+        [
+          2.0,
+          2.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ],
+      "length_m": 4.965053297900374,
+      "feasibility": {
+        "feasible": true,
+        "outside_cells": [],
+        "portals": 2,
+        "gate_tolerance_m": 1e-05,
+        "cell_tolerance_m": 2e-05
+      },
+      "bounds": {
+        "lower_m": 4.965053297900374,
+        "upper_m": 4.965053297900374,
+        "gap_m": 0.0,
+        "iterations": 1,
+        "tol_m": 1e-06,
+        "feasible_gate_points": [
+          [
+            0.5,
+            1.0
+          ],
+          [
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0
+          ],
+          [
+            3.0,
+            5.0
+          ]
+        ]
+      }
+    }
+  },
+  "cross_and_reverse": {
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "cuts": [
+      {
+        "id": 1,
+        "a": [
+          1,
+          -1
+        ],
+        "b": [
+          1,
+          1
+        ]
+      }
+    ],
+    "expected_raw": [
+      -1,
+      1
+    ],
+    "expected_reduced": [],
+    "observed": {
+      "hits": [
+        {
+          "cut": 1,
+          "station": 1.0,
+          "xy": [
+            1.0,
+            0.0
+          ],
+          "signed": -1
+        },
+        {
+          "cut": 1,
+          "station": 3.0,
+          "xy": [
+            1.0,
+            0.0
+          ],
+          "signed": 1
+        }
+      ],
+      "touches": [],
+      "sequence": []
+    }
+  },
+  "vertex_cross": {
+    "points": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "cuts": [
+      {
+        "id": 1,
+        "a": [
+          1,
+          -1
+        ],
+        "b": [
+          1,
+          1
+        ]
+      }
+    ],
+    "expected_raw": [
+      1
+    ],
+    "expected_reduced": [
+      1
+    ],
+    "observed": {
+      "hits": [
+        {
+          "cut": 1,
+          "station": 1.0,
+          "xy": [
+            1.0,
+            0.0
+          ],
+          "signed": 1
+        }
+      ],
+      "touches": [],
+      "sequence": [
+        1
+      ]
+    }
+  },
+  "touch_and_return": {
+    "points": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cuts": [
+      {
+        "id": 1,
+        "a": [
+          1,
+          -1
+        ],
+        "b": [
+          1,
+          1
+        ]
+      }
+    ],
+    "expected_raw": [],
+    "expected_reduced": [],
+    "observed": {
+      "hits": [],
+      "touches": [
+        {
+          "cut": 1,
+          "station": 1.0,
+          "xy": [
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "sequence": []
+    }
+  },
+  "outside_ends": {
+    "points": [
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "cuts": [
+      {
+        "id": 1,
+        "a": [
+          1,
+          -1
+        ],
+        "b": [
+          1,
+          1
+        ]
+      }
+    ],
+    "expected_raw": [],
+    "expected_reduced": [],
+    "observed": {
+      "hits": [],
+      "touches": [],
+      "sequence": []
+    }
+  },
+  "along_then_cross": {
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0.5
+      ],
+      [
+        2,
+        0.5
+      ]
+    ],
+    "cuts": [
+      {
+        "id": 1,
+        "a": [
+          1,
+          -1
+        ],
+        "b": [
+          1,
+          1
+        ]
+      }
+    ],
+    "expected_raw": [
+      -1
+    ],
+    "expected_reduced": [
+      -1
+    ],
+    "observed": {
+      "hits": [
+        {
+          "cut": 1,
+          "station": 1.0,
+          "xy": [
+            1.0,
+            0.0
+          ],
+          "overlap_end_station": 1.5,
+          "signed": -1
+        }
+      ],
+      "touches": [],
+      "sequence": [
+        -1
+      ]
+    }
+  },
+  "straight_wall_clearance": {
+    "start": [
+      0.5,
+      1
+    ],
+    "goal": [
+      5.5,
+      1
+    ],
+    "length_m": 5.0,
+    "center_to_wall_min_m": 0.5,
+    "body_to_wall_min_m": 0.25,
+    "nearest_center": [
+      5.5,
+      1.0
+    ],
+    "nearest_wall": [
+      6.0,
+      1.0
+    ],
+    "within_world": true,
+    "crossings": {
+      "hits": [],
+      "touches": [],
+      "sequence": []
+    }
+  }
+}

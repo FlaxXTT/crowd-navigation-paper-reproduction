@@ -1,0 +1,91 @@
+{
+  "status": "非实测；独立绘制的方法原理示意",
+  "command": "python workbench_run/method_plates/redraw.py",
+  "dependencies": "Python 3、NumPy、Matplotlib、Pillow、C++17 编译器、仓库内 Boost 头文件，中文字体 Microsoft YaHei / Noto Sans CJK SC / SimHei。",
+  "paper_reference": "W. van Toll and J. Pettré, Computers & Graphics 89 (2020), 24–37, Figs. 1–5, §§3–4.",
+  "sources": {
+    "paper.pdf": "cc73f4a37cea0f1b81bfccc94a6629df0324503f6997345b225c56c1d82d9c39",
+    "experiment/model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7",
+    "experiment/planning.cpp": "f0f04d63f81bc97d337ce4e08bdb8be9a7629cb934e12398d5a938dfd9f179e2",
+    "experiment/local.cpp": "b0892f89a0b16636679907acb24aa680f0e7a7a01e27ebc63fe60444eb3fba1e",
+    "workbench_run/method_plates/probe.cpp": "e0e29700ac9b1ce99cef273944c0e7ef2e6d0b95e18e261ff81154c8ee72ec07",
+    "workbench_run/method_plates/redraw.py": "327274ead9076480cee2fd9843e42cbdf7704dcd5c2a300de2496850a1defb87"
+  },
+  "items": [
+    {
+      "id": "fig1",
+      "image": "fig1.png",
+      "title": "同一障碍的全局与局部冲突",
+      "kind": "原理重绘",
+      "paper_page": 2,
+      "retained": "三联画、原计划在方柱上方、局部选择右绕、修正路线改从两柱之间走。",
+      "basis": "全局与替代折线为构造示例。三条可见边及一名邻人的 L/R 使用 velocity_strategy 计算；半平面扇区用射线与障碍求交，仅说明前向遮挡。",
+      "unknown": "原图的坐标、速度、预测窗和规划器搜索状态未知；未重演动态改道决策。",
+      "dimensions_px": [
+        2640,
+        869
+      ],
+      "sha256": "d54ce20ec2ce503c0ba9f991d74f849a8771645d0ef2407fd5cc463b3c568d33"
+    },
+    {
+      "id": "fig2",
+      "image": "fig2.png",
+      "title": "同一场景的两种导航网格",
+      "kind": "原理重绘",
+      "paper_page": 3,
+      "retained": "外轮廓、四个内障碍与双面板，绿色表示通道。",
+      "basis": "左侧为独立约束剖分，确定性选取最短合法对角线，共 49 条。右侧为本地规划器 setup_planner/medial 在同一多边形输入上给出的 13 条中轴净空极小截线。",
+      "unknown": "按原图拓扑手工给定整数坐标，长度比例、剖分选边与净空平台的代表点不能核实为作者原值。",
+      "dimensions_px": [
+        2332,
+        1001
+      ],
+      "sha256": "7c1f7f3fd5497710f5d1ac2451de39980492810efe9526876ee56dec9b681901"
+    },
+    {
+      "id": "fig3",
+      "image": "fig3.png",
+      "title": "对移动邻人与静态障碍的拓扑决定",
+      "kind": "原理重绘",
+      "paper_page": 4,
+      "retained": "保留四个障碍、六名邻人及原图 L/R/X 分配。移动邻人带灰色箭头。",
+      "basis": "按论文图 3 的策略例直接编码对象标签，虚线路径由三次 Bézier 曲线生成。此图给出一组策略输入，邻人标签没有从瞬时位置反推。",
+      "unknown": "没有逐帧状态、具体速度或预测窗；箭头与曲线坐标为重绘。",
+      "dimensions_px": [
+        1628,
+        1089
+      ],
+      "sha256": "e7ecf41170605972f3b7bd46abafa65e505f49f73f635afd369d3bf4bcc8fb6c"
+    },
+    {
+      "id": "fig4",
+      "image": "fig4.png",
+      "title": "带方向的通道及邻接对象",
+      "kind": "原理重绘",
+      "paper_page": 4,
+      "retained": "同图 2 的轮廓，沿给定折线按顺序标记通道，外边界的相反写入合并为 X。",
+      "basis": "给定一条穿过上下走廊的折线后，用 path_cuts/strategy 计算。通道数 9，有向截线索引 [2, -5, -11, 7, -6, -8, -9, -10, -13]，按外边界、左柱、下廊上柱、下廊下柱、L 形障碍顺序的决定为 ['X', 'L', 'R', 'L', 'L']。邻接截线来自同一半边表。",
+      "unknown": "坐标来自结构性重绘；折线为给定输入，未经 A* 搜索。作者原始折线、网格和编号未提供。",
+      "dimensions_px": [
+        1782,
+        1188
+      ],
+      "sha256": "1c64838a57d0b89d7791888e255d4e23977797a638f1e7805e39d1e3d8b34c19"
+    },
+    {
+      "id": "fig5",
+      "image": "fig5.png",
+      "title": "行人–行人和行人–障碍边的预测区域",
+      "kind": "原理重绘",
+      "paper_page": 5,
+      "retained": "两幅图分别按运动段和有向边划分空间，预测末位置、左右及未定均显式标出。",
+      "basis": "图中的所有测试在归一化时窗 τ=1 中直接调用 velocity_strategy，按脚本输入顺序，邻人 ['X', 'R', 'R', 'L', 'X', 'R', 'L', 'X']；有向边 ['L', 'L', 'R', 'R', 'L', 'R', 'X']。",
+      "unknown": "初始与终止位置按原图的分类情况另行构造，作者精确数值未知。",
+      "dimensions_px": [
+        2376,
+        1011
+      ],
+      "sha256": "e3f783363ca5d9a1b3282d78143430466b58634a9497a3a41896c19e061e348b"
+    }
+  ]
+}

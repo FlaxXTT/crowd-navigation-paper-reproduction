@@ -1,0 +1,24 @@
+--- control/local.cpp
++++ slip/local.cpp
+@@ -476,7 +476,9 @@
+         if(d2>=diameter*diameter)continue;
+         double dist=std::sqrt(d2);
+         Vec normal=dist>eps?away/dist:Vec{i<j?-1.0:1.0,0.0};
+-        force=force+normal*(stiffness*(diameter-dist));
++        const Vec t{-normal.y,normal.x};
++        const double slip=dot(agents[j].v-a.v,t);
++        force=force+(normal*stiffness+t*(240000.0*slip))*(diameter-dist);
+     }
+     // A vertex may belong to two visible edge pieces of the same wall.
+     // Apply its normal spring once per object, using the nearest feature.
+@@ -494,6 +496,9 @@
+         WallContact hit{e.obj,penetration,normal};
+         if(it!=current.end())*it=hit;else current.push_back(hit);
+     }
+-    for(auto c:current)force=force+c.normal*(stiffness*c.penetration);
++    for(auto c:current){
++        const Vec t{-c.normal.y,c.normal.x};
++        force=force+(c.normal*stiffness-t*(240000.0*dot(a.v,t)))*c.penetration;
++    }
+     return force;
+ }

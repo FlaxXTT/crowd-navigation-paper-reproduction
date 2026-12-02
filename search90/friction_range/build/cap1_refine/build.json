@@ -1,0 +1,46 @@
+{
+  "header": "c80570e1e14128fa955b382f01895fca440c6c7c2836cb3914723afe02ee21b1",
+  "base": {
+    "model": "cap1",
+    "kappa": 240000,
+    "mu": 1,
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "search90\\friction_range\\build\\cap1\\sim.cpp",
+      "search90\\contact_search\\build\\feb13\\local.cpp",
+      "search90\\contact_search\\build\\planning.o",
+      "-o",
+      "search90\\friction_range\\build\\cap1\\sim.exe"
+    ],
+    "files": {
+      "search90/friction_range/build/cap1/tangent.hpp": "283b175c14842cfce6e80744ac61cc547111b0d43a5e100ae5067d557ca9dc1a",
+      "search90/friction_range/build/cap1/sim.cpp": "2a54131673dbde5d067b59d2906800830756655587856510b7d91db882e8bf3e",
+      "search90/contact_search/build/feb13/local.cpp": "1b860c9c31ba2dd4a50394bda694773f05bce2557591b58d09e0aad776e39afe",
+      "search90/contact_search/build/planning.o": "da837520f6e12933deb50b3c58d0c93df574b301422ca461271c3af02e8e1939",
+      "experiment/model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7",
+      "search90/contact_search/history/feb13_vector2D.h": "0bad75c7a33f1a7767a730c9e16fbbb4d9286c76bc20b8ab599ac2e7f0bd5c80"
+    },
+    "binary": "a12ad15d130e19250c61771cea5f6aa8ca6e56059d80d365262dd7bfdd4aea55"
+  },
+  "cmd": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "search90\\friction_range\\build\\cap1_refine\\sim.cpp",
+    "search90\\contact_search\\build\\feb13\\local.cpp",
+    "search90\\contact_search\\build\\planning.o",
+    "-o",
+    "search90\\friction_range\\build\\cap1_refine\\sim.exe"
+  ],
+  "binary": "e907c1840f449096ece8e548be30a64a1e3d2fc8c2b2c5759f94d97c90421abd"
+}

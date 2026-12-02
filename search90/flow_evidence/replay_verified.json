@@ -1,0 +1,122 @@
+[
+  {
+    "model": "frozen",
+    "scene": "ut_one",
+    "variant": "ca",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "frozen",
+    "scene": "ut_one",
+    "variant": "std",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "frozen",
+    "scene": "ut_one",
+    "variant": "std20",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "frozen",
+    "scene": "ut_two",
+    "variant": "std",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "frozen",
+    "scene": "ut_two",
+    "variant": "std20",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "frozen",
+    "scene": "ut_guide",
+    "variant": "std",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "raw_video_aligned",
+    "scene": "ut_one",
+    "variant": "ca",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "raw_video_aligned",
+    "scene": "ut_one",
+    "variant": "std",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "raw_video_aligned",
+    "scene": "ut_one",
+    "variant": "std20",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "raw_video_aligned",
+    "scene": "ut_two",
+    "variant": "std",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "raw_video_aligned",
+    "scene": "ut_two",
+    "variant": "std20",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  },
+  {
+    "model": "raw_video_aligned",
+    "scene": "ut_guide",
+    "variant": "std",
+    "outputs": [
+      "frames",
+      "trace",
+      "events"
+    ]
+  }
+]

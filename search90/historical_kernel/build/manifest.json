@@ -1,0 +1,34 @@
+{
+  "inputs": {
+    "commit": "b4afbbd271df9c405e4d10f631da8b2d3f86ed92",
+    "function_sha256": {
+      "CostFunction::ApproximateGlobalMinimumBySampling": "98342f526c91aca73b2ae15c8b47c6849fc0c74eea054cbf8a09103884dd0d11",
+      "CostFunction::SolveQuadraticEquation": "d094691b35ddb6904d08ccab174ea4253521cda56ff3865b5405f4df595db9b0",
+      "CostFunction::ComputeTimeToCollision": "b244d33343f35ee39917fbffcab33e128aa5fc2fbf9f806fb4552fac0a291c88",
+      "CostFunction::ComputeTimeToFirstCollision": "25d406aedfbc9746d9dbff8e43599b053f054092644cecfb8d6813e817ff3551",
+      "CostFunction::ComputeTimeToCollision_LineSegment": "149aa07ff31e5ac540a1034e3ad598cca20e3d2cb79768889e7a0c35040c6169",
+      "CostFunction::ComputeTimeToCollision_LineSegmentInterior": "829ca3bab7d00792da93b3a64c9bcd1445e18fbb603f73aa4c0c5d7f22d5d8b9",
+      "VanToll::GetCost": "5b67c592631e6f50c783ef8ef310647d04b366343dbd8d317a8227e7356c1ce0"
+    },
+    "header_sha256": "0bad75c7a33f1a7767a730c9e16fbbb4d9286c76bc20b8ab599ac2e7f0bd5c80",
+    "shim_sha256": "c39c8dd7f3c40bb146612cdf188eb734f8f72c795e80fac301ba0626b387d76e",
+    "local_sha256": "71093b574968fe881451e85e8f4c7404ff54eb5b41c5c49da5c831aeed8aa8ae",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Isearch90\\historical_kernel",
+      "experiment/sim.cpp",
+      "experiment/planning.cpp",
+      "search90\\historical_kernel\\build\\local.cpp",
+      "-o",
+      "search90\\historical_kernel\\build\\sim.exe"
+    ]
+  },
+  "binary": "b64095ade64e827e9e1fca5823962409f07d7fc839568e48d2a1927e38904eec"
+}

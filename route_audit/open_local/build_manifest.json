@@ -1,0 +1,46 @@
+{
+  "2019": {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-DYEAR=2019",
+      "-Ibuild\\upstream\\include",
+      "score.cpp",
+      "build\\upstream\\src\\tools\\vector2D.cpp",
+      "-o",
+      "build/score2019.exe"
+    ],
+    "function_sha256": {
+      "CostFunction::SolveQuadraticEquation": "d094691b35ddb6904d08ccab174ea4253521cda56ff3865b5405f4df595db9b0",
+      "CostFunction::ComputeTimeToCollision": "6de00c80aff3aafbbdc9d2ac1e1351bf806e47e66cf76466deb2d4be9007c247",
+      "CostFunction::ComputeTimeToFirstCollision": "22a95e974e123825c827ced29c4a9030fb104b4036b1628065977a522334a398",
+      "VanToll::GetCost": "892c3b5dc7d3b4fccc84fbf20f05d7b809c4add390559dbb0824fba462cafead"
+    }
+  },
+  "2026": {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-DYEAR=2026",
+      "-Ibuild\\engine",
+      "score.cpp",
+      "-o",
+      "build/score2026.exe"
+    ],
+    "function_sha256": {
+      "CostFunction::SolveQuadraticEquation": "d094691b35ddb6904d08ccab174ea4253521cda56ff3865b5405f4df595db9b0",
+      "CostFunction::ComputeTimeToCollision": "e58f8c6d61df83445d3b0277eff4c0abe5806fc69164cf57651e6e460848f746",
+      "CostFunction::ComputeTimeToFirstCollision": "94216e0db738222da99485e836d9d531df07ab51a6636de2bea57de9c0da5163",
+      "CostFunction::ComputeTimeToCollision_LineSegment": "149aa07ff31e5ac540a1034e3ad598cca20e3d2cb79768889e7a0c35040c6169",
+      "CostFunction::ComputeTimeToCollision_LineSegmentInterior": "2e25992fbee5db2f389b0e37c20ae2d6753695f95814c515f609b06800e75d4d",
+      "VanToll::GetCost": "0dcfd5966511205c8d03d6030163b8d6498836d8acae79eeb929ad1edfaf419b"
+    }
+  },
+  "compiler": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0"
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Ioptimization_review/bench/snapshot",
+    "-Iexperiment/vendor",
+    "optimization_review/bench/heading_checks.cpp",
+    "optimization_review/bench/snapshot/local.cpp",
+    "optimization_review/bench/snapshot/planning.cpp",
+    "-o",
+    "optimization_review/bench/build/heading_checks.exe"
+  ],
+  "source": "30da468ac634ae227acad751d6972f0615dcc384db3f97c1a67d0f670228a975",
+  "result": "PASS: reversal, relaxation, rest, push independence, actual neighbor FOV."
+}

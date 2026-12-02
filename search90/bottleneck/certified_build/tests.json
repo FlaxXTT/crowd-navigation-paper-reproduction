@@ -1,0 +1,17 @@
+[
+  {
+    "test": "static_fixture",
+    "source": "7e5b8b93486dc379e5c8dac63bd6987718a288c2c4b94e35a0795f60de65b6ff",
+    "output": "sticking, sliding, pair momentum and wall response verified"
+  },
+  {
+    "test": "shared_fixture",
+    "source": "535ffdae4be6f35e2c961ac7db9e96dd1223913cce6bb867a8a1cf05f489f3f6",
+    "output": "shared-contact exact solution and RMS certificate verified"
+  },
+  {
+    "test": "replay_static",
+    "source": "2d729f1c9aee981ab888e51c0549ed231a094a7f20fe56bf3c68657193e88fab",
+    "output": "8768,9.284164113226951e-07,7212.256546371435"
+  }
+]

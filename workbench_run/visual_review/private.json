@@ -1,0 +1,25 @@
+{
+  "findings": [
+    {
+      "severity": "medium",
+      "location": "workbench_run/report.js · facts.fig6[2], facts.fig9[2]",
+      "issue": "图 6 的备用规划消融和图 9 的 600 s 延长试验在主图归因中未标明为历史解盲诊断；读者会把它们与相邻的本轮冻结实测合并理解。图 6 的主图按钮也只通往导航与绘图代码，未给该诊断的运行入口或对应数据。",
+      "evidence": "workbench_run/contrast/notes.json 已逐项区分历史解盲试验，并列出来源；workbench_run/rerun/sandbox/results/tables/circle.csv 是本轮 Circle 表。",
+      "suggestion": "在两条主图说明就地加“历史解盲诊断”，并给最短的直接代码或结果来源，保留本轮图的帧及事件口径。"
+    },
+    {
+      "severity": "medium",
+      "location": "workbench_run/report.js · symbols",
+      "issue": "表 4 右列把 W 排进“原文符号”，原文表 4 的参数逐项为 T_R、Check_A/Check_C、Strict_A/Strict_C，没有 W。右列也未给原表末两行 P′_{k(i)} 与 P′_i 的对应关系，且把两层 Strict 合并为一个代码字段而未明示是实现合并。",
+      "evidence": "paper.pdf 第 11 页，表 4；workbench_run/rerun/sandbox/experiment/sim.cpp 第 14、145、182、192 行。",
+      "suggestion": "按原表补齐末两项的本地近似，注明两个 Strict 共用布尔值；把 W 移到另列的本地补充说明。"
+    },
+    {
+      "severity": "low",
+      "location": "workbench_run/report.js · fig10 / workbench_run/matched/draw.py · fig10",
+      "issue": "图 10 的两幅柱图相邻，报告把单位和聚合方式对齐，但原图纵轴上限为 20，重绘为 30。并排图的归一化视觉高度因此会把原文总计和本轮小计的幅度差异看反。",
+      "evidence": "报告内嵌的 fig10 display/rerun 图；matched/draw.py 根据本轮最大小计设为 30。",
+      "suggestion": "保留原图，并在图旁直接标明两图纵轴上限不同；需要等尺度对照时另给原文数据可确定范围与本轮小计的统一标度。"
+    }
+  ]
+}

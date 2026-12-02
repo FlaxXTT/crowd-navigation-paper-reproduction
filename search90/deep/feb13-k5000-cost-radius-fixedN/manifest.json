@@ -1,0 +1,21 @@
+{
+  "binary": "785d00f78e0f81dd94fd757582ea93c1a8d7c5239d143b0a2db9bb909eb561be",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment/vendor",
+    "-Iexperiment",
+    "-Iroute_audit\\open_local\\build\\upstream\\include\\tools",
+    "search90\\deep\\feb13-k5000-cost-radius-fixedN\\sim.cpp",
+    "experiment/planning.cpp",
+    "search90\\deep\\feb13-k5000-cost-radius-fixedN\\local.cpp",
+    "-o",
+    "search90\\deep\\feb13-k5000-cost-radius-fixedN\\sim.exe"
+  ],
+  "base": "0ded926149d89d70cff4ad7d377541dd080177cdcdc105a04d12364cb4fc1c1f",
+  "sim": "b0d8fd19a7842b5f2a15cb75d80bc9fee86af0a4462eddad9139738d2dbba263",
+  "local": "916dfb67a0501936abfceaaacadd676c832dd1e578f86f6b24d9e823741cfe90"
+}

@@ -1,0 +1,31 @@
+{
+  "verified_points": 20.23170731707317,
+  "unverified_points": 28.0,
+  "upper_if_all_unknown_match": 48.23170731707317,
+  "passed": false,
+  "gates": {
+    "ut_one_numeric_ge90": false,
+    "ut_two_numeric_ge90": false,
+    "ut_guide_numeric_ge90": false,
+    "all_7_time_signs": false,
+    "two_way_benefit": true,
+    "guidance_benefit": true,
+    "circle_all_7": false
+  },
+  "circle": {
+    "ca": 78,
+    "std": 74,
+    "std20": 74,
+    "std05": 75,
+    "std01s": 78,
+    "streams20": 78,
+    "streams05": 76,
+    "streams01s": 76,
+    "complete": 78
+  },
+  "numbers": {
+    "ut_one": 9,
+    "ut_two": 17,
+    "ut_guide": 11
+  }
+}

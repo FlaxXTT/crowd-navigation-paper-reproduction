@@ -1,0 +1,16 @@
+--- frozen_abs/local.cpp
++++ ignore_zero/local.cpp
+@@ -410,11 +410,11 @@
+     obstacles.clear();discs.clear();
+     bool touching=false;
+     for(const Edge& e:n.edges){
+-        obstacles.emplace_back(a.p,e);touching|=obstacles.back().touching;
++        obstacles.emplace_back(a.p,e);if(obstacles.back().touching)obstacles.pop_back();
+     }
+     for(int j:n.agents){
+         Vec d=agents[j].p-a.p;
+-        double gap=norm2(d)-diameter*diameter;touching|=gap<=eps;
++        double gap=norm2(d)-diameter*diameter;if(gap<=eps)continue;
+         discs.push_back({d,agents[j].v,gap});
+     }
+     const bool old_heading=norm2(a.v)>eps*eps;

@@ -1,0 +1,12 @@
+--- frozen_abs/local.cpp
++++ people_only/local.cpp
+@@ -409,9 +409,6 @@
+     thread_local std::vector<DiscNeighbor> discs;
+     obstacles.clear();discs.clear();
+     bool touching=false;
+-    for(const Edge& e:n.edges){
+-        obstacles.emplace_back(a.p,e);touching|=obstacles.back().touching;
+-    }
+     for(int j:n.agents){
+         Vec d=agents[j].p-a.p;
+         double gap=norm2(d)-diameter*diameter;touching|=gap<=eps;

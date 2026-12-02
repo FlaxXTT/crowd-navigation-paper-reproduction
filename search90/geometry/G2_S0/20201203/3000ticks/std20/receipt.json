@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "executable": "83d1a06e889c89a89e3603838bb68e443cb14fc73469878164040d693d813e74",
+    "scene_sha256": "fb3883aebd42888e37e0d53d628542e1da926f6d481b57d5ccb47a20aa553489",
+    "variant": "std20",
+    "ticks": 3000
+  },
+  "outputs": {
+    "frames.csv": "3610254ebafa33e7f7d3998bf86ef3c8d6437d85ba00671f0ab403ce35ecc94c",
+    "events.csv": "ff16f0e7ac6c208b566b36e4cd11ff30136a3d18527d42f2998c576ceca13e89",
+    "trace.csv": "87141b4b6c118d4886a127daf5e0df4b19a9806e175dc125c0117cd52483fc89",
+    "individuals.csv": "a7a0500aad3c94af2963be6a386dc24d3f6e9cf2ed9219d3894b68a9f2bfec0d",
+    "timing.csv": "f7c2afaf738d740039f9ddc0e5f98485347f9ccb3bac237543be4ff0f2c4d8b2"
+  }
+}

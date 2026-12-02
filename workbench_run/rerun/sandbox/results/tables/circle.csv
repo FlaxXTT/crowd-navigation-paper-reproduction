@@ -1,0 +1,5 @@
+scene,variant,admitted,arrived,censored,arrival_fraction,first_arrival,last_arrival,observation_end,seconds_after_last_arrival,requested_t,frame_t,frame_minus_requested,frame_n,frame_cumulative_arrived,trace_t,trace_minus_requested,dots,arrived_dots,status
+circle,ca,80,78,2,0.975,28.4,72.2,180.0,107.8,72.2,72.2,0.0,2,78,72.2,0.0,4,2,observed
+circle,std,80,74,6,0.925,32.0,89.4,180.0,90.6,89.4,89.4,0.0,6,74,89.4,0.0,7,1,observed
+circle,std05,80,75,5,0.9375,29.4,100.6,180.0,79.4,100.6,100.6,0.0,5,75,100.6,0.0,6,1,observed
+circle_guide,std,80,80,0,1.0,25.2,73.6,73.6,0.0,73.6,73.6,0.0,0,80,73.6,0.0,2,2,observed

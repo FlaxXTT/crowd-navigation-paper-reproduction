@@ -1,0 +1,92 @@
+{
+  "paper_sha": "cc73f4a37cea0f1b81bfccc94a6629df0324503f6997345b225c56c1d82d9c39",
+  "video_sha": "f169d4c38809261982b99a1d324e0f1bcd71b03dcba9301d675fd98688814b29",
+  "figure6": {
+    "bounds_px": [
+      1384.5,
+      399.5,
+      2047.0,
+      2.5
+    ],
+    "centers_px": [
+      [
+        1502.0,
+        122.75
+      ],
+      [
+        1559.5,
+        277.0
+      ],
+      [
+        1625.0,
+        274.5
+      ],
+      [
+        1950.0,
+        247.5
+      ]
+    ],
+    "normalized_bottom_left": [
+      [
+        0.17735849056603772,
+        0.697103274559194
+      ],
+      [
+        0.2641509433962264,
+        0.30856423173803527
+      ],
+      [
+        0.3630188679245283,
+        0.3148614609571788
+      ],
+      [
+        0.8535849056603774,
+        0.38287153652392947
+      ]
+    ],
+    "max_threshold_center_shift_px": 0.5,
+    "old_difference_in_25m_widths": [
+      0.0004268784791933737,
+      0.0008740759270970168,
+      0.0011601066919271511,
+      0.0012080523620224964
+    ]
+  },
+  "figure9": {
+    "panel": "d",
+    "native_px": [
+      2050,
+      554
+    ],
+    "cross_core_n": 4991,
+    "chroma_gt20": 0,
+    "max_chroma": 19,
+    "square_px": 49,
+    "square_m": 2
+  },
+  "movie": {
+    "initial_n": 80,
+    "initial_inner": 40,
+    "initial_outer": 40,
+    "middle_high_confidence_markers": 79,
+    "positive_all_possible_hue_matches": true,
+    "min_angle_deg": 55.437990610394166,
+    "max_angle_deg": 111.16469455830719,
+    "with_both_rings": 79,
+    "center_px": [
+      808.5235261729084,
+      302.3499323195001
+    ],
+    "rotation_sign": 1,
+    "temporal_envelope_deg": [
+      -10.106355572980874,
+      195.51883913215897
+    ],
+    "temporal_peak_step": 52.45115825364496,
+    "temporal_max_gap_s": 0.24,
+    "last_visible_median_by_ray_range": [
+      171.07712534903544,
+      184.48663017049014
+    ]
+  }
+}

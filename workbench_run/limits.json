@@ -1,0 +1,18 @@
+{
+  "protocol": "local-workbench-transfer-v1",
+  "scope": "Previously unblinded project; repeat the sealed implementation in a clean directory. This is not a new method-blind implementation.",
+  "source_commit": "0a662ebd37afb3817afee8f37c3f9f10e619e90d",
+  "input_sha256": "cc73f4a37cea0f1b81bfccc94a6629df0324503f6997345b225c56c1d82d9c39",
+  "archive_sha256": "86fdc7fcfe4ffd983bf566722f54f0d0d9b58fde8d609461caaf52fecd14d11e",
+  "execution": {"configurations":37,"motion_csv_per_configuration":4,"max_retry_per_failed_run":1,"parameter_changes":0},
+  "technical_gate": "Validate input and archive identity, expected configurations and exact byte identity of the four deterministic motion files. Exclude timing from identity.",
+  "scientific_gate": [
+    {"id":"T1_TIME","source":"Table 1, PDF p9","metric":"mean per eligible agent (end-added), enhanced minus its baseline","variants":["std20","std05","std01s","streams20","streams05","streams01s","complete"],"controls":["std","std","std","streams","streams","streams","std"],"scene":"ut_one","operator":"<","bound":0,"unit":"s","interpretation":"local sign-only limit derived from each published contrast, no numerical tolerance invented"},
+    {"id":"T2_N","source":"Table 2, PDF p9","metric":"number eligible, std20 minus std","scene":"ut_two","operator":">","bound":0,"unit":"people"},
+    {"id":"T3_GUIDE","source":"Tables 2-3, PDF p9 and p11","metric":"number eligible, guided two-way std minus unguided two-way std","operator":">","bound":0,"unit":"people"}
+  ],
+  "eligibility": "arrived==1 and added>50 and end<300",
+  "unscored": "Circle time limit and deadlock threshold lack an author-side matching definition. Performance lacks same thread and step definitions.",
+  "audit_limits":{"review_rounds_max":3,"initial_independent_views_max":2,"adjudicators_max":1,"repair_reviews_max":1,"same_finding_key":"claim_id + evidence file + requested correction","stop_on_unresolved_hard_failure":true},
+  "local_adaptation": "Stop scientific acceptance on failed limits without tuning or repeating identical inputs. Separately audit the reproducibility, evidence and HTML disclosure with fresh contexts. Publication of a failure report cannot grant scientific acceptance."
+}

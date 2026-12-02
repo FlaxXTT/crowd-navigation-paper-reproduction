@@ -1,0 +1,7 @@
+scene,variant,main_id,added,end,arrived,dist,observed_time,avg_speed,slow,path_changes,trace_samples,status,arm
+demo,ca,0,0.0,180.0,0,101.5370701,180.0,0.5640948338888888,16.7,0,1801,censored,frozen
+demo,std,0,0.0,180.0,0,33.31945409,180.0,0.1851080782777777,126.5,0,1801,censored,frozen
+demo,std20,0,0.0,90.4,1,54.27983274,90.4,0.6004406276548673,0.8,4,905,arrived,frozen
+demo,ca,0,0.0,180.0,0,101.5370701,180.0,0.5640948338888888,16.7,0,1801,censored,heading
+demo,std,0,0.0,180.0,0,33.36087093,180.0,0.1853381718333333,126.4,0,1801,censored,heading
+demo,std20,0,0.0,90.4,1,54.28978869,90.4,0.6005507598451327,0.8,4,905,arrived,heading

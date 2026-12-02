@@ -1,0 +1,7 @@
+mode,seed,complete,faster,more,standard_flux_delta,enhanced_flux_delta,passed
+people,20201203,True,True,True,-5,1,True
+people,71001,True,True,True,43,8,False
+walls,20201203,True,True,True,92,16,False
+walls,71001,True,True,True,106,13,False
+neither,20201203,True,True,True,106,17,False
+neither,71001,True,True,True,114,18,False

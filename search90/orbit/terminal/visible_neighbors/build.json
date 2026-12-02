@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "parent": "ebe1023afb5d94a71839ba72e4ad8345c80ce4eb11e561bbb30a78f18231246a",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-Isearch90\\friction_range\\build\\k60000",
+      "-ffp-contract=off",
+      "-I.",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Isearch90\\historical_kernel",
+      "search90\\density_speed\\build\\visible_nominal\\sim.cpp",
+      "search90\\deep\\doors_friction\\planning.cpp",
+      "search90\\orbit\\terminal\\visible_neighbors\\local.cpp",
+      "-o",
+      "search90\\orbit\\terminal\\visible_neighbors\\sim.exe"
+    ],
+    "test": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-I.",
+      "-Isearch90\\orbit\\terminal\\visible_neighbors",
+      "search90\\orbit\\goal_fixture.cpp",
+      "-o",
+      "search90\\orbit\\terminal\\visible_neighbors\\fixture.exe"
+    ],
+    "source": [
+      "c5a19c123eac77679fdfcb809e8fe331983263d9dbb9f6ee4e47c07aaad3760d",
+      "fb36360aa1fb8e81b3503e8f1de45c97006943093705ceaa8a31e21d8b5d8f31",
+      "0d4fc20c84d92e3b51644294772fc12fa29f5d94919543de10c3aa7dcc19dd53",
+      "d6e5ded47583774ff96e7862a318b7773b6c98059f5b1ee1399cc9498b73a59d",
+      "22fc17a3088219c3a75cd597098aef335bbc6f77e391735b355d4242a62d9642"
+    ]
+  },
+  "binary": "10c5a9e55e5a8629d7f413bb1b37b26455d915f29bd50f415ce9382eeebc1bf1",
+  "fixture": "212c689a32959c1c2f7a7f56e3559d4b8859162299e5be2995beb4365bf6b6af"
+}

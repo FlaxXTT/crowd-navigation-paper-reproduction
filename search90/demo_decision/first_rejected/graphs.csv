@@ -1,0 +1,5 @@
+side,graph,start_cell,goal_cell,start_node,goal_node,reachable,total,goal_reached,start_link_cuts,goal_link_cuts,returned_vertices
+-1,0,36,203,83,324,43,325,0,,,0
+-1,1,36,203,36,203,54,204,0,,,0
+1,0,36,203,83,324,43,325,0,,,27
+1,1,36,203,36,203,195,204,1,,,27

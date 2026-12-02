@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "source": "5ceeffe0525417e604240fa92a6fb4965ab235dd1ffdf896434d2139908370d6",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-Iexperiment",
+      "-Iexperiment/vendor",
+      "-Iroute_audit\\open_local\\build\\upstream\\include\\tools",
+      "experiment/sim.cpp",
+      "experiment/planning.cpp",
+      "search90\\sampler\\build\\enum\\local.cpp",
+      "-o",
+      "search90\\sampler\\build\\enum\\sim.exe"
+    ],
+    "header": "8bb32c222f19614a7f6e93284ab1b2d0934649b4d5cac210b217bd0159ffb57c",
+    "snapshot": {
+      "sim.cpp": "329ce134467e500255a04294f7875c49df993a84f2d5c2556b8063296dba87fc",
+      "planning.cpp": "f0f04d63f81bc97d337ce4e08bdb8be9a7629cb934e12398d5a938dfd9f179e2",
+      "model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7"
+    }
+  },
+  "binary": "64054b9e2e38ebdfe98c16b832f4761f13b40fcd1b1346ce8d673018ff56dc6d"
+}

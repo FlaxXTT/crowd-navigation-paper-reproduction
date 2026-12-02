@@ -1,0 +1,29 @@
+{
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\demo_decision",
+    "-Isearch90\\friction_range\\build\\k60000",
+    "-Isearch90/historical_kernel/build",
+    "search90\\demo_decision\\build\\sim.cpp",
+    "search90\\demo_decision\\build\\local.cpp",
+    "search90\\demo_decision\\build\\planning.cpp",
+    "-o",
+    "search90\\demo_decision\\build\\sim.exe"
+  ],
+  "sha": {
+    "search90\\demo_decision\\build\\sim.exe": "a6ede2a98088544c829d9d25aade84a07f5ea9928e4ca7df2dfdee77e9918729",
+    "search90\\demo_decision\\build\\sim.cpp": "39edd1da63f8e14c97ff5e58aa94c82ba23ef6a950cd96dabdd408768ab9ce8e",
+    "search90\\demo_decision\\build\\local.cpp": "23c1bbd40d6c280cfad3ae3431e952300bd5b4a268c2fd554de81ec7a570bbcf",
+    "search90\\demo_decision\\build\\planning.cpp": "66cbce247da828d522057f4b4e2117f1c13f8dbf0a4fa2133b34e0cb96e61cfc",
+    "search90\\demo_decision\\audit.hpp": "1456f9b80d825617f6911c92aec2f4bd9c1e540f6eae206a24d8478664bae147",
+    "search90\\deep\\feb13-k5000-cost-radius\\local.cpp": "04b8ba538e7243ce47ae7d0326e2e8bae9de0dc216b5608bdc433057a533e6ce",
+    "experiment\\planning.cpp": "f0f04d63f81bc97d337ce4e08bdb8be9a7629cb934e12398d5a938dfd9f179e2",
+    "search90\\friction_range\\build\\k60000\\sim.cpp": "4317b493fcdb11d74c5283eaa1ac7c48b64841736b36a4c8e17e6ce46ec60aec"
+  }
+}

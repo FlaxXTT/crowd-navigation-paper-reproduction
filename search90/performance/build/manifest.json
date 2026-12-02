@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-fopenmp",
+      "-Iexperiment/vendor",
+      "-Isearch90/historical_kernel",
+      "search90/performance/build/sim.cpp",
+      "search90/performance/build/planning.cpp",
+      "search90/performance/build/local.cpp",
+      "-o",
+      "search90/performance/build/sim.exe"
+    ],
+    "sources": {
+      "local.cpp": "2155e65b3905a3e0002039795110616cb9915b1cdc64c24ef2be48eb25a77011",
+      "model.hpp": "c7cf2de7678dddd09fdba71b1a9541d4821333f3dd81d443ffa488a22bede4f3",
+      "planning.cpp": "a972eaed5025080884823df0f52c8ee0f3239b496566bbb3cae797bb94d7d03f",
+      "sim.cpp": "99decb2ab2b7811634faaefe4c40c7e01fefae6e2c550b33ee7d50665f4e6993"
+    }
+  },
+  "binary": "8c4b78cfd08dc229098c6c4c4fb7f3584d59c4a1665ae5abec708f2048a8ae18"
+}

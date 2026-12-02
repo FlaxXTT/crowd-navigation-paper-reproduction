@@ -1,0 +1,13 @@
+mode,seed,guide_speed_reduction,single,two,guide,passed
+full_nominal,20201203,0.0,True,True,True,False
+full_nominal,71001,0.0,True,True,True,False
+full_adjusted,20201203,-0.007774808630698349,True,True,True,False
+full_adjusted,71001,-0.003077295301360694,True,True,True,False
+visible_nominal,20201203,0.08779566133168903,True,True,True,True
+visible_nominal,71001,0.08606668250965699,True,True,True,True
+visible_adjusted,20201203,0.03290288074984904,True,True,True,True
+visible_adjusted,71001,0.03266002005787705,True,True,True,True
+near_nominal,20201203,0.03711595042418914,True,True,True,True
+near_nominal,71001,0.012453592246195466,True,True,True,False
+near_adjusted,20201203,0.010028579161343476,True,True,True,False
+near_adjusted,71001,0.00018569022392567192,True,True,True,False

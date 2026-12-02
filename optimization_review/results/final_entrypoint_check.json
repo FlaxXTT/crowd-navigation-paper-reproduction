@@ -1,0 +1,6 @@
+{
+  "events.csv": true,
+  "frames.csv": true,
+  "individuals.csv": true,
+  "trace.csv": true
+}

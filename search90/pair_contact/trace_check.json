@@ -1,0 +1,27 @@
+{
+  "events.csv": {
+    "control": "c95b7ab83955b7f66ee5b16c1c7e52004e25ff6a84c5ac628bf0eeb9916907c0",
+    "corrected": "c95b7ab83955b7f66ee5b16c1c7e52004e25ff6a84c5ac628bf0eeb9916907c0",
+    "identical": true
+  },
+  "trace.csv": {
+    "control": "9235777e28d061f61be4e748174eaf9f4ae688a7bc34ba104fde9cd83e96da15",
+    "corrected": "9235777e28d061f61be4e748174eaf9f4ae688a7bc34ba104fde9cd83e96da15",
+    "identical": true
+  },
+  "frames.csv": {
+    "control": "b32d82940f2b108dd9c8931056f05454e3ee04014e1b9f2259a8818a493cb95c",
+    "corrected": "b32d82940f2b108dd9c8931056f05454e3ee04014e1b9f2259a8818a493cb95c",
+    "identical": true
+  },
+  "individuals.csv": {
+    "control": "a7e89dab18e3bd5ca7b9e6c22c5a692238737f3d4cd0f66ea9d0377d10bc7556",
+    "corrected": "a7e89dab18e3bd5ca7b9e6c22c5a692238737f3d4cd0f66ea9d0377d10bc7556",
+    "identical": true
+  },
+  "damping.csv": {
+    "control": "f08372e11f2cc132580a0ccf86c7b97febbecd515bc89e29db7d7a0319222ffb",
+    "corrected": "f08372e11f2cc132580a0ccf86c7b97febbecd515bc89e29db7d7a0319222ffb",
+    "identical": true
+  }
+}

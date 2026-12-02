@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "search90/friction_range/build/k60000/sim.cpp": "4317b493fcdb11d74c5283eaa1ac7c48b64841736b36a4c8e17e6ce46ec60aec",
+    "search90/friction_range/build/k60000/tangent.hpp": "a25cde74a0dbb09e419e96b861d7ec73620eb349aad97558b3ac75bd56c8537b",
+    "search90/deep/feb13-k5000-cost-radius-fixedN/local.cpp": "916dfb67a0501936abfceaaacadd676c832dd1e578f86f6b24d9e823741cfe90",
+    "experiment/planning.cpp": "f0f04d63f81bc97d337ce4e08bdb8be9a7629cb934e12398d5a938dfd9f179e2",
+    "experiment/model.hpp": "59d9a06733eafae71f3dea59e92f0ef8309b3b9557d840a7e343729163d91be7"
+  },
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\historical_kernel",
+    "search90\\friction_range\\build\\k60000\\sim.cpp",
+    "experiment/planning.cpp",
+    "search90\\deep\\feb13-k5000-cost-radius-fixedN\\local.cpp",
+    "-o",
+    "search90\\deep\\k60000_feb13-k5000-cost-radius-fixedN\\sim.exe"
+  ],
+  "binary": "7404ee3a1921811e82334f4e1f75c75bb6205e04a89e65876f4984b00e82fdaf"
+}

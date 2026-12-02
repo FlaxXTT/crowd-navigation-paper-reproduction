@@ -1,0 +1,10 @@
+movie_s,mode,panel_status,max_rgb_threshold,central_120px_square_markers
+240.0,ca,paused,105,26
+240.0,std,paused,105,56
+240.0,std05,still playing,105,1
+240.0,ca,paused,115,26
+240.0,std,paused,115,56
+240.0,std05,still playing,115,1
+240.0,ca,paused,125,26
+240.0,std,paused,125,56
+240.0,std05,still playing,125,1

@@ -1,0 +1,33 @@
+{
+  "heldout": {
+    "signed_matches": 0,
+    "absolute_matches": 0,
+    "comparisons": 21,
+    "closer": 21,
+    "signed_time_mae_s": 20.515480791685963,
+    "absolute_time_mae_s": 14.295402679363852
+  },
+  "completed_runs": 72,
+  "frozen_motion_replays": 36,
+  "frozen_table_rows_matched": 9,
+  "summary_rows": {
+    "configurations.csv": 72,
+    "comparisons.csv": 56,
+    "scores.csv": 8,
+    "formula_shifts.csv": 36,
+    "paired_effects.csv": 28
+  },
+  "sha256": {
+    "configurations.csv": "77d554e0ea147e04b1f1df7c823fcc404571ee585b41fef9b797ec660dcebc73",
+    "comparisons.csv": "7fa2824e311b7a4a84d6b4b8da9de2b51a552179303981daff94ac73f90123ae",
+    "scores.csv": "f37bf0374e334875432eb52eb1bd7d8000a78a3946c85dc45d73938eb571a187",
+    "formula_shifts.csv": "f7fea183d11299fc45639b37816f540e9611518aa7ee3f951a64c0bc344eb42f",
+    "paired_effects.csv": "a160f3ba0bca73d295938f589f70863796f1cdae7e2b5cef1980d0b941632f5f",
+    "run.py": "fb3a7962405263e70edb63706c147a174ea10723db293f519355cfeb2ff0f9aa",
+    "analyze.py": "8ab8d480581745efdb19e4f51d9b830e5d3894dd9259c41ca7d72a06d6202c7f",
+    "protocol.md": "9cdaf992761ffcb76dac2db60cdd08dacd7f02a32c37d037ae4a68a9cbc765ed",
+    "provenance.json": "f2fb03c837f9b8b3a5e01c4e75a626b8f8fb9fefdebbf47aae4e1bdd5201ca0a",
+    "execution_failures.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "frozen_replays.csv": "f436fe6be783ffed813f5a6038771c5009efd740c2cffe3e6ea657439044263f"
+  }
+}

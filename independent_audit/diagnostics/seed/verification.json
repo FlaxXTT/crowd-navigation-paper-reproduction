@@ -1,0 +1,22 @@
+{
+  "original_standard_replay_sha256": {
+    "events.csv": "a2cc4748e06678004d06abb161684757998535d1b1d6982d53e335e43e71c631",
+    "frames.csv": "f7d6018609e0b24ae6e012b4a66597885d9b5fb20eceda0da6421b9c0063daaf",
+    "individuals.csv": "e0ed84e4326483444fa50a5c8871f097b1db667d55af75e1afc5e0c9e57ce530",
+    "trace.csv": "325c836ccc08aff326d8108eab0207fd0f674c23fd797e68f863b6d9a8d944d7"
+  },
+  "original_table_rows_verified": 9,
+  "n_new_runs": 45,
+  "n_new_contrasts": 35,
+  "sha256": {
+    "protocol.md": "60992813dc053f8864354a88de3c3cdbf9d4ae598f3ca3384bf06fae50a69cb7",
+    "run_seeds.py": "1a8345524caf42f452eb8ed6447e6815e007d9e12a5adc3bbe34442029f617d9",
+    "analyze.py": "7fbcafb1ad415cbdee18714f40c2fdb1a97060590725e71cd56a687245d39788",
+    "provenance.json": "b40a8eeee6db41ea5c389ba32d86d203a074f6c0f97b16371f91c0a9bd17f5ce",
+    "original_configurations.csv": "2d85384ad5f8ed78aa0af1b589d2fb08d37af86ad92385cc7e53052142bd015c",
+    "original_differences.csv": "31f1a1267b57fab58385619cc2975d859a877c7e22927a3b9f73b28153f8d67b",
+    "new_configurations.csv": "eb73aab1dd3ae51684bca44af8a23d2941e07e91fd6cfa8abb0bb561190a38fe",
+    "new_differences.csv": "103b1c159f46f959da1f0ddc44928ee73621416fe87e7ab57382ab5c2df16304",
+    "five_seed_summary.csv": "b645a9d302e66dbea5ea54343ea4263b0786c82f3a9b871ec31abf2269699e08"
+  }
+}

@@ -1,0 +1,4 @@
+scene,variant,main_id,added,end,arrived,dist,observed_time,avg_speed,slow,path_changes,trace_samples,status
+demo,ca,0,0.0,180.0,0,101.5370701,180.0,0.5640948338888888,16.7,0,1801,censored
+demo,std,0,0.0,180.0,0,33.31945409,180.0,0.18510807827777778,126.5,0,1801,censored
+demo,std20,0,0.0,90.4,1,54.27983274,90.4,0.6004406276548673,0.8,4,905,arrived

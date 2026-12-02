@@ -1,0 +1,10 @@
+{
+  "case": "ut_one__std",
+  "seed": 20201203,
+  "byte_identical": {
+    "frames.csv": true,
+    "individuals.csv": true,
+    "events.csv": true,
+    "trace.csv": true
+  }
+}

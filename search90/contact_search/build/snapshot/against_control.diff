@@ -1,0 +1,11 @@
+--- control/local.cpp
++++ snapshot/local.cpp
+@@ -448,7 +448,7 @@
+                 // candidate loses it cannot be rescued by another neighbor.
+                 if(lower+sight-distance>=best-eps)continue;
+                 for(const DiscNeighbor& b:discs){
+-                    Vec rel=velocity-b.velocity;
++                    Vec rel=velocity;
+                     distance=std::min(distance,speed*disk_time(b.relative,b.gap,rel,norm2(rel)));
+                     if(lower+sight-distance>=best-eps)break;
+                 }

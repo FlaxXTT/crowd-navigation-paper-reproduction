@@ -1,0 +1,5 @@
+mode,seed,complete,tail_delta,enhanced_N_delta,faster,passed
+dry05_refined,20201203,True,42,28,True,False
+dry05_refined,71001,True,32,50,True,False
+dry1_refined,20201203,True,2,0,True,False
+dry1_refined,71001,True,28,35,True,False

@@ -1,0 +1,29 @@
+{
+  "k": 2000,
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90/nonpenetration",
+    "-DENABLE_HARD=0",
+    "search90\\packing\\build\\2000\\local.cpp",
+    "search90\\packing\\build\\sim.o",
+    "search90\\contact_search\\build\\planning.o",
+    "-o",
+    "search90\\packing\\build\\2000\\sim.exe"
+  ],
+  "sha": {
+    "search90\\packing\\build\\2000\\sim.exe": "ddfcdfe8b7dc761bf9dc8aeff1bdba8874ab84e52e2a2cfe65e6c067952aedf4",
+    "search90\\packing\\build\\sim.o": "8bb533022f896335dd8069de05810a50b0601c66b6c7bac10de3f33ff6978ea8",
+    "search90\\contact_search\\build\\planning.o": "da837520f6e12933deb50b3c58d0c93df574b301422ca461271c3af02e8e1939",
+    "search90\\packing\\build\\2000\\local.cpp": "fb609b208eb7fceeafd27aa3eee2434eefd7bb5bfd4adc3d04435d72dc2cd785",
+    "search90\\nonpenetration\\build\\sim.cpp": "ebac87a36bfb84cae95055a733f16a5dddda9dabe9d64eac4114a08848b2c648",
+    "search90\\contact_search\\build\\feb13\\local.cpp": "1b860c9c31ba2dd4a50394bda694773f05bce2557591b58d09e0aad776e39afe",
+    "search90\\contact_search\\history\\feb13_vector2D.h": "0bad75c7a33f1a7767a730c9e16fbbb4d9286c76bc20b8ab599ac2e7f0bd5c80",
+    "search90\\nonpenetration\\project.hpp": "2a30ae13e3c29319cb332a8367bbdcb53ea9f1b0ae026a61799df6e0edb24815"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-Isearch90\\friction_range\\build\\k60000",
+    "-Isearch90\\historical_kernel",
+    "search90\\deep\\k60000_historical_kernel_joint\\sim.cpp",
+    "search90\\deep\\k60000_historical_kernel_joint\\planning.cpp",
+    "search90\\historical_kernel\\build\\local.cpp",
+    "-o",
+    "search90\\deep\\k60000_historical_kernel_joint\\sim.exe"
+  ],
+  "sim": "4317b493fcdb11d74c5283eaa1ac7c48b64841736b36a4c8e17e6ce46ec60aec",
+  "planner": "1c7162157d1668e91f1b30b423e87f78418f4563e2655d8250c0b95f9d135083",
+  "local": "71093b574968fe881451e85e8f4c7404ff54eb5b41c5c49da5c831aeed8aa8ae",
+  "exe": "77277c82d48cd13aa5310473a9cd3b98d12af912c22182431a130a16f9fd2a62"
+}

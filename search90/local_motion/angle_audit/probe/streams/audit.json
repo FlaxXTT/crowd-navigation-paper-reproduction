@@ -1,0 +1,24 @@
+{
+  "arm": "streams",
+  "mode": "probe",
+  "command": [
+    "search90\\local_motion\\angle_audit\\probe.exe",
+    "experiment\\scenes\\ut_one.scene",
+    "streams",
+    "search90\\local_motion\\angle_audit\\probe\\streams",
+    "3000"
+  ],
+  "binary_sha256": "8ed4b05c3159faa2945f5d0e9fbc14e3ba479b76048085defe9d551746031426",
+  "frames": 577921,
+  "central_half_invalid": 143451,
+  "central_full_invalid": 143451,
+  "both_invalid": 143451,
+  "full_pref_invalid": 143375,
+  "full_old_invalid": 135,
+  "all_candidates": 17337630,
+  "invalid_candidates": 287348,
+  "author_angle_mismatches": 0,
+  "both_invalid_with_contact": 7812,
+  "eligible": 532,
+  "time": 74.39718045112782
+}

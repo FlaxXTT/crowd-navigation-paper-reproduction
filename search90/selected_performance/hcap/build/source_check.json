@@ -1,0 +1,30 @@
+{
+  "candidate": "hcap",
+  "parent_binary": "7a290dc497a2fda49943c567ed79183ac8324ca1acb934c9c2fe2d40877343f3",
+  "command": [
+    "g++",
+    "-Isearch90\\selected_performance\\hcap\\build",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I.",
+    "-Iexperiment",
+    "-Iexperiment/vendor",
+    "-Isearch90\\friction_range\\build\\cap1_refine",
+    "-Isearch90\\historical_kernel",
+    "-fopenmp",
+    "search90\\selected_performance\\hcap\\build\\sim.cpp",
+    "search90\\selected_performance\\hcap\\build\\planning.cpp",
+    "search90\\selected_performance\\hcap\\build\\local.cpp",
+    "-o",
+    "search90\\selected_performance\\hcap\\build\\sim.exe"
+  ],
+  "sources": {
+    "local.cpp": "2155e65b3905a3e0002039795110616cb9915b1cdc64c24ef2be48eb25a77011",
+    "model.hpp": "c7cf2de7678dddd09fdba71b1a9541d4821333f3dd81d443ffa488a22bede4f3",
+    "planning.cpp": "6a0821c7c7acdfe6fb723d4fbda8b55b5a3262994176d3d4c3d8ef87bcc3b0bf",
+    "sim.cpp": "c9bddde4dada7876df80b395f0d55f6b27a2b55adfcd14cb1b00399dab1870a2"
+  }
+}

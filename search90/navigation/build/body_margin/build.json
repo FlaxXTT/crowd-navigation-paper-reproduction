@@ -1,0 +1,18 @@
+{
+  "planner": "1975655027a4d6cfdf7d025cdd45fab244ae54fd303d582be5ddc8512c5d16ad",
+  "local": "82b6f22dae1f1c3deb667c9d4fb6bbdfd4ff395d3a3fc8bb8f2058e7c80b8a01",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Iexperiment/vendor",
+    "experiment/sim.cpp",
+    "C:\\Users\\Lenovo\\Desktop\\\u8bba\u6587\u590d\u73b0\\search90\\navigation\\build\\body_margin\\planning.cpp",
+    "independent_audit/diagnostics/speed_cost/build/local.cpp",
+    "-o",
+    "C:\\Users\\Lenovo\\Desktop\\\u8bba\u6587\u590d\u73b0\\search90\\navigation\\build\\body_margin\\sim.exe"
+  ],
+  "compiler": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+  "binary": "fdc96e1b8cab0731e862b4cfa3d9b4f364f9aaaddab3b9d0449da82b9cc05965"
+}

@@ -1,0 +1,49 @@
+{
+  "candidate": "doors_friction/video3/aligned",
+  "protocol": "search90/protocol.md",
+  "scope": "Independent method adjudication; existing fixtures and source inspection only; no experiment reruns or held-out seed access. Separate from routing_verdict.md.",
+  "verified_points": 6,
+  "max_points": 10,
+  "checks": [
+    {
+      "id": "strategy_consistency",
+      "status": "pass",
+      "satisfies_initial_agreement": true,
+      "points": 2,
+      "evidence": ["experiment/model.hpp: consistent rejects exactly opposite nonzero signs; missing entries act as X. Direct finite L/R/X truth table inspection supports compatibility.", "search90/friction_range/build/k60000/sim.cpp calls consistent at A and C layers; candidate manifest links this simulator and the shared model header.", "experiment/tests/local_checks.cpp contains compatible-target and incompatible/empty Strict fixtures."],
+      "limitations": "Pass is for the registered compatibility rule, not whole-author-algorithm equivalence or collision-cost equivalence."
+    },
+    {
+      "id": "path_to_strategy",
+      "status": "pass",
+      "satisfies_initial_agreement": true,
+      "points": 2,
+      "evidence": ["experiment/tests/planning_checks.cpp and experiment/planning.md document both travel directions with L/R obstacle constraints, physical sides and clearance; planning_face_checks.cpp covers intermediate-cut labels.", "Read-only comparison found Strategy strategy through the intervening graph helpers identical between experiment/planning.cpp and candidate planning.cpp.", "Candidate plan computes result.strategy from actual returned path_cuts; added door fallback checks per-segment constraints and preserves the cut sequence or uses checked spine.", "search90/behavior_checks/doors_friction.json records first accepted west-side Demo replan at 3.8 s; candidate manifest and discovery receipt identify the selected executable."],
+      "limitations": "Covers conversion and registered directional fixtures. Door graph is a reconstruction; no proof of ECM equivalence or completeness for all scenes."
+    },
+    {
+      "id": "velocity_to_strategy",
+      "status": "pass",
+      "satisfies_initial_agreement": true,
+      "points": 2,
+      "evidence": ["experiment/tests/local_checks.cpp strategies() includes dynamic strips, simultaneous and earlier/later crossings, static parallel/perpendicular and endpoint cases, per-object conflicting votes, zero velocity and zero window.", "Read-only comparison found the entire velocity_strategy definition identical in experiment/local.cpp and search90/historical_kernel/build/local.cpp.", "Candidate manifest local hash 71093b574968fe881451e85e8f4c7404ff54eb5b41c5c49da5c831aeed8aa8ae matches historical local build manifest; selected simulator calls it for F, A, C and constrained avoidance."],
+      "limitations": "Old signed-speed minimum assertions do not transfer to historical absolute-cost sampling. This pass only concerns unchanged strategy conversion; near-boundary choices remain sensitive."
+    },
+    {
+      "id": "hierarchical_constraints_and_fallback",
+      "status": "unknown",
+      "satisfies_initial_agreement": false,
+      "points": 0,
+      "evidence": ["Selected k60000 simulator visibly handles A rejection by reverting adjustment, and C rejection by constrained sampling, empty-sample stop and next-frame recomputation; cooldown and empty path also reject alternate().", "experiment/tests/local_checks.cpp covers strict compatible and empty sets for the earlier local module.", "Selected historical avoid uses native sampling and zero best-vector detection; old signed-cost exhaustive sampling expectations cannot certify this changed entry path."],
+      "limitations": "No archived same-candidate end-to-end fixture was established covering high-layer refusal, downgrade, empty sampling and recovery together. Source branches and ordinary successful replans alone do not satisfy all registered fallback checks; unknown is not proof of a broken branch."
+    },
+    {
+      "id": "motion_update",
+      "status": "unknown",
+      "satisfies_initial_agreement": false,
+      "points": 0,
+      "evidence": ["Candidate manifest explicitly links search90/friction_range/build/k60000/sim.cpp.", "That simulator step 12 first predicts relaxed/contact velocity, then invokes friction::collect and friction::solve, adds an 8 m/s guard, and applies a wall-crossing stop before advancing positions.", "experiment/local.md describes the earlier normal-contact-only proxy and does not establish provenance of the selected tangential solver/integration."],
+      "limitations": "Tangential contact and coupled implicit update have not been tied to the journal implementation or shown equivalent to its update. Stability/energy decrease would not establish fidelity. With a possible referenced-contact interpretation unresolved, this is unknown rather than a proven contradiction; no verified method points awarded."
+    }
+  ]
+}

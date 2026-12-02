@@ -1,0 +1,25 @@
+{
+  "spec": {
+    "files": {
+      "sim.cpp": "c6c5513d4c787f2a35e5cd027435e3c12f33c32ccb0a218863e844f19b9b56db",
+      "model.hpp": "45a0c512ee084b9d5209e746bc802597700b61b51e9db9028f22fa4d8056f226",
+      "planning.cpp": "af851da32313b60f6bacbe6f2ee590b2e740f1490346e3ac152e9f96d4170b85",
+      "local.cpp": "f7649970099f526eae7c1ee5b3efd0cddf4d6e461fd7a7cec2160a9649535a1f"
+    },
+    "compiler": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-IC:\\Users\\Lenovo\\Desktop\\\u8bba\u6587\u590d\u73b0\\experiment\\vendor",
+      "sim.cpp",
+      "planning.cpp",
+      "local.cpp",
+      "-o",
+      "sim.exe"
+    ],
+    "freeze": "86fdc7fcfe4ffd983bf566722f54f0d0d9b58fde8d609461caaf52fecd14d11e"
+  },
+  "binary": "4f0aefb08189d8f085ac9d27f15c9341c6e557d713979f1d91021ef53ae3b1d9"
+}

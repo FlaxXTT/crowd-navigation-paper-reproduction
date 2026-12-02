@@ -1,0 +1,11 @@
+mode,seed,baseline_flux_delta,dual_positive,single_faster,eligible
+limits,20201203,35,True,True,False
+limits,71001,36,True,True,False
+view,20201203,21,True,True,False
+view,71001,31,True,True,False
+both,20201203,13,True,True,False
+both,71001,75,True,True,False
+limits_exact,20201203,39,True,True,False
+limits_exact,71001,100,True,True,False
+both_exact,20201203,54,True,True,False
+both_exact,71001,71,True,True,False

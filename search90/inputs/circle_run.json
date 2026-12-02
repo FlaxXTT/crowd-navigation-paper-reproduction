@@ -1,0 +1,8 @@
+{
+  "discovery_label": 71001,
+  "seed_use": "Circle has deterministic geometry and no random input.",
+  "binary": "optimization_review\\ablation\\build\\combined\\sim.exe",
+  "binary_sha256": "87028c8dd3fd410cce7ce0d960c11851e836b61b42a96d35f6ff1c93de0d26d0",
+  "common_params": "dt=0.1s, pref=1.2m/s, stop=180s, antipodal goal, simultaneous release",
+  "selected_before_results": "aligned"
+}

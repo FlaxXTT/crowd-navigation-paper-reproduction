@@ -77,3 +77,5 @@
 | 上游堵塞、长耗时尾部和隐式接触 | [双向排查](search90/bottleneck/results.md) |
 
 仓库可浏览方法、报告和主要表格。完整 Release 含每轮原始运行、被筛掉的候选、原件、归档二进制及各文件的 SHA-256。恢复到空目录后，可用同一工作区布局运行源码和评分程序。[完整复现目录](ARCHIVE.md) · [复算、全部机制研究索引](search90/README.md) · [独立的 Workbench 工具仓库](https://github.com/FlaxXTT/paper-reproduction-workbench)
+
+此前通过插件制作的本论文图版也保存在仓库中。[Workbench 图版实例](Workbench插件交付/已有论文图版示例.html)

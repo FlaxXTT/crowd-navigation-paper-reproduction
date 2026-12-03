@@ -1,5 +1,7 @@
 # 人群导航的拓扑策略 · 独立复现
 
+[自动化论文复现 Workbench](https://github.com/FlaxXTT/paper-reproduction-workbench)
+
 复现 Wouter van Toll 和 Julien Pettré 的 *Synchronizing navigation algorithms for crowd simulation via topological strategies*。新增绕行策略后，单向、双向通行和环境引导的主要趋势得到支持；对向拥堵的严重程度、Demo 的改道序列和部分数值仍有差距。[原文 DOI 10.1016/j.cag.2020.04.003](https://doi.org/10.1016/j.cag.2020.04.003) · [独立复现报告 HTML](search90/阶段报告.html) · [各轮优化结果](#各轮优化结果) · [完整归档与恢复方法](ARCHIVE.md)
 
 | 论文观察 | 独立复现 |

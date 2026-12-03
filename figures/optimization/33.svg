@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="241" viewBox="0 0 1000 241" role="img" aria-labelledby="title desc">
+<title id="title">入场速度与积压的数值对照</title><desc id="desc">20201203：下游面积（%），21.48 到 21.15。71001：下游面积（%），27.39 到 23.19</desc>
+<rect width="1000" height="241" fill="#fff"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#1d292b">
+<text x="28" y="36" font-size="23" font-weight="700">入场速度与积压</text>
+<circle cx="33" cy="66" r="5" fill="#536775"/><text x="46" y="71" font-size="14">对照</text><circle cx="118" cy="66" r="5" fill="#be542d"/><text x="131" y="71" font-size="14">改动后</text><text x="972" y="71" text-anchor="end" font-size="14" fill="#536775">各行刻度独立，单位见行名</text>
+<rect x="18" y="79" width="964" height="56" rx="5" fill="#f5f7f7"/>
+<text x="29" y="111" font-size="14">20201203：下游面积（%）</text>
+<line x1="360" x2="810" y1="106" y2="106" stroke="#c9d3d5"/>
+<line x1="397.5" x2="397.5" y1="97" y2="115" stroke="#9ba9aa"/>
+<line x1="772.5" x2="766.7388268156424" y1="106" y2="106" stroke="#61727a" stroke-width="2"/>
+<circle cx="772.5" cy="106" r="5.5" fill="#536775"/><circle cx="766.7388268156424" cy="106" r="5.5" fill="#be542d"/>
+<text x="973" y="111" text-anchor="end" font-size="15">21.48 → 21.15</text>
+<rect x="18" y="139" width="964" height="56" rx="5" fill="#fff"/>
+<text x="29" y="171" font-size="14">71001：下游面积（%）</text>
+<line x1="360" x2="810" y1="166" y2="166" stroke="#c9d3d5"/>
+<line x1="397.5" x2="397.5" y1="157" y2="175" stroke="#9ba9aa"/>
+<line x1="772.5" x2="714.9972617743701" y1="166" y2="166" stroke="#61727a" stroke-width="2"/>
+<circle cx="772.5" cy="166" r="5.5" fill="#536775"/><circle cx="714.9972617743701" cy="166" r="5.5" fill="#be542d"/>
+<text x="973" y="171" text-anchor="end" font-size="15">27.39 → 23.19</text>
+<text x="28" y="227" font-size="12" fill="#536775">search90/bottleneck/launch_spatial_120.csv</text></g></svg>

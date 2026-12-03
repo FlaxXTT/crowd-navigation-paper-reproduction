@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="481" viewBox="0 0 1000 481" role="img" aria-labelledby="title desc">
+<title id="title">Streams 邻人选择的数值对照</title><desc id="desc">纳入静止邻人，20201203：慢行变化（秒），0 到 0.257。纳入静止邻人，71001：慢行变化（秒），0 到 -0.129。历史夹角，20201203：慢行变化（秒），0 到 0.241。历史夹角，71001：慢行变化（秒），0 到 -0.518。随速度取视锥，20201203：慢行变化（秒），0 到 0.456。随速度取视锥，71001：慢行变化（秒），0 到 -0.011</desc>
+<rect width="1000" height="481" fill="#fff"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#1d292b">
+<text x="28" y="36" font-size="23" font-weight="700">Streams 邻人选择</text>
+<circle cx="33" cy="66" r="5" fill="#536775"/><text x="46" y="71" font-size="14">对照</text><circle cx="118" cy="66" r="5" fill="#be542d"/><text x="131" y="71" font-size="14">改动后</text><text x="972" y="71" text-anchor="end" font-size="14" fill="#536775">各行刻度独立，单位见行名</text>
+<rect x="18" y="79" width="964" height="56" rx="5" fill="#f5f7f7"/>
+<text x="29" y="111" font-size="14">纳入静止邻人，20201203：慢行变化（秒）</text>
+<line x1="360" x2="810" y1="106" y2="106" stroke="#c9d3d5"/>
+<line x1="397.5" x2="397.5" y1="97" y2="115" stroke="#9ba9aa"/>
+<line x1="397.5" x2="772.5" y1="106" y2="106" stroke="#61727a" stroke-width="2"/>
+<circle cx="397.5" cy="106" r="5.5" fill="#536775"/><circle cx="772.5" cy="106" r="5.5" fill="#be542d"/>
+<text x="973" y="111" text-anchor="end" font-size="15">0 → 0.257</text>
+<rect x="18" y="139" width="964" height="56" rx="5" fill="#fff"/>
+<text x="29" y="171" font-size="14">纳入静止邻人，71001：慢行变化（秒）</text>
+<line x1="360" x2="810" y1="166" y2="166" stroke="#c9d3d5"/>
+<line x1="772.5" x2="772.5" y1="157" y2="175" stroke="#9ba9aa"/>
+<line x1="772.5" x2="397.5" y1="166" y2="166" stroke="#61727a" stroke-width="2"/>
+<circle cx="772.5" cy="166" r="5.5" fill="#536775"/><circle cx="397.5" cy="166" r="5.5" fill="#be542d"/>
+<text x="973" y="171" text-anchor="end" font-size="15">0 → -0.129</text>
+<rect x="18" y="199" width="964" height="56" rx="5" fill="#f5f7f7"/>
+<text x="29" y="231" font-size="14">历史夹角，20201203：慢行变化（秒）</text>
+<line x1="360" x2="810" y1="226" y2="226" stroke="#c9d3d5"/>
+<line x1="397.5" x2="397.5" y1="217" y2="235" stroke="#9ba9aa"/>
+<line x1="397.5" x2="772.5" y1="226" y2="226" stroke="#61727a" stroke-width="2"/>
+<circle cx="397.5" cy="226" r="5.5" fill="#536775"/><circle cx="772.5" cy="226" r="5.5" fill="#be542d"/>
+<text x="973" y="231" text-anchor="end" font-size="15">0 → 0.241</text>
+<rect x="18" y="259" width="964" height="56" rx="5" fill="#fff"/>
+<text x="29" y="291" font-size="14">历史夹角，71001：慢行变化（秒）</text>
+<line x1="360" x2="810" y1="286" y2="286" stroke="#c9d3d5"/>
+<line x1="772.5" x2="772.5" y1="277" y2="295" stroke="#9ba9aa"/>
+<line x1="772.5" x2="397.5" y1="286" y2="286" stroke="#61727a" stroke-width="2"/>
+<circle cx="772.5" cy="286" r="5.5" fill="#536775"/><circle cx="397.5" cy="286" r="5.5" fill="#be542d"/>
+<text x="973" y="291" text-anchor="end" font-size="15">0 → -0.518</text>
+<rect x="18" y="319" width="964" height="56" rx="5" fill="#f5f7f7"/>
+<text x="29" y="351" font-size="14">随速度取视锥，20201203：慢行变化（秒）</text>
+<line x1="360" x2="810" y1="346" y2="346" stroke="#c9d3d5"/>
+<line x1="397.5" x2="397.5" y1="337" y2="355" stroke="#9ba9aa"/>
+<line x1="397.5" x2="772.5" y1="346" y2="346" stroke="#61727a" stroke-width="2"/>
+<circle cx="397.5" cy="346" r="5.5" fill="#536775"/><circle cx="772.5" cy="346" r="5.5" fill="#be542d"/>
+<text x="973" y="351" text-anchor="end" font-size="15">0 → 0.456</text>
+<rect x="18" y="379" width="964" height="56" rx="5" fill="#fff"/>
+<text x="29" y="411" font-size="14">随速度取视锥，71001：慢行变化（秒）</text>
+<line x1="360" x2="810" y1="406" y2="406" stroke="#c9d3d5"/>
+<line x1="772.5" x2="772.5" y1="397" y2="415" stroke="#9ba9aa"/>
+<line x1="772.5" x2="397.5" y1="406" y2="406" stroke="#61727a" stroke-width="2"/>
+<circle cx="772.5" cy="406" r="5.5" fill="#536775"/><circle cx="397.5" cy="406" r="5.5" fill="#be542d"/>
+<text x="973" y="411" text-anchor="end" font-size="15">0 → -0.011</text>
+<text x="28" y="467" font-size="12" fill="#536775">search90/stream_perception/results.md</text></g></svg>

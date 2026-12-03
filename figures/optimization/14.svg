@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="301" viewBox="0 0 1000 301" role="img" aria-labelledby="title desc">
+<title id="title">法向刚度的数值对照</title><desc id="desc">三分位数平均绝对差（米），0.122 到 0.064。最近邻距离中位数（米），0.33 到 0.376。受控双向 Standard 合格人数，516 到 475</desc>
+<rect width="1000" height="301" fill="#fff"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#1d292b">
+<text x="28" y="36" font-size="23" font-weight="700">法向刚度</text>
+<circle cx="33" cy="66" r="5" fill="#536775"/><text x="46" y="71" font-size="14">对照</text><circle cx="118" cy="66" r="5" fill="#be542d"/><text x="131" y="71" font-size="14">改动后</text><text x="972" y="71" text-anchor="end" font-size="14" fill="#536775">各行刻度独立，单位见行名</text>
+<rect x="18" y="79" width="964" height="56" rx="5" fill="#f5f7f7"/>
+<text x="29" y="111" font-size="14">三分位数平均绝对差（米）</text>
+<line x1="360" x2="810" y1="106" y2="106" stroke="#c9d3d5"/>
+<line x1="397.5" x2="397.5" y1="97" y2="115" stroke="#9ba9aa"/>
+<line x1="772.5" x2="594.2213114754098" y1="106" y2="106" stroke="#61727a" stroke-width="2"/>
+<circle cx="772.5" cy="106" r="5.5" fill="#536775"/><circle cx="594.2213114754098" cy="106" r="5.5" fill="#be542d"/>
+<text x="973" y="111" text-anchor="end" font-size="15">0.122 → 0.064</text>
+<rect x="18" y="139" width="964" height="56" rx="5" fill="#fff"/>
+<text x="29" y="171" font-size="14">最近邻距离中位数（米）</text>
+<line x1="360" x2="810" y1="166" y2="166" stroke="#c9d3d5"/>
+<line x1="397.5" x2="397.5" y1="157" y2="175" stroke="#9ba9aa"/>
+<line x1="726.622340425532" x2="772.5" y1="166" y2="166" stroke="#61727a" stroke-width="2"/>
+<circle cx="726.622340425532" cy="166" r="5.5" fill="#536775"/><circle cx="772.5" cy="166" r="5.5" fill="#be542d"/>
+<text x="973" y="171" text-anchor="end" font-size="15">0.33 → 0.376</text>
+<rect x="18" y="199" width="964" height="56" rx="5" fill="#f5f7f7"/>
+<text x="29" y="231" font-size="14">受控双向 Standard 合格人数</text>
+<line x1="360" x2="810" y1="226" y2="226" stroke="#c9d3d5"/>
+<line x1="397.5" x2="397.5" y1="217" y2="235" stroke="#9ba9aa"/>
+<line x1="772.5" x2="742.703488372093" y1="226" y2="226" stroke="#61727a" stroke-width="2"/>
+<circle cx="772.5" cy="226" r="5.5" fill="#536775"/><circle cx="742.703488372093" cy="226" r="5.5" fill="#be542d"/>
+<text x="973" y="231" text-anchor="end" font-size="15">516 → 475</text>
+<text x="28" y="287" font-size="12" fill="#536775">search90/contact_search/report.md</text></g></svg>

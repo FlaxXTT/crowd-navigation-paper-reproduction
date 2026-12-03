@@ -14,7 +14,6 @@
     "search90",
     "tools",
     "workbench_run",
-    "paper.pdf",
     "README.md",
     "人群导航论文复现报告.html"
   ],
@@ -22,8 +21,8 @@
     {
       "name": "reproduction-01.zip",
       "files": 4620,
-      "size": 279880316,
-      "sha256": "5883a3e73e16c5da9b23cda9ee6a654c300e0a96674bf68b9df5bfcb36e26ecf"
+      "size": 278397193,
+      "sha256": "440f74421f3f1d5345ac3c7903e1bef65470ab7b91b2c713952966850cd85468"
     },
     {
       "name": "reproduction-02.zip",
@@ -57,9 +56,9 @@
     },
     {
       "name": "reproduction-07.zip",
-      "files": 3229,
-      "size": 220672571,
-      "sha256": "dcb0ea058abd1c383c2c7b6f7fd0a9b8175a600cd721edd933be664d3a1d1d90"
+      "files": 3228,
+      "size": 219185267,
+      "sha256": "5f84406f237cd9b0419b42ef29cdf205ce7ebef467fe7693e95356b87565e6ac"
     }
   ]
 }
